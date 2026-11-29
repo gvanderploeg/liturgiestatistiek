@@ -1,0 +1,32 @@
+datum: '2026-11-29'
+begeleiding: orgel
+kenmerken:
+- advent
+bron: 20261129 Eredienst Westerkerk.pdf
+vingerafdruk: 10d3186600ad099b
+liederen:
+- moment: aanvang
+  lied: null
+  herkenning: onbekend
+  wachtrij: b4a950dad713
+- lied: null
+  herkenning: onbekend
+  wachtrij: 3cb6d189f7f0
+- lied: null
+  herkenning: onbekend
+  wachtrij: 265dc0e74ef7
+- ruw: 'We wachten, want we weten: er gebeurt iets ongewoons. Een koning zoals David was, zal zitten op de troon. Er wordt
+    zelfs over Hem gezegd: ‘Hij is Gods eigen Zoon’. Deze Koning zal goed zijn en Hij brengt vrede en recht. Hij maakt waar
+    wat er al eeuwen wordt gezegd. (Melodie in MP3 bestand)'
+  moment: kindmoment
+  lied: sela-hij-is-koning
+  herkenning: automatisch
+- lied: null
+  herkenning: onbekend
+  wachtrij: 11b3aa015b8f
+- ruw: Een toekomst vol van hoop (sela)
+  lied: sela-een-toekomst-vol-van-hoop
+  herkenning: automatisch
+- lied: null
+  herkenning: onbekend
+  wachtrij: 43420b5ea71b
