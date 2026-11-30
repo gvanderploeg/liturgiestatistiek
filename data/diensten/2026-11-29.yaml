@@ -5,28 +5,28 @@ kenmerken:
 bron: 20261129 Eredienst Westerkerk.pdf
 vingerafdruk: 10d3186600ad099b
 liederen:
-- moment: aanvang
-  lied: null
-  herkenning: onbekend
-  wachtrij: b4a950dad713
-- lied: null
-  herkenning: onbekend
-  wachtrij: 3cb6d189f7f0
-- lied: null
-  herkenning: onbekend
-  wachtrij: 265dc0e74ef7
+- ruw: Kom tot ons de wereld (wisselzang Nieuwe Liedboek 433, 1a.2v,3m, 4v, 5a)
+  moment: aanvang
+  lied: sela-kom-tot-ons-de-wereld-wacht
+  herkenning: handmatig
+- ruw: O kom, o kom Immanuël (Hemelhoog 145)
+  lied: sela-o-kom-o-kom-immanuel
+  herkenning: handmatig
+- ruw: Heer ontferm U over ons (Hemelhoog 276)
+  lied: opw-328
+  herkenning: handmatig
 - ruw: 'We wachten, want we weten: er gebeurt iets ongewoons. Een koning zoals David was, zal zitten op de troon. Er wordt
     zelfs over Hem gezegd: ‘Hij is Gods eigen Zoon’. Deze Koning zal goed zijn en Hij brengt vrede en recht. Hij maakt waar
     wat er al eeuwen wordt gezegd. (Melodie in MP3 bestand)'
   moment: kindmoment
   lied: sela-hij-is-koning
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: 11b3aa015b8f
+- ruw: als alles duister is (sela en NLB 598)
+  lied: sela-als-alles-duister-is
+  herkenning: handmatig
 - ruw: Een toekomst vol van hoop (sela)
   lied: sela-een-toekomst-vol-van-hoop
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: 43420b5ea71b
+- ruw: Verwacht de komst des Heren (Nieuw liedboek 439)
+  lied: nlb-439
+  herkenning: handmatig

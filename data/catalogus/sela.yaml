@@ -4,17 +4,35 @@
   - bundel: er
     nummer: '423'
   artiest: Sela
+- id: sela-o-kom-o-kom-immanuel
+  titel: O kom, o kom, Immanuël
+  referenties:
+  - bundel: hh
+    nummer: '145'
+  artiest: Sela
 - id: sela-doop
   titel: Doop
   referenties:
   - bundel: hh
     nummer: '502'
   artiest: Sela
+- id: sela-kom-tot-ons-de-wereld-wacht
+  titel: Kom tot ons, de wereld wacht
+  referenties:
+  - bundel: nlb
+    nummer: '433'
+  artiest: Sela
 - id: sela-ubi-caritas
   titel: Ubi caritas
   referenties:
   - bundel: nlb
     nummer: 568a
+  artiest: Sela
+- id: sela-als-alles-duister-is
+  titel: Als alles duister is
+  referenties:
+  - bundel: nlb
+    nummer: '598'
   artiest: Sela
 - id: sela-aan-mijn-zij
   titel: Aan mijn zij
@@ -42,9 +60,6 @@
   artiest: Sela
 - id: sela-alles-wordt-nieuw
   titel: Alles wordt nieuw
-  artiest: Sela
-- id: sela-als-alles-duister-is
-  titel: Als alles duister is
   artiest: Sela
 - id: sela-als-een-vuur-van-binnen
   titel: Als een vuur van binnen
@@ -385,9 +400,6 @@
 - id: sela-kom-tot-hem
   titel: Kom tot Hem
   artiest: Sela
-- id: sela-kom-tot-ons-de-wereld-wacht
-  titel: Kom tot ons, de wereld wacht
-  artiest: Sela
 - id: sela-kom-tot-ons-heer-adventsgebed
   titel: Kom tot ons, Heer (adventsgebed)
   artiest: Sela
@@ -465,9 +477,6 @@
   artiest: Sela
 - id: sela-o-kom-nu-en-jubel
   titel: O kom nu en jubel
-  artiest: Sela
-- id: sela-o-kom-o-kom-immanuel
-  titel: O kom, o kom, Immanuël
   artiest: Sela
 - id: sela-o-mensen-kom
   titel: O mensen, kom

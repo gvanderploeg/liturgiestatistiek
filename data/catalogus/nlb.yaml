@@ -98,6 +98,11 @@
   referenties:
   - bundel: nlb
     nummer: '425'
+- id: nlb-439
+  titel: Verwacht de komst des Heren
+  referenties:
+  - bundel: nlb
+    nummer: '439'
 - id: nlb-444
   titel: Nu daagt het in het oosten
   referenties:
