@@ -1,0 +1,2160 @@
+# Inhoudsopgave van een bundel, gemaakt door 'liturgiestatistiek importeer-kerkliedwiki'.
+# Per lied: nummer, titel zoals in de inhoudsopgave, en de rubriek als de bundel die heeft.
+# 'pagina' is de naam van de liedpagina op de bronsite. Ontbreekt het veld, dan is
+# die gelijk aan de titel; 'pagina: null' betekent dat er geen liedpagina is.
+# Lees dit bestand met kerkliedwiki.lees_import, die dat voor je invult.
+bron: https://kerkliedwiki.nl/Opwekkingsliederen/Inhoud
+opgehaald: '2026-11-30'
+aantal: 920
+liederen:
+- nummer: '1'
+  titel: Hij's de Koning van mijn hart
+- nummer: '2'
+  titel: O, hoe wonderbaar is Jezus' bloed
+- nummer: '3'
+  titel: Wees blij in de Heer en zing verheugd
+- nummer: '4'
+  titel: Zijn naam is wonderbaar
+- nummer: '5'
+  titel: Halleluja (Jerry Sinclair)
+- nummer: '6'
+  titel: Hij is Heer, Hij is Heer
+- nummer: '7'
+  titel: Heer, God, U loven wij
+- nummer: '8'
+  titel: Door de heilige Geest zijn wij één
+- nummer: '9'
+  titel: Wat ik nodig heb
+- nummer: '10'
+  titel: Laat mijn leven zijn
+- nummer: '11'
+  titel: Er is een Heer / Jezus sprak hier op aard
+  pagina: Er is een Heer
+- nummer: '12'
+  titel: All over the world
+- nummer: '13'
+  titel: Jezus, Hij is Koning
+- nummer: '14'
+  titel: De vreugde des Heren is mijn kracht
+- nummer: '15'
+  titel: Jesus' love is very wonderful
+- nummer: '16'
+  titel: Hij is getrouw en nimmer falend
+- nummer: '17'
+  titel: Ja, God is goed
+- nummer: '18'
+  titel: Zijn goedheid en genade
+- nummer: '19'
+  titel: He brought me to His banqueting table
+- nummer: '20'
+  titel: Niemand anders dan Jezus
+- nummer: '21'
+  titel: Ik dank U, dank U Jezus
+- nummer: '22'
+  titel: In de naam van Jezus, in de naam van Jezus
+- nummer: '23'
+  titel: Ik weet, dat God de weg mij banen zal
+- nummer: '24'
+  titel: Zingt, zingt en jubelt
+- nummer: '25'
+  titel: Laat ons met elkander
+- nummer: '26'
+  titel: Gods weg is de beste
+- nummer: '27'
+  titel: Leid mij, Heer, o machtig Heiland
+- nummer: '28'
+  titel: Als Gods Geest waarlijk in ons woont
+- nummer: '29'
+  titel: Praise the Lord
+- nummer: '30'
+  titel: Ik heb een loflied in mijn hart
+- nummer: '31'
+  titel: O, how I love Jesus
+- nummer: '32'
+  titel: Dit is de dag die de Heer ons geeft
+- nummer: '33'
+  titel: Prijst God
+- nummer: '34'
+  titel: Hiney ma tov ooma nayim
+  pagina: Hinnee matov oema najiem
+- nummer: '35'
+  titel: Klapt in de handen
+- nummer: '36'
+  titel: Roep Mij toch aan
+- nummer: '37'
+  titel: Halleluja. Hij stierf voor mij
+- nummer: '38'
+  titel: Halleluja (Garratt)
+- nummer: '39'
+  titel: Heilig, heilig, Heer God almachtig
+- nummer: '40'
+  titel: Zoekt eerst het koninkrijk van God
+- nummer: '41'
+  titel: Love is the flag
+- nummer: '42'
+  titel: '''k Stel mijn vertrouwen'
+- nummer: '43'
+  titel: In Gods overwinning
+- nummer: '44'
+  titel: Geprezen zij de Heer die eeuwig leeft
+- nummer: '45'
+  titel: Heer, 'k wil U danken, U loven en prijzen
+- nummer: '46'
+  titel: Vader, ik aanbid U
+- nummer: '47'
+  titel: Omdat Hij leeft
+- nummer: '48'
+  titel: Dank U Jezus
+- nummer: '49'
+  titel: Halleluja, want de Heer onze God
+- nummer: '50'
+  titel: '''k Wil U prijzen, o Heer'
+- nummer: '51'
+  titel: Dit is mijn gebod
+- nummer: '52'
+  titel: Gij zijt waardig
+- nummer: '53'
+  titel: Zingt de Here een nieuw lied
+- nummer: '54'
+  titel: Looft de Here, alle gij volken
+  pagina: Looft de HERE, alle gij volken
+- nummer: '55'
+  titel: Groot is de Heer en hoog te loven
+- nummer: '56'
+  titel: Zijn naam is hoger
+- nummer: '57'
+  titel: Prijst de naam van Jezus
+- nummer: '58'
+  titel: Vrede zij u
+  pagina: Vrede zij u, vrede zij u
+- nummer: '59'
+  titel: Mogen de woorden van mijn mond
+- nummer: '60'
+  titel: Voor uw liefde, Heer Jezus
+- nummer: '61'
+  titel: Prijst met ons de Heer
+- nummer: '62'
+  titel: Gods lof wil 'k zingen
+- nummer: '63'
+  titel: Prijst de Here met elkander
+- nummer: '64'
+  titel: Beter dan 't leven
+- nummer: '65'
+  titel: Loof de Here, mijn ziel
+- nummer: '66'
+  titel: Komt, prijst de Heer
+- nummer: '67'
+  titel: Het is goed, ja 't is goed
+- nummer: '68'
+  titel: Zing halleluja voor de Heer
+- nummer: '69'
+  titel: '''k Heb je lief met de liefde van de Heer'
+- nummer: '70'
+  titel: Heer, onze God, hoe heerlijk is uw naam
+- nummer: '71'
+  titel: Jezus leeft in eeuwigheid
+- nummer: '72'
+  titel: Vanwaar de zon opgaat
+- nummer: '73'
+  titel: Wat een plezier heeft het meisje
+- nummer: '74'
+  titel: Heer, we zijn hier saamgekomen
+- nummer: '75'
+  titel: Wie lof offert, eert Mij
+- nummer: '76'
+  titel: Maar Gij, Heer, zijt een schild dat mij dekt
+- nummer: '77'
+  titel: Wij zijn allen hier bijeen in Jezus' naam
+- nummer: '78'
+  titel: Halleluja, looft God in zijn heiligdom
+- nummer: '79'
+  titel: Tot U, o Heer, hef ik op mijn ziele
+- nummer: '80'
+  titel: Ik zal opgaan naar Gods huis
+- nummer: '81'
+  titel: Waardig, waardig, waardig
+- nummer: '82'
+  titel: Komt, laat ons zingen vandaag
+- nummer: '83'
+  titel: Hij, die gelooft
+- nummer: '84'
+  titel: Hij wordt mij liever ied're dag
+- nummer: '85'
+  titel: Eenmaal zullen wij de Koning zien
+- nummer: '86'
+  titel: Zing en speel tot eer van Hem
+- nummer: '87'
+  titel: Alle kind'ren mogen komen
+- nummer: '88'
+  titel: Een rivier vol van vrede
+- nummer: '89'
+  titel: Als ik mij herinner wat Hij deed voor mij
+- nummer: '90'
+  titel: Daarginds ver in de hemel
+- nummer: '91'
+  titel: Jezus houdt van alle kleine kinderen
+- nummer: '92'
+  titel: Geef mij olie in mijn lamp
+- nummer: '93'
+  titel: Jezus overwon de dood
+- nummer: '94'
+  titel: Heel mijn leven wil ik wijden
+- nummer: '95'
+  titel: Als j' een echte christen bent
+- nummer: '96'
+  titel: Ik vouw mijn handen, Heer
+- nummer: '97'
+  titel: De vensters des hemels zijn open
+- nummer: '98'
+  titel: Eens was ik onverschillig
+- nummer: '99'
+  titel: Volgen wil ik U, o trouwe Heer
+- nummer: '100'
+  titel: Hohohohosanna
+- nummer: '101'
+  titel: Ik ben zo blij, dat 'k een kind
+- nummer: '102'
+  titel: Amen, prijs de Heer
+- nummer: '103'
+  titel: David met zijn slinger
+- nummer: '104'
+  titel: Weet je wel, o christen
+- nummer: '105'
+  titel: Alles wat ik heb
+- nummer: '106'
+  titel: Gezegend Hij, die komt
+- nummer: '107'
+  titel: Kind'ren van Jezus
+- nummer: '108'
+  titel: Prijst Hem, prijst Hem. Prijst Hem in de morgen
+- nummer: '109'
+  titel: Wij zingen van Jezus
+- nummer: '110'
+  titel: Jezus roept mij, ik zal volgen
+- nummer: '111'
+  titel: U houdt uw hand, grote God op deez' aard
+- nummer: '112'
+  titel: '''k Ben zo gelukkig'
+- nummer: '113'
+  titel: Al moet ik door het druk verkeer
+- nummer: '114'
+  titel: Looft de Heer, want Hij is goed, trouw
+- nummer: '115'
+  titel: Heilig, heilig, heilig is de Heer onze God
+- nummer: '116'
+  titel: Jezus, naam boven alle naam
+- nummer: '117'
+  titel: In het midden der gemeente
+- nummer: '118'
+  titel: Vader, maak ons één
+- nummer: '119'
+  titel: Ik zal U loven, Here
+- nummer: '120'
+  titel: Ik verhoog U / Want U, o Heer, bent God, de Allerhoogste
+  pagina: Ik verhoog U
+- nummer: '121'
+  titel: De Here is mijn herder
+- nummer: '122'
+  titel: Ik vermag alle dingen
+- nummer: '123'
+  titel: Groot is uw trouw
+- nummer: '124'
+  titel: Ik bouw op U
+- nummer: '125'
+  titel: Heer, ik kom tot U, hoor naar mijn gebed
+- nummer: '126'
+  titel: Jezus vol liefde
+- nummer: '127'
+  titel: Wij eren en aanbidden U
+- nummer: '128'
+  titel: In my life
+- nummer: '129'
+  titel: Ruach
+- nummer: '130'
+  titel: Wij prijzen U als Here
+- nummer: '131'
+  titel: U komt de eer en glorie toe
+- nummer: '132'
+  titel: Verhoogt de Here, onze God
+- nummer: '133'
+  titel: Hoe lieflijk is uw woning
+- nummer: '134'
+  titel: De Heer is mijn licht, mijn burcht en mijn redder
+- nummer: '135'
+  titel: Halleluja, halleluja, Hij regeert
+- nummer: '136'
+  titel: Abba, Vader, U alleen
+- nummer: '137'
+  titel: King of kings and Lord of lords
+- nummer: '138'
+  titel: Kom maar, wees blij en verheugd
+- nummer: '139'
+  titel: In moments like these
+- nummer: '140'
+  titel: Hemelse Vader, wat een liefde bent U
+- nummer: '141'
+  titel: Hij is de Zoon van God
+- nummer: '142'
+  titel: '''k Vertrouw op U'
+- nummer: '143'
+  titel: De Heer, uw God, in uw midden
+- nummer: '144'
+  titel: Want uit Hem en door Hem
+- nummer: '145'
+  titel: U zal ik loven, Heer
+- nummer: '146'
+  titel: Immanuël, Immanuël
+- nummer: '147'
+  titel: Father, we love You
+- nummer: '148'
+  titel: Gods volk wordt uitgeleid
+- nummer: '149'
+  titel: Heer, U riep mij
+- nummer: '150'
+  titel: Ik hou van U
+- nummer: '151'
+  titel: Laat ons juichen
+- nummer: '152'
+  titel: O komt, prijst de Heer
+- nummer: '153'
+  titel: Prijst de Heer, want de Heer is goed
+- nummer: '154'
+  titel: Weest stil en weet
+- nummer: '155'
+  titel: Hij is de Almachtige
+- nummer: '156'
+  titel: Ik wil zingen van mijn Heer
+- nummer: '157'
+  titel: Ik verblijd mij zeer in de Heer
+- nummer: '158'
+  titel: Gij zijt mijn God
+- nummer: '159'
+  titel: Here der heren
+- nummer: '160'
+  titel: Don't build your house
+- nummer: '161'
+  titel: Heer, geef mij ook uw waterbronnen
+- nummer: '162'
+  titel: '''k Zal U loven, o Heer'
+- nummer: '163'
+  titel: O, Heer, U bent groot en almachtig
+- nummer: '164'
+  titel: O, komt, aanbidt
+- nummer: '165'
+  titel: Omdat we in U geloven
+- nummer: '166'
+  titel: U bent de grote Koning
+- nummer: '167'
+  titel: Samen in de naam van Jezus
+- nummer: '168'
+  titel: Wij zien Jezus nu gekroond
+- nummer: '169'
+  titel: Ik leef omdat mijn Heer is verrezen
+- nummer: '170'
+  titel: Jezus, Jezus, uw liefde raakte mij aan
+- nummer: '171'
+  titel: Door mijn God zal 'k strijdend
+- nummer: '172'
+  titel: Heer, ik verheug m'in U en ik juich
+- nummer: '173'
+  titel: Heilig is de Heer
+- nummer: '174'
+  titel: Juicht, want Jezus is Heer
+- nummer: '175'
+  titel: In de stilte van mijn hart
+- nummer: '176'
+  titel: U bent mijn schuilplaats Heer
+- nummer: '177'
+  titel: Bedenk al wat waar is
+- nummer: '178'
+  titel: Waardig, o waardig bent U, Heer
+- nummer: '179'
+  titel: '''k Hef mijn roep tot U, o Heer'
+- nummer: '180'
+  titel: Bron van licht en leven
+- nummer: '181'
+  titel: Majesteit
+- nummer: '182'
+  titel: O, Heer, U bent mijn God
+- nummer: '183'
+  titel: U mag ik kennen o Heer
+- nummer: '184'
+  titel: Wie op de Heer vertrouwen
+- nummer: '185'
+  titel: Jezus is de Heer, Koning voor altijd
+- nummer: '186'
+  titel: Hoe lieflijk op de bergen
+- nummer: '187'
+  titel: Open mijn ogen, 'k wil Jezus, mijn Heer zien
+- nummer: '188'
+  titel: Laat de heerlijkheid des Heren
+- nummer: '189'
+  titel: Zegen ons Heer
+- nummer: '190'
+  titel: Waarlijk, mijn ziel
+- nummer: '191'
+  titel: Kom en prijs de Here, onze God
+- nummer: '192'
+  titel: Ik kom in uw heiligdom binnen
+- nummer: '193'
+  titel: Toon ons uw macht, o God
+- nummer: '194'
+  titel: U maakt ons één
+- nummer: '195'
+  titel: U, o Heer, bent een schild
+- nummer: '196'
+  titel: Zing een lied tot de Heer
+- nummer: '197'
+  titel: Heer, U bent wonderschoon
+- nummer: '198'
+  titel: Laat ons loflied voor U zijn als reukwerk
+- nummer: '199'
+  titel: Eer aan het Lam
+- nummer: '200'
+  titel: Geloofd zijt Gij, o Heer
+- nummer: '201'
+  titel: Wij danken U, Heer God almachtig
+- nummer: '202'
+  titel: De Heer leert hoe ik strijden moet
+- nummer: '203'
+  titel: Ik wil U prijzen Heer
+- nummer: '204'
+  titel: Maak mij zoals U, Heer
+- nummer: '205'
+  titel: U Heer, bent wonderschoon
+- nummer: '206'
+  titel: Dank U Jezus, dank U Jezus
+- nummer: '207'
+  titel: Welzalig Hij, wiens God de Here is / Mijn God, ik zal U verhogen
+  pagina: Welzalig Hij, wiens God de Here is
+- nummer: '208'
+  titel: En ik zag en hoorde een stem
+- nummer: '209'
+  titel: Zing halleluja en hef in geloof
+- nummer: '210'
+  titel: Wie is aan U gelijk
+- nummer: '211'
+  titel: O, die zaal'ge vreugd
+- nummer: '212'
+  titel: Ziet de dag is daar
+- nummer: '213'
+  titel: U zij de glorie opgestane Heer
+- nummer: '214'
+  titel: Ik wandel in het licht met Jezus
+- nummer: '215'
+  titel: De Heer is mijn herder en geen ding
+- nummer: '216'
+  titel: Staand' op de beloften
+- nummer: '217'
+  titel: O, welk een wond're Verlosser
+- nummer: '218'
+  titel: Is hier een hart, door vrees benard
+- nummer: '219'
+  titel: Juicht, aarde! Juicht alom de Heer
+  pagina: Juicht aarde, juicht alom de HEER
+- nummer: '220'
+  titel: Volle verzeek'ring, Jezus is mijn!
+- nummer: '221'
+  titel: Prijst de Heer met blijde galmen
+  pagina: Prijs de Heer met blijde galmen
+- nummer: '222'
+  titel: Doorgrond mijn hart
+- nummer: '223'
+  titel: Jezus, uw naam zij d'hoogste eer
+- nummer: '224'
+  titel: Komt, laat ons zingen al te zaam
+- nummer: '225'
+  titel: Verblijdt u in Jezus, uw Heer
+- nummer: '226'
+  titel: Ik wil zingen van mijn Heiland
+- nummer: '227'
+  titel: O heilig Lam van God
+- nummer: '228'
+  titel: Wij zijn hier bijeen in Jezus' naam
+- nummer: '229'
+  titel: O, geeft aan de Heer
+- nummer: '230'
+  titel: Want Ik maak Mij een geest'lijke tempel
+- nummer: '231'
+  titel: Als wij zingend komen voor zijn majesteit
+- nummer: '232'
+  titel: Lof, eer, aanbidding voor U, Heer Jezus
+- nummer: '233'
+  titel: Koning Jezus, heers
+- nummer: '234'
+  titel: Komt nu zijn poorten met dankzegging binnen
+- nummer: '235'
+  titel: '''t Is nu het uur'
+- nummer: '236'
+  titel: Heilig, heilig, heilig, Here God almachtig
+- nummer: '237'
+  titel: Jezus, wij verhogen U
+- nummer: '238'
+  titel: U bent waardig, dat wij U prijzen
+- nummer: '239'
+  titel: Kom, Leeuw van Juda en Gods Zoon
+- nummer: '240'
+  titel: Hosanna, hosanna, de Koning komt
+- nummer: '241'
+  titel: Zing tot de glorie van God
+- nummer: '242'
+  titel: Met vreugde zal ik tot U zingen Heer
+- nummer: '243'
+  titel: Jezus is Heer, je ziet het om je heen
+- nummer: '244'
+  titel: Welzalig de man, die niet wandelt
+- nummer: '245'
+  titel: Hier in uw heiligdom
+- nummer: '246'
+  titel: Koning Jezus, prijst Koning Jezus
+- nummer: '247'
+  titel: Shalom, shalom, shalom
+- nummer: '248'
+  titel: God is getrouw, zijn plannen falen niet
+- nummer: '249'
+  titel: Heer, wat een voorrecht / Samen werken
+  pagina: Heer, wat een voorrecht
+- nummer: '250'
+  titel: Hosanna, Zoon van David / Zingt Gode, psalmzingt zijn naam
+  pagina: Hosanna, Zoon van David
+- nummer: '251'
+  titel: Zing een vrolijk liedje voor Immanuël
+- nummer: '252'
+  titel: Heer, doorgrond mijn hart
+- nummer: '253'
+  titel: Heilig, heilig, heilig Heer
+- nummer: '254'
+  titel: Prijs nu de Heer
+- nummer: '255'
+  titel: '''k Wil U prijzen Heer'
+- nummer: '256'
+  titel: Jezus Christus, ik aanbid U
+- nummer: '257'
+  titel: Uw lieflijk aangezicht
+- nummer: '258'
+  titel: Blijdschap vervult mijn hart vandaag
+- nummer: '259'
+  titel: Want zijn naam is verheven
+- nummer: '260'
+  titel: Het is volbracht
+- nummer: '261'
+  titel: Abba Vader
+- nummer: '262'
+  titel: Sta op, o kind'ren van Israël
+- nummer: '263'
+  titel: Er is een Verlosser
+- nummer: '264'
+  titel: Waardig is het Lam, alle lof
+- nummer: '265'
+  titel: Groot is de Heer en machtig
+- nummer: '266'
+  titel: Heer, U leidde mij in de wildernis
+- nummer: '267'
+  titel: Groot is de Heer, Hij is heilig en goed
+- nummer: '268'
+  titel: Hij kwam bij ons, heel gewoon
+- nummer: '269'
+  titel: Baruch ha-Shem Adonai
+- nummer: '270'
+  titel: Wie is God behalve onze Heer?
+- nummer: '271'
+  titel: Want U bent machtig
+- nummer: '272'
+  titel: Ik dank U wel, mijn Vader
+- nummer: '273'
+  titel: Lofoffers brengen wij aan U
+- nummer: '274'
+  titel: God is goed, komt, zingt en jubelt
+- nummer: '275'
+  titel: Wij zijn hier gekomen
+- nummer: '276'
+  titel: Laat heel de wereld het zien
+- nummer: '277'
+  titel: Machtig God, sterke Rots
+- nummer: '278'
+  titel: Juicht de Here, gij ganse aarde
+- nummer: '279'
+  titel: Ik wil zingen halleluja
+- nummer: '280'
+  titel: Majesteit, wij eren U, Majesteit
+- nummer: '281'
+  titel: Als een hert dat verlangt naar water
+- nummer: '282'
+  titel: '''k Zegen U, Heer'
+- nummer: '283'
+  titel: Eer aan de Vader
+- nummer: '284'
+  titel: Maak groot de Here
+- nummer: '285'
+  titel: Ik hou van U, o Heer
+- nummer: '286'
+  titel: Zing een vreugdelied
+- nummer: '287'
+  titel: Prijs Hem, prijs Hem, geef Hem dank en eer
+- nummer: '288'
+  titel: Hef je hoofd omhoog
+- nummer: '289'
+  titel: U hebt de overwinning behaald
+- nummer: '290'
+  titel: Hemelse Vader, hoor, wij eren U
+- nummer: '291'
+  titel: Vader God, ik ben vol lof
+- nummer: '292'
+  titel: Laat mijn leven tot eer zijn van uw naam
+- nummer: '293'
+  titel: Bereidt de weg van de Heer
+- nummer: '294'
+  titel: Glorie, glorie, glorie aan het Lam
+- nummer: '295'
+  titel: Geef eer aan God in de hoge
+- nummer: '296'
+  titel: U bent waardig, Heer Jehova
+- nummer: '297'
+  titel: Wat geen oog heeft gezien (van Engelenhoven)
+- nummer: '298'
+  titel: Hosanna, hosanna, hosanna in de hoge
+- nummer: '299'
+  titel: Wees blij, want Hij, Koning Jezus
+- nummer: '300'
+  titel: De aard' is van God en al wat daarin is
+- nummer: '301'
+  titel: 'Wij verklaren: Gods Koninkrijk is hier'
+  pagina: null
+- nummer: '302'
+  titel: Uw naam is als balsem voor 't hart
+- nummer: '303'
+  titel: Jezus, ik houd van U
+- nummer: '304'
+  titel: Halleluja, Adonai
+- nummer: '305'
+  titel: Wees stil en weet, dat Hij is uw God
+- nummer: '306'
+  titel: Ons leven is uit God
+- nummer: '307'
+  titel: Verblijdt u, zonen Gods
+- nummer: '308'
+  titel: O laat Gods Zoon je thans omhullen
+- nummer: '309'
+  titel: Geef Hem nu glorie en lofprijs en ere
+- nummer: '310'
+  titel: U bent het lied van mijn hart
+- nummer: '311'
+  titel: '''k Heb geloofd en daarom zing ik'
+- nummer: '312'
+  titel: Mildheid en majesteit
+- nummer: '313'
+  titel: In een donker graf gevangen
+- nummer: '314'
+  titel: Geprezen zij de Heer voor zijn liefde en kracht
+- nummer: '315'
+  titel: Heer, uw bloed dat reinigt mij
+- nummer: '316'
+  titel: Bij uw rivier wil ik komen, o Heer
+- nummer: '317'
+  titel: Ik zal mijn water gieten
+- nummer: '318'
+  titel: Eet het brood met Mij
+- nummer: '319'
+  titel: Veni Creator Spiritus (van Setten)
+- nummer: '320'
+  titel: Ere zij aan God, de Vader
+- nummer: '321'
+  titel: Jubel, jubel dochter Sions
+- nummer: '322'
+  titel: De Heer is mijn kracht en mijn lied
+- nummer: '323'
+  titel: Aan Hem die zit op de troon
+- nummer: '324'
+  titel: Ik wil komen en knielen aan uw voeten
+- nummer: '325'
+  titel: O, de glorie van uw wezen
+- nummer: '326'
+  titel: Ik verhoog uw naam
+- nummer: '327'
+  titel: Jezus, ik hou van U (Del Hierro)
+- nummer: '328'
+  titel: Heer, ontferm U over ons
+- nummer: '329'
+  titel: U bent Heer van de schepping
+- nummer: '330'
+  titel: Gods bazuinen klinken luid
+- nummer: '331'
+  titel: Breng dank aan de Eeuwige
+- nummer: '332'
+  titel: U, o Heer, bent de Allerhoogste
+- nummer: '333'
+  titel: Heer, U bent El Elohim
+- nummer: '334'
+  titel: Heer, uw licht en uw liefde schijnen
+- nummer: '335'
+  titel: U bent waardig te ontvangen
+- nummer: '336'
+  titel: Heilig, heilig, heilig is de Heer
+- nummer: '337'
+  titel: Mijn hoop is op U Heer
+- nummer: '338'
+  titel: U bent mij zo kostbaar o Heer
+- nummer: '339'
+  titel: O, kom nu en jubel
+- nummer: '340'
+  titel: Vader, U bent mijn erfdeel voor altijd
+- nummer: '341'
+  titel: Open je hart
+- nummer: '342'
+  titel: Meer liefde, meer kracht
+- nummer: '343'
+  titel: Heilige Geest van God, vul opnieuw mijn hart
+- nummer: '344'
+  titel: De Here bouwt aan Jeruzalem
+- nummer: '345'
+  titel: Jezus het Lam, Jezus het Lam
+- nummer: '346'
+  titel: Maak ons tot een stralend licht
+- nummer: '347'
+  titel: Ik geloof in God de Vader, Schepper, die de schepping draagt
+- nummer: '348'
+  titel: Heer van mijn hart
+- nummer: '349'
+  titel: Hij is verheerlijkt
+- nummer: '350'
+  titel: Vader, vol van vrees en schaamte
+- nummer: '351'
+  titel: Jezus geeft een loflied in ons hart
+- nummer: '352'
+  titel: Christus, onze Heer, verrees
+- nummer: '353'
+  titel: Kom met uw genade, Heer
+- nummer: '354'
+  titel: Glorie aan God
+- nummer: '355'
+  titel: U die mij geschapen hebt
+- nummer: '356'
+  titel: Heer, ik wil U prijzen
+- nummer: '357'
+  titel: Lof zij de Heer, die ons doet triomferen
+- nummer: '358'
+  titel: Uw tederheid genas
+- nummer: '359'
+  titel: De hemel juicht
+- nummer: '360'
+  titel: Dit is heil'ge grond
+- nummer: '361'
+  titel: Als David dans ik uit alle macht
+- nummer: '362'
+  titel: Baruch Ha Ba B'Shem Adonai
+- nummer: '363'
+  titel: Kom laat ons buigen voor de Heer
+- nummer: '364'
+  titel: Prijs onze Heer
+- nummer: '365'
+  titel: '''k Aanbid U, Heer, almachtig God'
+- nummer: '366'
+  titel: Kroon Hem met gouden kroon
+- nummer: '367'
+  titel: Als God zijn stem doet horen in Israël
+- nummer: '368'
+  titel: Hoor, o Israël
+- nummer: '369'
+  titel: Door uw genade, Vader
+- nummer: '370'
+  titel: Een vaste burcht is onze God
+- nummer: '371'
+  titel: Heer, U gaf aan mij uw vreugdeolie
+- nummer: '372'
+  titel: U verzadigt mij met uw liefde, Heer
+- nummer: '373'
+  titel: Voor de allerhoogste Heer
+- nummer: '374'
+  titel: Met hemelse wapens
+- nummer: '375'
+  titel: De Heer regeert
+  pagina: De HEER regeert
+- nummer: '376'
+  titel: Maak ons een leger, o Heer
+- nummer: '377'
+  titel: Wat de toekomst brengen moge
+- nummer: '378'
+  titel: Ik wil jou van harte dienen
+- nummer: '379'
+  titel: Heerlijk is uw naam
+- nummer: '380'
+  titel: Koning van Sjaloom
+- nummer: '381'
+  titel: De zaligheid is van God
+- nummer: '382'
+  titel: O Heer, de nacht komt over ons
+- nummer: '383'
+  titel: Geest van hierboven, leer ons geloven
+- nummer: '384'
+  titel: De dag, door uwe gunst ontvangen
+- nummer: '385'
+  titel: Mijn vrede laat Ik u
+- nummer: '386'
+  titel: Lof zij de Heer, de almachtige Koning der ere
+- nummer: '387'
+  titel: Groot en machtig is Hij
+- nummer: '388'
+  titel: De woestijn zal bloeien als een roos
+- nummer: '389'
+  titel: Create in me a clean heart
+- nummer: '390'
+  titel: 'Ik belijd: ons land heeft gezondigd'
+  pagina: null
+- nummer: '391'
+  titel: Welkom, Heil'ge Geest van God
+- nummer: '392'
+  titel: Mijn Jezus, ik hou van U
+- nummer: '393'
+  titel: Lam van God, Heilige
+- nummer: '394'
+  titel: Genade en vrede zij u van de Vader
+- nummer: '395'
+  titel: Zing met luid gejubel
+- nummer: '396'
+  titel: Het Feest / Hoor de bazuin, de hemel zingt!
+  pagina: Het Feest
+- nummer: '397'
+  titel: Jezus woont in mijn hart
+- nummer: '398'
+  titel: Leid mij naar uw heiligdom
+- nummer: '399'
+  titel: Vader God, ik vraag me af
+- nummer: '400'
+  titel: Liefde was het
+- nummer: '401'
+  titel: Koning Jezus, wij verhogen U
+- nummer: '402'
+  titel: Vader, Zoon en Geest
+- nummer: '403'
+  titel: Kom en help ons oogsten
+- nummer: '404'
+  titel: Wij gaan op weg
+- nummer: '405'
+  titel: Er is maar één God
+- nummer: '406'
+  titel: In uw naam komen wij
+- nummer: '407'
+  titel: O, Heer mijn God, wanneer ik in verwond'ring
+- nummer: '408'
+  titel: Israël, verheug u in uw maker
+- nummer: '409'
+  titel: Heel mijn hart jubelt voor de Heer
+- nummer: '410'
+  titel: O, maak de Heer nu groot met mij
+- nummer: '411'
+  titel: Geprezen zij de Here
+- nummer: '412'
+  titel: Komt tot Mij
+- nummer: '413'
+  titel: Hoe kom ik van zonde vrij? / Leid mij naar het kruis van Jezus
+  pagina: Hoe kom ik van zonde vrij?
+- nummer: '414'
+  titel: U zond uw Zoon, onschuldig, rein
+- nummer: '415'
+  titel: Toon je dank aan de Heer
+- nummer: '416'
+  titel: Jezus is Koning over de aarde
+- nummer: '417'
+  titel: Heer, U draagt de hoogste kroon
+- nummer: '418'
+  titel: Als ik opzie naar uw heiligheid
+- nummer: '419'
+  titel: U bent God en wij prijzen U
+- nummer: '420'
+  titel: Geen andere naam
+- nummer: '421'
+  titel: Ja, ik wil U volgen
+- nummer: '422'
+  titel: U wil ik kennen
+- nummer: '423'
+  titel: Ik zing en juich voor mijn verlosser
+- nummer: '424'
+  titel: Ik wil zingen voor de Koning
+- nummer: '425'
+  titel: Er is geen grens
+- nummer: '426'
+  titel: Ja, ik geloof in Jezus
+- nummer: '427'
+  titel: Dwars door het vuur / Maak mij rein voor U
+  pagina: Dwars door het vuur
+- nummer: '428'
+  titel: Genade, zo oneindig groot
+- nummer: '429'
+  titel: God wijst mij een weg
+- nummer: '430'
+  titel: Heer, ik prijs uw grote naam
+- nummer: '431'
+  titel: Laat een loflied op je lippen zijn
+- nummer: '432'
+  titel: Kom en prijs
+- nummer: '433'
+  titel: Groter is Hij die in mij is
+- nummer: '434'
+  titel: Tot zijn eer en heerlijkheid
+- nummer: '435'
+  titel: Heer, uw koninkrijk breekt baan
+- nummer: '436'
+  titel: Onze Vader (Marcel Zimmer)
+- nummer: '437'
+  titel: Verhoog de Here God
+- nummer: '438'
+  titel: Ik buig neer
+- nummer: '439'
+  titel: Machtig is de naam van de Heer
+- nummer: '440'
+  titel: Machtig zijn al uw daden, Heer
+- nummer: '441'
+  titel: De kracht van Jezus
+- nummer: '442'
+  titel: Prijst Hem, prijst Hem
+- nummer: '443'
+  titel: Voor eeuwig dankbaar / U wachtte niet op mij, want ik dwaalde af
+  pagina: Voor eeuwig dankbaar
+- nummer: '444'
+  titel: Heel mijn ziel roept naar U
+- nummer: '445'
+  titel: Bron van levend water
+- nummer: '446'
+  titel: Daar is kracht / Wilt u van zonde en schuld zijn verlost
+  pagina: Daar is kracht
+- nummer: '447'
+  titel: Ik ben vrijgekocht
+- nummer: '448'
+  titel: Hij, die de Zoon bevrijdt
+- nummer: '449'
+  titel: '''k Ben zo blij'
+- nummer: '450'
+  titel: Laat uw kracht zien / Jezus regeert op zijn eeuwige troon
+  pagina: Laat uw kracht zien
+- nummer: '451'
+  titel: Ik hef mijn ogen
+  pagina: Ik hef mijn ogen op naar de bergen (Doerksen)
+- nummer: '452'
+  titel: Kom, o Heil'ge Geest van God
+- nummer: '453'
+  titel: Jezus, Jezus, heilige gezalfde Heer
+- nummer: '454'
+  titel: Eeuwige God / Zegen, aanbidding
+  pagina: Eeuwige God
+- nummer: '455'
+  titel: Wij gaan door over grenzen
+- nummer: '456'
+  titel: Niet de macht van wapenen
+- nummer: '457'
+  titel: Kom prijs de Heer
+- nummer: '458'
+  titel: De Heer is hier in glorie en luister
+- nummer: '459'
+  titel: Daar bij de rivier / Levend water, verfrissend, vrij;
+  pagina: Daar bij de rivier
+- nummer: '460'
+  titel: Wat mij dierbaar was
+- nummer: '461'
+  titel: Juich voor de Heer / Mijn Jezus, mijn redder
+  pagina: Juich voor de Heer
+- nummer: '462'
+  titel: Aan uw voeten Heer
+- nummer: '463'
+  titel: Vader, daal nu met uw Geest neer
+- nummer: '464'
+  titel: Wees stil voor het aangezicht van God
+- nummer: '465'
+  titel: Ik prijs U Heer, God van 't heelal
+- nummer: '466'
+  titel: Wandel in het licht
+- nummer: '467'
+  titel: Zend uw vuur / Wij zijn zout en wij zijn licht
+  pagina: Zend uw vuur
+- nummer: '468'
+  titel: Wij willen dat Jezus wordt verhoogd
+- nummer: '469'
+  titel: Halleluja, Jezus Christus leeft!
+- nummer: '470'
+  titel: Omdat U zoveel van mij hield / Heer, als ik denk aan wat U voor mij deed
+  pagina: Omdat U zoveel van mij hield
+- nummer: '471'
+  titel: Heer, raak mijn hart aan
+- nummer: '472'
+  titel: Geloof, hoop en liefde / Blaas met de adem van uw Geest op ons
+  pagina: Geloof, hoop en liefde
+- nummer: '473'
+  titel: Dansend over de gouden straten / Zing een heerlijk lied van vreugde
+  pagina: Dansend over de gouden straten
+- nummer: '474'
+  titel: Niemand is als U
+- nummer: '475'
+  titel: Majesteit, Koning in eeuwigheid
+- nummer: '476'
+  titel: O, wat een machtige God
+- nummer: '477'
+  titel: Jezus, wij vieren dat U overwon
+- nummer: '478'
+  titel: Speel nu luid op de trompet
+- nummer: '479'
+  titel: Wij zijn meer dan overwinnaars
+- nummer: '480'
+  titel: U stierf voor mij, mijn Jezus
+- nummer: '481'
+  titel: Ik aanbid U
+- nummer: '482'
+  titel: 'De Heer onze God: Hij is Koning'
+  pagina: null
+- nummer: '483'
+  titel: O zie, de Heer zit op zijn troon
+- nummer: '484'
+  titel: Ik wil altijd zijn waar U bent
+- nummer: '485'
+  titel: Wij doorbreken elke muur / Er is een plaats waar de Heer ons zegent
+  pagina: Wij doorbreken elke muur
+- nummer: '486'
+  titel: Ga dan in zijn naam / Wij zijn Gods kind'ren
+  pagina: Ga dan in zijn naam
+- nummer: '487'
+  titel: O Heer, giet een stroom
+- nummer: '488'
+  titel: Heer, ik kom tot U, neem mijn hart
+- nummer: '489'
+  titel: U bent Vader van de schepping / Wij willen U ontmoeten
+  pagina: U bent Vader van de schepping
+- nummer: '490'
+  titel: Luid gejuich en jubellied vervullen het huis
+- nummer: '491'
+  titel: Kom, wees blij in de Heer
+- nummer: '492'
+  titel: Groot is de luister van Jezus / Wie kleurt de zon als de dag openbloeit
+  pagina: Groot is de luister van Jezus
+- nummer: '493'
+  titel: Jezus, wat een heerlijke naam
+- nummer: '494'
+  titel: Uw liefde heb ik lief / Soms als ik uw liefde voel
+  pagina: Uw liefde heb ik lief
+- nummer: '495'
+  titel: Hemelse Vader, door uw genade
+- nummer: '496'
+  titel: Kadosh / Heilig
+  pagina: Kadosh
+- nummer: '497'
+  titel: Ik wil leven door uw Geest
+- nummer: '498'
+  titel: Alleen door U / Er is een stad met gouden straten
+  pagina: Alleen door U
+- nummer: '499'
+  titel: 'Hij komt in majesteit / Zie het Lam van God: Hij nadert'
+  pagina: Hij komt in majesteit
+- nummer: '500'
+  titel: Heer, ik prijs uw naam
+- nummer: '501'
+  titel: Laat uw vrede heersen / Vader, mijn God, ik aanbid U
+  pagina: Laat uw vrede heersen
+- nummer: '502'
+  titel: Jezus, ik wil heel dicht bij U komen
+- nummer: '503'
+  titel: Overvloedig geef Ik u / Vrede zij u(overvloedig)
+  pagina: Overvloedig geef Ik u
+- nummer: '504'
+  titel: Roep het luid / Hoor, een roep klinkt wereldwijd
+  pagina: Roep het luid
+- nummer: '505'
+  titel: Toon uw heerlijkheid / Vader van de schepping
+  pagina: Toon uw heerlijkheid
+- nummer: '506'
+  titel: Zing het lied van het Lam / Ik zing van het Lam
+  pagina: Zing het lied van het Lam
+- nummer: '507'
+  titel: '''t Is goed om U te ontmoeten'
+- nummer: '508'
+  titel: God is zo groot
+- nummer: '509'
+  titel: Zo lief had God de Vader ons
+- nummer: '510'
+  titel: Dit is mijn verlangen / Ik geef U mijn hart
+  pagina: Dit is mijn verlangen
+- nummer: '511'
+  titel: Heer van genade / Maak mijn hart vol van uw heerlijkheid
+  pagina: Heer van genade
+- nummer: '512'
+  titel: Wij verhogen U
+- nummer: '513'
+  titel: Halleluja, halleluja, halleluja / De almachtige God
+  pagina: Halleluja, halleluja, halleluja
+- nummer: '514'
+  titel: I went to the enemy’s camp
+- nummer: '515'
+  titel: Can you believe
+- nummer: '516'
+  titel: Look what the Lord has done
+- nummer: '517'
+  titel: Gezegend zijn zij
+- nummer: '518'
+  titel: Heer, U bent altijd bij mij / Heer, U doorgrondt en kent mij
+  pagina: Heer, U bent altijd bij mij
+- nummer: '519'
+  titel: Ik vertrouw op U
+- nummer: '520'
+  titel: Wees mijn verlangen
+- nummer: '521'
+  titel: Ik ren naar U toe / U zorgt voor heel de schepping
+  pagina: Ik ren naar U toe
+- nummer: '522'
+  titel: Er komt een tijd van grote opwekking / Vader, stort uw Geest uit
+  pagina: Er komt een tijd van grote opwekking
+- nummer: '523'
+  titel: De sterre gaat stralen / Laat ieder het horen
+  pagina: De sterre gaat stralen
+- nummer: '524'
+  titel: Het licht verschijnt / Als 's morgens de zon opgaat
+  pagina: Het licht verschijnt
+- nummer: '525'
+  titel: Jubel het uit
+- nummer: '526'
+  titel: Goed nieuws, goed nieuws
+- nummer: '527'
+  titel: Licht in de nacht
+- nummer: '528'
+  titel: Hoor, de engelen zingen de eer
+- nummer: '529'
+  titel: Komt, laten wij aanbidden
+- nummer: '530'
+  titel: Bewijs nu eer aan Jezus’ naam
+- nummer: '531'
+  titel: Immanuël, o Immanuël
+- nummer: '532'
+  titel: Wees gerust
+- nummer: '533'
+  titel: Eén klein kind
+- nummer: '534'
+  titel: Jezus, Gods heerlijkheid verschijnt
+- nummer: '535'
+  titel: In het stro van een geleende kribbe
+- nummer: '536'
+  titel: Kind van het licht (Zuiderveld) / Hoe lang heeft de mensheid gebeden
+  pagina: Kind van het licht (Zuiderveld)
+- nummer: '537'
+  titel: Ere zij God, ere zij God
+- nummer: '538'
+  titel: De Koning komt, dit is het uur
+- nummer: '539'
+  titel: 'Kom, nu is de tijd: aanbid Hem'
+  pagina: null
+- nummer: '540'
+  titel: Kom, laten wij aanbidden / Hij mat de wateren met zijn hand
+  pagina: Kom, laten wij aanbidden
+- nummer: '541'
+  titel: Alles is mogelijk / Almachtig God die mij bevrijdt
+  pagina: Alles is mogelijk
+- nummer: '542'
+  titel: God van trouw
+- nummer: '543'
+  titel: U bent de Heer die ik dien / U maakte mij tot een ander mens
+  pagina: U bent de Heer die ik dien
+- nummer: '544'
+  titel: Meer dan ooit / Meer dan rijkdom, meer dan macht
+  pagina: Meer dan ooit
+- nummer: '545'
+  titel: Op dat moment / Jezus, Heer, wanneer ik aan uw offer denk
+  pagina: Op dat moment
+- nummer: '546'
+  titel: Nabij Gods hoog verheven troon
+- nummer: '547'
+  titel: Vrolijk lied / Ik kan wel blijven zingen
+  pagina: Vrolijk lied
+- nummer: '548'
+  titel: Hart van aanbidding / De muziek vervaagt
+  pagina: Hart van aanbidding
+- nummer: '549'
+  titel: Ik kniel neer en belijd
+- nummer: '550'
+  titel: Liefdevol trekt U mij dicht aan uw hart
+- nummer: '551'
+  titel: Ik zie uit naar de dag
+- nummer: '552'
+  titel: Herstel ons land / Als mijn volk zich vernedert voor Mij
+  pagina: Herstel ons land
+- nummer: '553'
+  titel: Hoor ons loflied / Laat het feest zijn in de huizen
+  pagina: Hoor ons loflied
+- nummer: '554'
+  titel: 'Mijn verlosser leeft / Ik weet: Hij heeft mij gered'
+  pagina: Mijn verlosser leeft
+- nummer: '555'
+  titel: Ik geloof in het bloed van Jezus
+- nummer: '556'
+  titel: Prijst God die ons het leven geeft
+- nummer: '557'
+  titel: Laat uw glorie zien
+- nummer: '558'
+  titel: Voor uw grote naam / Wij zijn als adem, U was er altijd
+  pagina: Voor uw grote naam
+- nummer: '559'
+  titel: Schijn met uw licht in mijn hart, Heer
+- nummer: '560'
+  titel: Mijn eerste liefde doet vuur oplaaien
+- nummer: '561'
+  titel: Nederig van hart / Hier aan uw voeten, Heer
+  pagina: Nederig van hart
+- nummer: '562'
+  titel: Voor altijd mijn vriend / U noemde mijn bij mijn naam
+  pagina: Voor altijd mijn vriend
+- nummer: '563'
+  titel: I have a light
+- nummer: '564'
+  titel: Ik loop de wedloop die voor mij ligt
+- nummer: '565'
+  titel: Geest van God, blaas op mij
+- nummer: '566'
+  titel: Machtig Heer / Ik verlang naar uw aanwezigheid
+  pagina: Machtig Heer
+- nummer: '567'
+  titel: Jezus, Jezus, Heiland, Redder
+- nummer: '568'
+  titel: Vier nu feest, geef Hem eer
+- nummer: '569'
+  titel: Regeer in mij / Over al wat leeft, bent U de hoogste Heer
+  pagina: Regeer in mij
+- nummer: '570'
+  titel: Dit is de tijd van Elia
+- nummer: '571'
+  titel: Dit is de dag die de Heer ons geeft (Fitts)
+- nummer: '572'
+  titel: Als wij samenkomen
+- nummer: '573'
+  titel: U bent welkom / We zijn hier bij elkaar
+  pagina: U bent welkom
+- nummer: '574'
+  titel: Groot is Hij
+- nummer: '575'
+  titel: Jezus alleen, ik bouw op Hem
+- nummer: '576'
+  titel: Immanuël / Als wij samen U aanbidden
+  pagina: Immanuël
+- nummer: '577'
+  titel: Jezus, allerhoogste naam
+- nummer: '578'
+  titel: U redde mij en riep mijn naam
+- nummer: '579'
+  titel: Dank U, dank U voor uw kostbare bloed
+- nummer: '580'
+  titel: Ik ben zo dankbaar / Jezus, Hij kwam om ons leven te geven
+  pagina: Ik ben zo dankbaar
+- nummer: '581'
+  titel: Til mij op / Ik wil heel dicht bij U zijn
+  pagina: Til mij op
+- nummer: '582'
+  titel: Jezus, alles geef ik U
+- nummer: '583'
+  titel: Machtige Heer en God
+- nummer: '584'
+  titel: Heilig is de Heer onze God / Zo machtig, zo waardig
+  pagina: Heilig is de Heer onze God
+- nummer: '585'
+  titel: Er is een dag
+- nummer: '586'
+  titel: Hij is Heer / Heel de schepping geeft U eer
+  pagina: Hij is Heer
+- nummer: '587'
+  titel: U geeft een nieuw lied / Ik was verloren, maar U redde mij
+  pagina: U geeft een nieuw lied
+- nummer: '588'
+  titel: Er is geen vriend zo trouw als Jezus
+- nummer: '589'
+  titel: Ik wil juichen voor U, mijn Heer
+- nummer: '590'
+  titel: O mijn ziel, sta op en prijs je maker
+- nummer: '591'
+  titel: Ik zie de Heer
+- nummer: '592'
+  titel: God van licht, schijn in mij
+- nummer: '593'
+  titel: Lam van God, o, heilig Lam van God
+- nummer: '594'
+  titel: Uw naam is heilig / U bent 'Ik ben' op de troon
+  pagina: Uw naam is heilig
+- nummer: '595'
+  titel: Licht van de wereld
+- nummer: '596'
+  titel: Doordrenk mij, Heer / Uw liefde, stralend als de zon
+  pagina: Doordrenk mij, Heer
+- nummer: '597'
+  titel: Uw liefde is zo prachtig
+- nummer: '598'
+  titel: Uw sterke hand / Machtige Heer, grote Verlosser
+  pagina: Uw sterke hand
+- nummer: '599'
+  titel: Kom tot de Vader / Nog voordat je bestond
+  pagina: Kom tot de Vader
+- nummer: '600'
+  titel: Open mijn ogen voor de schoonheid van uw schepping
+- nummer: '601'
+  titel: Deel door ons uw liefde uit
+- nummer: '602'
+  titel: Vrede van God
+- nummer: '603'
+  titel: Vier nu feest, want God is goed / Ruil nu je rouwkleed in
+  pagina: Vier nu feest, want God is goed
+- nummer: '604'
+  titel: Kom en laat ons prijzen
+- nummer: '605'
+  titel: Geef ons een lofgewaad, Heer
+- nummer: '606'
+  titel: Veilig, veilig, veilig rustend in uw armen, Heer
+- nummer: '607'
+  titel: Machtige Redder / Elke dag wil ik zingen van uw liefde
+  pagina: Machtige Redder
+- nummer: '608'
+  titel: Waai met uw Geest, Heer
+- nummer: '609'
+  titel: U bent heilig
+- nummer: '610'
+  titel: Als gebed de hemel raakt / Wij staan voor uw troon
+  pagina: Als gebed de hemel raakt
+- nummer: '611'
+  titel: Niet door kracht
+- nummer: '612'
+  titel: En ik kom tot U / In uw aanwezigheid
+  pagina: En ik kom tot U
+- nummer: '613'
+  titel: Geliefde, Gezegende
+- nummer: '614'
+  titel: Uw genade is mij genoeg / Zie, hoe Jezus daar loopt in Jeruzalem
+  pagina: Uw genade is mij genoeg
+- nummer: '615'
+  titel: Waardig is het Lam / Dank U voor het kruis Heer
+  pagina: Waardig is het Lam
+- nummer: '616'
+  titel: Houd me dicht bij U
+- nummer: '617'
+  titel: Hij kent mijn naam / Een machtig Maker
+  pagina: Hij kent mijn naam
+- nummer: '618'
+  titel: Jezus, hoop van de volken
+- nummer: '619'
+  titel: Sta op en prijs Hem! /  / Kom nu hemel, wees blij
+  pagina: Sta op en prijs Hem!
+- nummer: '620'
+  titel: Voor eeuwig / Prijs God de Heer die ons leven is
+  pagina: Voor eeuwig
+- nummer: '621'
+  titel: U bent mijn anker
+- nummer: '622'
+  titel: Groot is de Heer God Almachtig
+- nummer: '623'
+  titel: Laat het huis gevuld zijn
+- nummer: '624'
+  titel: Wees genadig (Merkel) /  / De woorden die U sprak, Heer
+  pagina: Wees genadig (Merkel)
+- nummer: '625'
+  titel: Wat een liefde / Bij U ben ik thuis
+  pagina: Wat een liefde
+- nummer: '626'
+  titel: Prachtige God / Eindeloos, zo eindeloos
+  pagina: Prachtige God
+- nummer: '627'
+  titel: Jezus, licht in de duisternis
+- nummer: '628'
+  titel: Een hoop die zeker is
+- nummer: '629'
+  titel: Als er vergeving is / Hoe kan ik verder leven
+  pagina: Als er vergeving is
+- nummer: '630'
+  titel: Vader, U bent goed / Op elk moment van mijn leven
+  pagina: Vader, U bent goed
+- nummer: '631'
+  titel: 'U zei: ''Vraag en je zult ontvangen'''
+  pagina: null
+- nummer: '632'
+  titel: Wij zijn het leger van God
+- nummer: '633'
+  titel: Agnus Dei (Halleluja) / Halleluja, halleluja, want de Heer God Almachtig regeert
+  pagina: Agnus Dei (Halleluja)
+- nummer: '634'
+  titel: U bent heilig en rechtvaardig
+- nummer: '635'
+  titel: Wij zijn bij elkaar om U te eren
+- nummer: '636'
+  titel: Alleen een God als U /  / Eer en glorie van de mens
+  pagina: Alleen een God als U
+- nummer: '637'
+  titel: Erken nu de Heer
+- nummer: '638'
+  titel: Prijs Adonai / Wie is als Hij
+  pagina: Prijs Adonai
+- nummer: '639'
+  titel: Ik heb U lief
+- nummer: '640'
+  titel: Mijn hulp is van U, Heer / Ik hef mijn ogen op naar de bergen
+  pagina: Mijn hulp is van U, Heer
+- nummer: '641'
+  titel: U heeft mij voor Uzelf gemaakt
+- nummer: '642'
+  titel: De Rivier / Al mijn zonden, al mijn zorgen
+  pagina: De Rivier
+- nummer: '643'
+  titel: Al voor mijn leven is ontstaan
+- nummer: '644'
+  titel: Ik schaam mij niet
+- nummer: '645'
+  titel: 'Ik kies vandaag: ik leef voor U'
+  pagina: null
+- nummer: '646'
+  titel: Heer, zie uw huis (Psalm 74)
+- nummer: '647'
+  titel: Toen U bad werd brood vermeerderd / Liefde, tastbaar
+  pagina: Toen U bad werd brood vermeerderd
+- nummer: '648'
+  titel: Levende offers / U roept ons, Vader
+  pagina: Levende offers
+- nummer: '649'
+  titel: Bouw uw Kerk / Jezus, onze Schepper God
+  pagina: Bouw uw Kerk
+- nummer: '650'
+  titel: Daarom komt er nooit een eind / Voor uw schoonheid, ons getoond
+  pagina: Daarom komt er nooit een eind
+- nummer: '651'
+  titel: Er is een rots / U bent het licht in deze tijd
+  pagina: Er is een rots
+- nummer: '652'
+  titel: Zing voor de Koning
+- nummer: '653'
+  titel: Kom, o bron van zegeningen
+- nummer: '654'
+  titel: De vreugde van U is mijn kracht / Dank U voor deze nieuwe dag
+  pagina: De vreugde van U is mijn kracht
+- nummer: '655'
+  titel: Ik prijs U met mijn dans / Ik wil zingen voor de Heer
+  pagina: Ik prijs U met mijn dans
+- nummer: '656'
+  titel: Ontwaak, verhef je stem
+- nummer: '657'
+  titel: Zie het kruis / Zie, de dag breekt aan
+  pagina: Zie het kruis
+- nummer: '658'
+  titel: Jezus, uw naam
+- nummer: '659'
+  titel: Jezus, stralend licht
+- nummer: '660'
+  titel: U bent welkom in dit huis / Bron van leven, stroom van zegen
+  pagina: U bent welkom in dit huis
+- nummer: '661'
+  titel: De Koning in zijn pracht / Maak groot onze God
+  pagina: De Koning in zijn pracht
+- nummer: '662'
+  titel: God regeert / U bent heilig, heilig Heer
+  pagina: God regeert
+- nummer: '663'
+  titel: Het gaat steeds om U / Jezus, redder van mijn ziel
+  pagina: Het gaat steeds om U
+- nummer: '664'
+  titel: Wij buigen neer / Rijken en armen
+  pagina: Wij buigen neer
+- nummer: '665'
+  titel: Tot aan die dag / Ooit komt er een dag
+  pagina: Tot aan die dag
+- nummer: '667'
+  titel: Spreek tot de volken / Hoor het geluid
+  pagina: Spreek tot de volken
+- nummer: '668'
+  titel: Heer, U bent goed
+- nummer: '669'
+  titel: Adonai / Heer van de eeuwigheid
+  pagina: Adonai
+- nummer: '670'
+  titel: Op Hem rust mijn geloof
+- nummer: '671'
+  titel: Lof, aanbidding / U schiep zon en maan en sterrenpracht
+  pagina: Lof, aanbidding
+- nummer: '672'
+  titel: Heerser over alle dingen
+- nummer: '673'
+  titel: Heer van de hemelse machten
+- nummer: '674'
+  titel: Zie de stroom van Jezus' liefde
+- nummer: '675'
+  titel: Al wat leeft / Vader, ik kom in uw heiligdom binnen
+  pagina: Al wat leeft
+- nummer: '676'
+  titel: Welkom in ons midden, Jezus
+- nummer: '677'
+  titel: In het diepst van de nacht
+- nummer: '678'
+  titel: God van het licht
+- nummer: '679'
+  titel: Hij is hier, Hij is bij ons
+- nummer: '680'
+  titel: Mijn Redder / Iedereen zoekt naar liefde
+  pagina: Mijn Redder
+- nummer: '681'
+  titel: Hosanna, Hosanna / Ik zie de grote Koning
+  pagina: Hosanna, Hosanna
+- nummer: '682'
+  titel: U, de Leeuw van Juda
+- nummer: '683'
+  titel: Stap voor stap / Voor eeuwig zingen wij / Heer, U bent mijn God
+  pagina: Stap voor stap / Voor eeuwig zingen wij
+- nummer: '684'
+  titel: Adembenemend / Uw majesteit is onaantastbaar
+  pagina: Adembenemend
+- nummer: '685'
+  titel: Hosanna / Met ons lied, Heer
+  pagina: Hosanna
+- nummer: '686'
+  titel: God is hier / Uw nabijheid vernieuwt en geneest
+  pagina: God is hier
+- nummer: '687'
+  titel: Heer, wijs mij uw weg
+- nummer: '688'
+  titel: Genade zo groot
+- nummer: '689'
+  titel: Spreek, o Heer
+- nummer: '690'
+  titel: Hij leeft voor eeuwig, amen / Zing het overal
+  pagina: Hij leeft voor eeuwig, amen
+- nummer: '691'
+  titel: Heb de Heer, je God, lief
+- nummer: '692'
+  titel: U bent mijn schild /  / Mijn Heer zal ik altijd prijzen
+  pagina: U bent mijn schild
+- nummer: '693'
+  titel: Vaste grond / God, voor U is niets onmogelijk
+  pagina: Vaste grond
+- nummer: '694'
+  titel: Ik bouw op Jezus, anders niet
+- nummer: '695'
+  titel: Stil / Verberg mij nu
+  pagina: Stil
+- nummer: '696'
+  titel: Onvoorstelbaar, ontzagwekkend
+- nummer: '697'
+  titel: Al wat ik ben / Jezus, ik geloof in U
+  pagina: Al wat ik ben
+- nummer: '698'
+  titel: Nooit meer alleen / Ook al gaat mijn weg
+  pagina: Nooit meer alleen
+- nummer: '699'
+  titel: 'Ik weet: Hij leeft / Wij hebben hoop die zeker is'
+  pagina: Wij hebben hoop die zeker is
+- nummer: '700'
+  titel: Een nieuwe dag / Kom zing een nieuw lied
+  pagina: Een nieuwe dag
+- nummer: '701'
+  titel: Hoor de roep van de Koning
+- nummer: '702'
+  titel: De God die eeuwig leeft / Er is kracht voor wie hopen op de Heer
+  pagina: De God die eeuwig leeft
+- nummer: '703'
+  titel: Zoals een hinde smacht
+- nummer: '704'
+  titel: O kerk, sta op
+- nummer: '705'
+  titel: Toon mijn liefde / Aan de maaltijd wordt het stil
+  pagina: Toon mijn liefde
+- nummer: '706'
+  titel: Zie hoe Jezus lijdt voor mij
+- nummer: '707'
+  titel: Met diep ontzag / U bent mooier dan ik kan omschrijven
+  pagina: Met diep ontzag
+- nummer: '708'
+  titel: Hoe groot is uw trouw, o Heer / Kom, zing voor de Heer
+  pagina: Hoe groot is uw trouw, o Heer
+- nummer: '709'
+  titel: De hemel vertelt van Gods heerlijkheid
+- nummer: '710'
+  titel: Gebed om zegen / Zegen mij op de weg die ik moet gaan
+  pagina: Gebed om zegen
+- nummer: '711'
+  titel: Zijn trouw kleurt de morgen / Zijn trouw houdt mensen op de been
+  pagina: Zijn trouw kleurt de morgen
+- nummer: '712'
+  titel: Zing voor de Heer
+- nummer: '713'
+  titel: Als U het huis niet bouwt / Alles wat ik ben behoort U toe
+  pagina: Als U het huis niet bouwt
+- nummer: '714'
+  titel: Uw liefde laat nooit los / Al laat de zon zich niet meer zien
+  pagina: Uw liefde laat nooit los
+- nummer: '715'
+  titel: Wat hou ik van uw huis
+- nummer: '716'
+  titel: Wanneer? / Heer, wij kwamen voor U juichen
+  pagina: Wanneer?
+- nummer: '717'
+  titel: Stil, mijn ziel, wees stil
+- nummer: '718'
+  titel: Heilig, heilig, heilig bent U, Heer
+- nummer: '719'
+  titel: Onbeschrijfelijk / Van de machtigste berg tot het diepst van de zee
+  pagina: Onbeschrijfelijk
+- nummer: '720'
+  titel: God maakt vrij / In de naam van de Vader
+  pagina: God maakt vrij
+- nummer: '721'
+  titel: Heerser over al wat leeft
+- nummer: '722'
+  titel: Dat is genade! / Heer, ik dank U voor wat U heeft gedaan
+  pagina: Dat is genade!
+- nummer: '723'
+  titel: Kom, volk van de verrezen Heer
+- nummer: '724'
+  titel: Vandaag is de dag / Wat door mijn gedachten gaat
+  pagina: Vandaag is de dag
+- nummer: '725'
+  titel: Geweldige God / Staar ik in de nacht
+  pagina: Geweldige God
+- nummer: '726'
+  titel: Anker in de tijd / Er is een onbegrensde liefde
+  pagina: Anker in de tijd
+- nummer: '727'
+  titel: Ik val niet uit zijn hand / Mijn God, ik kom naar U, dan ben ik veilig
+  pagina: Ik val niet uit zijn hand
+- nummer: '728'
+  titel: Herstel, o Heer
+- nummer: '729'
+  titel: Hij is erbij / Soms brengt God de storm tot stilte
+  pagina: Hij is erbij
+- nummer: '730'
+  titel: Ik herleef / Deze vrede leeft in mij
+  pagina: Ik herleef
+- nummer: '731'
+  titel: Halleluja Adonai / Jezus, ik hou van U
+  pagina: Halleluja Adonai
+- nummer: '732'
+  titel: Wat een wonder dat ik meewerken mag
+- nummer: '733'
+  titel: Tienduizend redenen / De zon komt op, maakt de morgen wakker
+  pagina: Tienduizend redenen
+- nummer: '734'
+  titel: God, ik adem om van U te zingen
+- nummer: '735'
+  titel: Wie vertrouwen op de Heer
+- nummer: '736'
+  titel: In deze gemeente, Gods huisgezin
+- nummer: '737'
+  titel: U nodigt mij aan tafel
+- nummer: '738'
+  titel: Als ik huil / Ik kom bij U
+  pagina: Als ik huil
+- nummer: '739'
+  titel: Sta op -een gebed om ontferming / U Heer, U hoort
+  pagina: Sta op -een gebed om ontferming
+- nummer: '740'
+  titel: Ik bid dat God jou zegent
+- nummer: '741'
+  titel: Als een vuur van binnen
+- nummer: '742'
+  titel: Dit is het Lam, dat onze zonden draagt
+- nummer: '743'
+  titel: Jezus, ik kom naar U
+- nummer: '744'
+  titel: Vrede voor Jeruzalem / Jeruzalem, de stad van trouw
+  pagina: Vrede voor Jeruzalem
+- nummer: '745'
+  titel: Hoe lang / Hoort U boven onze stemmen uit
+  pagina: Hoe lang
+- nummer: '746'
+  titel: De God van de vrede
+- nummer: '747'
+  titel: Wij geloven in een keerpunt in de tijd
+- nummer: '748'
+  titel: God zegent ons / Heer, zegen ons met onverdiende liefde
+  pagina: God zegent ons
+- nummer: '749'
+  titel: Hoe kan ik anders / Hoor, hoe een eeuwig lied
+  pagina: Hoe kan ik anders
+- nummer: '750'
+  titel: Eer en glorie / Elohim, de Schepper God
+  pagina: Eer en glorie
+- nummer: '751'
+  titel: Ik zie het kruis
+- nummer: '752'
+  titel: Geef God alle eer
+- nummer: '753'
+  titel: Symfonie / Nu ik bij U kom in uw heiligdom
+  pagina: Symfonie
+- nummer: '754'
+  titel: Kom o Heilige Geest / Heilige Geest van God, adem in ons midden
+  pagina: Kom o Heilige Geest
+- nummer: '755'
+  titel: Laat ons Christus zien / Bewerk ons hart, o God
+  pagina: Laat ons Christus zien
+- nummer: '756'
+  titel: Schuilplaats / Ik wil zijn in de schuilplaats van de Allerhoogste
+  pagina: Schuilplaats
+- nummer: '757'
+  titel: Zo goed / Uw liefde is geweldig!
+  pagina: Zo goed
+- nummer: '758'
+  titel: Met heel mijn ziel
+- nummer: '759'
+  titel: Uw genade is genoeg / Mijn God, wat is uw trouw toch groot
+  pagina: Uw genade is genoeg
+- nummer: '760'
+  titel: Wie vrees ik nog? / U hoort mij als ik bid
+  pagina: Wie vrees ik nog?
+- nummer: '761'
+  titel: De Heer is ons huis / Zijn grootheid torent uit
+  pagina: De Heer is ons huis
+- nummer: '762'
+  titel: Heilig bent U, God / Zing voor zijn naam
+  pagina: Heilig bent U, God
+- nummer: '763'
+  titel: Ik heb U nodig / Heer, ik kom en beken
+  pagina: Ik heb U nodig
+- nummer: '764'
+  titel: Zegekroon / U zult altijd voor ons strijden
+  pagina: Zegekroon
+- nummer: '765'
+  titel: Uw vrede vult dit huis
+- nummer: '766'
+  titel: De wind steekt op / Als de hemel openbreekt
+  pagina: De wind steekt op
+- nummer: '767'
+  titel: Familie / Hoe mooi en hoe heerlijk
+  pagina: Familie
+- nummer: '768'
+  titel: Zing een nieuw lied(PvN) / Zing, zing, zing een nieuw lied voor de Heer
+  pagina: Zing een nieuw lied(PvN)
+- nummer: '769'
+  titel: Bouw uw koninkrijk / Kom, vestig uw gezag
+  pagina: Bouw uw koninkrijk
+- nummer: '770'
+  titel: Ik zal er zijn / Hoe wonderlijk mooi is uw eeuwige naam
+  pagina: Ik zal er zijn
+- nummer: '771'
+  titel: Eén doel / Wij zijn gekomen voor een ontmoeting met U
+  pagina: Eén doel
+- nummer: '772'
+  titel: Overwinnaar / Ik wil zingen voor de Here
+  pagina: Overwinnaar
+- nummer: '773'
+  titel: De enige die redt / Uit liefde gaf God zijn eigen Zoon
+  pagina: De enige die redt
+- nummer: '774'
+  titel: Ik verlang naar Jezus
+- nummer: '775'
+  titel: Bij het kruis / Er is een plek waar liefde heerst
+  pagina: Bij het kruis
+- nummer: '776'
+  titel: Wij, de verlosten van de Heer
+- nummer: '777'
+  titel: Ik geef U alle eer / U bent de Koning op de troon
+  pagina: Ik geef U alle eer
+- nummer: '778'
+  titel: Hoe lang, o Heer?
+- nummer: '779'
+  titel: Zoals je bent / Kom hier met je tranen
+  pagina: Zoals je bent
+- nummer: '780'
+  titel: Verwachten / Ik zie uit naar de Heer
+  pagina: Verwachten
+- nummer: '781'
+  titel: Jezus redt / Hoor de hartslag van de hemel
+  pagina: Jezus redt
+- nummer: '782'
+  titel: Geloofd zij de Heer / Ik heb U lief, Heer, mijn sterkte
+  pagina: Geloofd zij de Heer
+- nummer: '783'
+  titel: Wij houden ons niet langer stil / Jezus, U bent hier bij ons
+  pagina: Wij houden ons niet langer stil
+- nummer: '784'
+  titel: Laat alles in dit huis / Wij zijn gekomen om U te aanbidden, Jezus
+  pagina: Laat alles in dit huis
+- nummer: '785'
+  titel: Fundament / Ik bouw op Jezus, anders niet (Myrin)
+  pagina: Fundament
+- nummer: '786'
+  titel: Met hart en handen / Schepper God, U die alles adem geeft
+  pagina: Met hart en handen
+- nummer: '787'
+  titel: Man van smarten, Lam van God
+- nummer: '788'
+  titel: Wees welkom, Geest van God
+- nummer: '789'
+  titel: Lopen op het water / U leert me lopen op het water
+  pagina: Lopen op het water
+- nummer: '790'
+  titel: God is mijn Herder, die mij weidt
+- nummer: '791'
+  titel: Almachtige / U bent de koning, U draagt de kroon
+  pagina: Almachtige
+- nummer: '792'
+  titel: Eeuwig Halleluja / Als ik voor uw troon verschijn
+  pagina: Eeuwig Halleluja
+- nummer: '793'
+  titel: Een fonkelnieuw begin / Er breekt een lang beloofde toekomst aan
+  pagina: Een fonkelnieuw begin
+- nummer: '794'
+  titel: No longer slaves / You unravel me with a melody
+  pagina: No longer slaves
+- nummer: '795'
+  titel: Amen(Opw.) / Ik geloof in de Zoon
+  pagina: Amen(Opw.)
+- nummer: '796'
+  titel: De Leeuw en het Lam / De wereld zal het zien
+  pagina: De Leeuw en het Lam
+- nummer: '797'
+  titel: Breng ons samen / U roept ons samen als kerk van de Heer
+  pagina: Breng ons samen
+- nummer: '798'
+  titel: Houd vol / Wij zijn het volk van God
+  pagina: Houd vol
+- nummer: '799'
+  titel: In eeuwigheid / De middag kleurde zwart
+  pagina: In eeuwigheid
+- nummer: '800'
+  titel: Koning met eer gekroond / Glorie aan de hoogste Heer
+  pagina: Koning met eer gekroond
+- nummer: '801'
+  titel: Het leven in mij / Mijn hart gelooft, mijn mond belijdt
+  pagina: Het leven in mij
+- nummer: '802'
+  titel: Hier is mijn hart, Heer
+- nummer: '803'
+  titel: Vol ontzag / Ontzagwekkend is uw heiligheid
+  pagina: Vol ontzag
+- nummer: '804'
+  titel: Good good father / I've heard a thousand stories
+  pagina: Good good father
+- nummer: '805'
+  titel: Maak ons hart onrustig, God
+- nummer: '806'
+  titel: Soeverein / Er ligt hoop in onze tranen
+  pagina: Soeverein
+- nummer: '807'
+  titel: God van licht / In mijn twijfels, mijn verdriet
+  pagina: God van licht
+- nummer: '808'
+  titel: Ik leef in U / In de holte van uw hand
+  pagina: Ik leef in U
+- nummer: '809'
+  titel: Dit is Jezus / Vanaf het begin was het Woord bij God
+  pagina: Dit is Jezus
+- nummer: '810'
+  titel: Smaak van redding / Onze God roept ons aan tafel
+  pagina: Smaak van redding
+- nummer: '811'
+  titel: Witter dan sneeuw (Psalm 51) / Was mij witter dan sneeuw
+  pagina: Witter dan sneeuw (Psalm 51)
+- nummer: '812'
+  titel: What a beautiful name / You were the Word at the beginning
+  pagina: What a beautiful name
+- nummer: '813'
+  titel: Uw liefde wint elke strijd / Heer, U leidt mij door uw hand
+  pagina: Uw liefde wint elke strijd
+- nummer: '814'
+  titel: Glorieus / De hemel verhaalt van zijn majesteit
+  pagina: Glorieus
+- nummer: '815'
+  titel: Vul dit huis met Uw glorie
+- nummer: '816'
+  titel: Hoogste God / Kom kijken wat de Heer gaat doen
+  pagina: Hoogste God
+- nummer: '817'
+  titel: Wij hebben U lief / Heer Jezus, hier zijn wij
+  pagina: Wij hebben U lief
+- nummer: '818'
+  titel: Op die dag / Eenmaal maakt U alles weer nieuw, Jezus
+  pagina: Op die dag
+- nummer: '819'
+  titel: Niemand anders / Wie deed de eerste zon opgaan
+  pagina: Niemand anders
+- nummer: '820'
+  titel: Feest van genade / Alzo lief had God de wereld (Opw)
+  pagina: Feest van genade
+- nummer: '821'
+  titel: U verdient de eer / Kom en zing een vreugdelied
+  pagina: U verdient de eer
+- nummer: '822'
+  titel: Mijn anker / Hoe diep de zee ook is
+  pagina: Mijn anker
+- nummer: '823'
+  titel: Hij laat ons niet vallen / Op God is onze hoop
+  pagina: Hij laat ons niet vallen
+- nummer: '824'
+  titel: Morgen dans je weer / Prijs Hem, in je dag vol zorgen
+  pagina: Morgen dans je weer
+- nummer: '825'
+  titel: Reckless Love / Before I spoke a word
+  pagina: Reckless Love
+- nummer: '826'
+  titel: De Heer is mijn Bevrijder / God keek genadig naar mij om
+  pagina: De Heer is mijn Bevrijder
+- nummer: '827'
+  titel: Zie onze God / Wie omvat de zeeën met zijn hand
+  pagina: Zie onze God
+- nummer: '828'
+  titel: Waardig is uw naam / Lam van God, U die alle zonden
+  pagina: Waardig is uw naam
+- nummer: '829'
+  titel: Wij zoeken U / O Heer, verlos ons van het kwaad
+  pagina: Wij zoeken U
+- nummer: '830'
+  titel: Vragen / Hoe we ook zwerven, zoekend en vragend
+  pagina: Vragen
+- nummer: '831'
+  titel: Hemelhoog / U gaat uw eigen wegen
+  pagina: Hemelhoog (lied)
+- nummer: '832'
+  titel: Jezus Overwinnaar / Waar U verschijnt, wordt alles nieuw
+  pagina: Jezus Overwinnaar
+- nummer: '833'
+  titel: Kom, verras ons / U ontmoet ons, soms zo onverwachts
+  pagina: Kom, verras ons
+- nummer: '834'
+  titel: Door Gebed / Door gebed wordt duisternis verlicht
+  pagina: Door Gebed
+- nummer: '835'
+  titel: Blijf voor Hem zingen / Zing voor Hem, hemellichten
+  pagina: Blijf voor Hem zingen
+- nummer: '836'
+  titel: Door en door goed / Geen pen kan ooit beschrijven
+  pagina: Door en door goed
+- nummer: '837'
+  titel: Toon ons uw glorie / U roept ons, wij komen
+  pagina: Toon ons uw glorie
+- nummer: '838'
+  titel: Proef en zie / Ik zoek de Heer
+  pagina: Proef en zie
+- nummer: '839'
+  titel: Aanbid Hem / Hij die was voor licht werd verspreid
+  pagina: Aanbid Hem
+- nummer: '840'
+  titel: Heer, ik wacht op U / Vanuit de diepte roep ik U
+  pagina: Heer, ik wacht op U
+- nummer: '841'
+  titel: U mijn Heer / In U is alles vervuld
+  pagina: U mijn Heer
+- nummer: '842'
+  titel: Moedig kom ik voor uw troon / Waar engelen vol eerbied staan
+  pagina: Moedig kom ik voor uw troon
+- nummer: '843'
+  titel: Vaste hoop / Diep was de kloof die mij van U scheidde
+  pagina: Vaste hoop
+- nummer: '844'
+  titel: Zegen / De God van Abraham, Isaak en Jakob
+  pagina: Zegen
+- nummer: '845'
+  titel: De zegen / De Heer zegent en beschermt jou
+  pagina: De zegen
+- nummer: '846'
+  titel: Abba / U bent een Vader die zingt en juicht over ons
+  pagina: Abba
+- nummer: '847'
+  titel: Onze schuilplaats is God / Er is hoop die groter dan de dood is
+  pagina: Onze schuilplaats is God
+- nummer: '848'
+  titel: Alzo lief / Kom als je moe bent
+  pagina: Alzo lief
+- nummer: '849'
+  titel: Goedheid van God / Ik hou van U. Uw genade blijft me dragen
+  pagina: Goedheid van God
+- nummer: '850'
+  titel: Het komt door ZIJN naam / Ons getuigenis is rijk
+  pagina: Het komt door ZIJN naam
+- nummer: '851'
+  titel: Prijs de Koning / Heer, wij dwaalden in het donker
+  pagina: Prijs de Koning
+- nummer: '852'
+  titel: Zie het Lam van God
+- nummer: '853'
+  titel: Zing zijn lied opnieuw / Zijn genade een wonder, zijn glorie zo groot
+  pagina: Zing zijn lied opnieuw
+- nummer: '854'
+  titel: In de stilte / Hier in de stilte zoek ik U
+  pagina: In de stilte
+- nummer: '855'
+  titel: U geeft rust / De aarde kent uw grote kracht
+  pagina: U geeft rust
+- nummer: '856'
+  titel: Het bloed van Jezus spreekt voor mij
+- nummer: '857'
+  titel: Hoop in leven en in dood / Wie troost in leven en in dood
+  pagina: Hoop in leven en in dood
+- nummer: '858'
+  titel: De strijd behoort U toe / Als ik alleen maar strijd zie
+  pagina: De strijd behoort U toe
+- nummer: '859'
+  titel: Een nieuwe naam / Verloren en beschaamd
+  pagina: Een nieuwe naam
+- nummer: '860'
+  titel: Toon mij uw glorie / Hier ben ik, hier bij U
+  pagina: Toon mij uw glorie
+- nummer: '861'
+  titel: Uw grote trouw / U bent waar wij zijn
+  pagina: Uw grote trouw
+- nummer: '862'
+  titel: Vrijheid / Stap uit de schaduw
+  pagina: Stap uit de schaduw
+- nummer: '863'
+  titel: Verhoog zijn naam / Alles wat leeft, bestaat door Hem
+  pagina: Verhoog zijn naam
+- nummer: '864'
+  titel: Alle glorie / Er is maar een god die zijn troon verliet
+  pagina: Alle glorie
+- nummer: '865'
+  titel: Hier zijn / Alles kan wachten, Heer
+  pagina: Hier zijn
+- nummer: '866'
+  titel: Egypte / Dit blijft ons bij
+  pagina: Egypte
+- nummer: '867'
+  titel: De naam van Jezus / In geloof spreek ik de naam van Jezus
+  pagina: De naam van Jezus
+- nummer: '868'
+  titel: Hoop en redding / Hoor ons bidden, hoogste Koning
+  pagina: Hoop en redding
+- nummer: '869'
+  titel: Huis van gebed / Maak dit huis tot een huis van gebed
+  pagina: Huis van gebed
+- nummer: '870'
+  titel: Diep geraakt / Wij zien grote daden van Jezus
+  pagina: Diep geraakt
+- nummer: '871'
+  titel: Heer, U riep ons uit de duisternis / Laat de volken zingen
+  pagina: Heer, U riep ons uit de duisternis
+- nummer: '872'
+  titel: Liefde daalde neer / Wonderlijke kracht
+  pagina: Liefde daalde neer
+- nummer: '873'
+  titel: Wie anders laat zelfs stenen zingen / Duizend halleluja's
+  pagina: Wie anders laat zelfs stenen zingen
+- nummer: '874'
+  titel: God van Abraham / Uw trouw
+  pagina: God van Abraham
+- nummer: '875'
+  titel: Heer, ik liep vast / Dank U Jezus voor uw kostbaar bloed
+  pagina: Heer, ik liep vast
+- nummer: '876'
+  titel: Duizend generaties knielen in aanbidding / Voor altijd heilig
+  pagina: Duizend generaties knielen in aanbidding
+- nummer: '877'
+  titel: Ik roep tot U, de God van Jakob / U bent dezelfde
+  pagina: Ik roep tot U, de God van Jakob
+- nummer: '878'
+  titel: Adonai, Elohim, de Ik Ben, U bent hier / Voor eeuwig Jahweh
+  pagina: Adonai, Elohim, de Ik Ben, U bent hier
+- nummer: '879'
+  titel: U verwelkomt ons / Hart vol lof
+  pagina: U verwelkomt ons
+- nummer: '880'
+  titel: Heer, ik roep vanuit het dal
+- nummer: '881'
+  titel: Kom en aanbid onze Heer / Machtige daden
+  pagina: Kom en aanbid onze Heer
+- nummer: '882'
+  titel: Ik wil U kennen, persoonlijk kennen / Kennen
+  pagina: Ik wil U kennen, persoonlijk kennen
+- nummer: '883'
+  titel: Het leven kan soms kwetsbaar en onzeker zijn / Wij zien Jezus
+  pagina: Het leven kan soms kwetsbaar en onzeker zijn
+- nummer: '884'
+  titel: Oneindige goedheid, trouw zonder grenzen / Allesomvattend
+  pagina: Oneindige goedheid, trouw zonder grenzen
+- nummer: '885'
+  titel: Let everything that has breath / Praise
+  pagina: Let everything that has breath
+- nummer: '886'
+  titel: Muren van zonde en schuld hielden ons vast / Dit is onze God
+  pagina: Muren van zonde en schuld hielden ons vast
+- nummer: '887'
+  titel: Eén naam verdient onze aanbidding / Kijk naar het Lam
+  pagina: Eén naam verdient onze aanbidding
+- nummer: '888'
+  titel: Zie het Lam, zie de wonden in zijn hand / Hij leeft(, Hij leeft)
+  pagina: Zie het Lam, zie de wonden in zijn hand
+- nummer: '889'
+  titel: Het licht breekt door, de dag ontwaakt / Dagelijks gebed
+  pagina: Het licht breekt door, de dag ontwaakt
+- nummer: '890'
+  titel: Hier zijn wij, hier bent U / Wij aanbidden U, Jezus
+  pagina: Hier zijn wij, hier bent U
+- nummer: '891'
+  titel: Of ik wonden moet verzorgen / Zend mij
+  pagina: Of ik wonden moet verzorgen
+- nummer: '892'
+  titel: Here is where I lay it down / Make room
+  pagina: Here is where I lay it down
+- nummer: '893'
+  titel: Wat ik zo nodig heb / Huis van vrede
+  pagina: Wat ik zo nodig heb
+- nummer: '894'
+  titel: Gezegend is wie bij Hem schuilt / Prijs God
+  pagina: Gezegend is wie bij Hem schuilt
+- nummer: '895'
+  titel: Wij zullen niet bang zijn / God is voor ons
+  pagina: Wij zullen niet bang zijn
+- nummer: '896'
+  titel: Wij kijken reikhalzend uit naar de wolken / Reikhalzend
+  pagina: Wij kijken reikhalzend uit naar de wolken
+- nummer: '897'
+  titel: Zie, op het kruis van Golgotha / Wat Hij deed
+  pagina: Zie, op het kruis van Golgotha
+- nummer: '898'
+  titel: Breek de hemelen open
+- nummer: '899'
+  titel: U gaf mij deel aan uw verbond / Alleen door Jezus
+  pagina: U gaf mij deel aan uw verbond
+- nummer: '900'
+  titel: I've got joy in the morning / Joy
+  pagina: I've got joy in the morning
+- nummer: '901'
+  titel: Sinds het begin, Heer / Ik geloof( Gayle)
+  pagina: Sinds het begin, Heer
+- nummer: '902'
+  titel: Ik zie een troon staan in de hemel / Leeuw van Juda
+  pagina: Ik zie een troon staan in de hemel
+- nummer: '903'
+  titel: Ik ben een instrument voor uw aanbidding / Wie is er waardig
+  pagina: Ik ben een instrument voor uw aanbidding
+- nummer: '904'
+  titel: De vreugde van mijn hart / Heilig heilig heilig
+  pagina: De vreugde van mijn hart
+- nummer: '905'
+  titel: Voor mijn adem, God / Blijf
+  pagina: Voor mijn adem, God
+- nummer: '906'
+  titel: Niet langer ik, maar Christus leeft in mij / Ja, opnieuw
+  pagina: Niet langer ik, maar Christus leeft in mij
+- nummer: '907'
+  titel: Wij willen een kerk zijn die levend is / Vurig verlangen
+  pagina: Wij willen een kerk zijn die levend is
+- nummer: '908'
+  titel: De Heere zegent jou / Halleluja amen
+  pagina: De Heere zegent jou
+- nummer: '909'
+  titel: Uw liefde is nieuw,elke morgen / Hoe trouw U bent
+  pagina: Uw liefde is nieuw,elke morgen
+- nummer: '910'
+  titel: Hoogste Koning, hoogste Heer / Prijs Jahweh
+  pagina: Hoogste Koning, hoogste Heer
+- nummer: '911'
+  titel: Koning, Knecht / Hosanna (Herbert)
+  pagina: Koning, Knecht
+- nummer: '912'
+  titel: Slechts één ding is waar ik naar verlang / Slechts één ding
+  pagina: Slechts één ding is waar ik naar verlang
+- nummer: '913'
+  titel: Kom zie de Koning hier / Kom zie
+  pagina: Kom zie de Koning hier
+- nummer: '914'
+  titel: Heer, uw Naam is een vaste grond / Jezus, uw Naam
+  pagina: Heer, uw Naam is een vaste grond
+- nummer: '915'
+  titel: Wij geloven in één God, de Vader / Wij houden van die God
+  pagina: Wij geloven in één God, de Vader
+- nummer: '916'
+  titel: Kom nu en dank de Heer / Het is zo goed
+  pagina: Kom nu en dank de Heer
+- nummer: '917'
+  titel: Heilig is de Heer (Smith) / God regeert(Smith)
+  pagina: Heilig is de Heer (Smith)
+- nummer: '918'
+  titel: U hield eerst van mij / Abba Vader(Bekx)
+  pagina: U hield eerst van mij
+- nummer: '919'
+  titel: Als ik val / Hoe sterk ook de storm
+  pagina: Als ik val
+- nummer: '920'
+  titel: Heel mijn hart zingt van uw liefde / Heel mijn hart zingt
+  pagina: Heel mijn hart zingt van uw liefde
+- nummer: '921'
+  titel: Heer, uw Naam wordt mooier elke dag / Jezus wees de Naam
+  pagina: Heer, uw Naam wordt mooier elke dag

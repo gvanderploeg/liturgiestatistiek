@@ -1,0 +1,3697 @@
+# Inhoudsopgave van een bundel, gemaakt door 'liturgiestatistiek importeer-kerkliedwiki'.
+# Per lied: nummer, titel zoals in de inhoudsopgave, en de rubriek als de bundel die heeft.
+# 'pagina' is de naam van de liedpagina op de bronsite. Ontbreekt het veld, dan is
+# die gelijk aan de titel; 'pagina: null' betekent dat er geen liedpagina is.
+# Lees dit bestand met kerkliedwiki.lees_import, die dat voor je invult.
+bron: https://kerkliedwiki.nl/Liedboek_2013/Inhoud
+opgehaald: '2026-11-30'
+aantal: 1294
+liederen:
+- nummer: '1'
+  titel: Gezegend hij, die in der bozen raad
+- nummer: 1a
+  titel: Gelukkig is de mens
+- nummer: '2'
+  titel: Wat drijft de volken, wat bezielt ze toch
+- nummer: '3'
+  titel: O Heer, de vijand stelt zijn overmacht in 't veld
+- nummer: '4'
+  titel: Laat als ik roep mij op U hopen
+- nummer: 4a
+  titel: Verhoor mij als ik roep tot U
+- nummer: 4b
+  titel: Zegen ons met het licht van uw ogen
+- nummer: '5'
+  titel: Laat mij, mijn Koning tot U spreken
+- nummer: '6'
+  titel: Heer, toon mij uw genade
+- nummer: '7'
+  titel: Here mijn God, Gij hoedt mijn leven
+- nummer: '8'
+  titel: Heer, onze Heer, hoe heerlijk en verheven
+- nummer: 8a
+  titel: Heer, onze Heer, hoe heerlijk is uw naam
+- nummer: 8b
+  titel: Zie de zon, zie de maan
+- nummer: 8c
+  titel: Heer, onze Heer, hoe machtig is uw naam
+- nummer: '9'
+  titel: Met heel mijn hart zing ik uw eer
+- nummer: 9a
+  titel: Uit het diepst van mijn hart wil ik zingen
+- nummer: '10'
+  titel: Hoe komt het, Heer, dat Gij zo verre zijt?
+- nummer: '11'
+  titel: Ik schuil bij God. Hoe kunt gij dan nog zeggen
+- nummer: '12'
+  titel: Breng redding, Heer, de vroomheid is geweken
+- nummer: 12a
+  titel: Onkreukbare woorden, waar ben je
+- nummer: '13'
+  titel: Hoe lang, Heer, gaat Gij mij voorbij?
+- nummer: 13a
+  titel: Hoe lang vergeet U mij, o God
+- nummer: 13b
+  titel: Zelf kan ik slechts op uw genade vertrouwen
+- nummer: 13c
+  titel: Hoelang nog Heer, blijft U mij vergeten
+- nummer: '14'
+  titel: 'De dwaas zegt in zijn hart: ''Er is geen God'' (Psalm 14)'
+  pagina: null
+- nummer: '15'
+  titel: Wie zult Gij noden in uw tent
+- nummer: '16'
+  titel: Bewaar mij, want ik schuil bij U, o God
+- nummer: 16a
+  titel: Leer ons, O Heer, wat de weg is te leven
+- nummer: 16b
+  titel: Behüte mich, Gott / Behoed mij, o God
+- nummer: '17'
+  titel: Hoor, Heer, Gij God van trouw en recht
+- nummer: '18'
+  titel: Ik heb U lief van ganser harte, Here
+- nummer: 18a
+  titel: Heer, U heb ik lief, mijn sterkte zijt Gij
+- nummer: '19'
+  titel: De hemel roemt de Heer
+- nummer: 19a
+  titel: Het woord des Heren is volmaakt
+- nummer: '20'
+  titel: Moge de Heer u antwoord geven
+- nummer: '21'
+  titel: O Heer, de koning is verheugd!
+- nummer: '22'
+  titel: Mijn God, mijn God, waarom verlaat Gij mij
+- nummer: 22a
+  titel: God, mijn God, waarom hebt Gij mij verlaten
+- nummer: '23'
+  titel: Ik wil van God als van mijn Herder spreken
+- nummer: 23a
+  titel: D'Almachtige is mijn Herder en Geleide
+- nummer: 23b
+  titel: De Heer is mijn herder (ten Kate)
+- nummer: 23c
+  titel: Mijn God, mijn herder, zorgt voor mij
+- nummer: 23d
+  titel: Was ik een schaap, was Hij mijn herder
+- nummer: 23e
+  titel: De Heer is mijn herder, mij zal niets ontbreken
+- nummer: 23f
+  titel: Mijn herder, Gij alleen
+- nummer: 23g
+  titel: Mijn herder is de Heer
+- nummer: '24'
+  titel: De aarde en haar volheid zijn des Heren koninklijk domein
+- nummer: '25'
+  titel: Heer, ik hef mijn hart en handen
+- nummer: 25a
+  titel: Mijn ogen zijn gevestigd
+- nummer: 25b
+  titel: Houd mij in leven, wees Gij mijn redding
+- nummer: 25c
+  titel: Naar U gaat mijn verlangen, Heer
+- nummer: 25d
+  titel: Naar U gaat mijn verlangen, Heer
+- nummer: 25e
+  titel: Naar U gaat mijn verlangen uit
+- nummer: '26'
+  titel: O Heer, op wie ik pleit
+- nummer: '27'
+  titel: Mijn licht, mijn heil is Hij, mijn God en Here!
+- nummer: 27a
+  titel: De Heer is mijn licht / The Lord is my light
+  pagina: De Heer is mijn licht
+- nummer: 27b
+  titel: De Heer is mijn licht en mijn heil
+- nummer: '28'
+  titel: Ik roep tot U, mijn rots, mijn Here!
+- nummer: '29'
+  titel: Gij die hoog verheven zijt
+- nummer: '30'
+  titel: Dank, Heer, Gij hebt het niet gedoogd
+- nummer: 30a
+  titel: Van U wil ik spreken, God (Huijbers)
+- nummer: 30b
+  titel: Van U wil ik spreken, God (de Keyzer)
+- nummer: '31'
+  titel: Op U vertrouw ik, Heer der Heren
+- nummer: 31a
+  titel: Mijn toevlucht is de Here God
+- nummer: '32'
+  titel: Heil hem, wien God zijn ontrouw heeft vergeven
+- nummer: 32a
+  titel: Gelukkig ben je als je schuld bekent
+- nummer: '33'
+  titel: Kom nu met zang en roer de snaren
+- nummer: '34'
+  titel: Ik loof de Heer altijd
+- nummer: '35'
+  titel: Twist, Here, met mijn twisters
+- nummer: '36'
+  titel: De zonde die de zondaars vleit
+- nummer: 36a
+  titel: Bij U is de bron
+- nummer: '37'
+  titel: Wees niet afgunstig op de goddeloze
+- nummer: '38'
+  titel: Laat toch niet uw toorn, o Here, mij verteren
+- nummer: '39'
+  titel: 'Ik zeide wel: Nu let ik op mijn weg'
+  pagina: null
+- nummer: '40'
+  titel: Met heel mijn hart heb ik de Heer verwacht
+- nummer: 40a
+  titel: Hier ben ik, God. Uw wil te doen is mijn vreugde
+- nummer: '41'
+  titel: Heil hem die de geringe helpt in nood
+- nummer: '42'
+  titel: Evenals een moede hinde naar het klare water smacht
+- nummer: 42a
+  titel: Zoals een hert reikhalst naar levend water
+  pagina: Zoals een hert reikhalst naar levend water (Vijftig psalmen)
+- nummer: '43'
+  titel: O God, kom mijn geding beslechten
+- nummer: '44'
+  titel: Heer, wat de vaderen vertelden
+- nummer: '45'
+  titel: Met luider stem breng ik de koning hulde
+- nummer: '46'
+  titel: God is een toevlucht te allen tijde
+- nummer: '47'
+  titel: Volken wees verheugd, jubel, toon uw vreugd
+- nummer: '48'
+  titel: De Heer is groot, zijn lof weerklinkt
+- nummer: '49'
+  titel: Bewoners van de wijde wereld, hoor
+- nummer: '50'
+  titel: De Heer die leeft, de God der goden spreekt
+- nummer: '51'
+  titel: Ontferm U God, ontferm U, hoor mijn klacht
+- nummer: 51a
+  titel: God, herschep mijn hart
+- nummer: 51b
+  titel: Create in me a clean heart
+- nummer: '52'
+  titel: Waarom toch het kwaad zo te prijzen
+- nummer: '53'
+  titel: 'De dwaas zegt in zijn hart: ''Er is geen God'' (Psalm 53)'
+  pagina: null
+- nummer: '54'
+  titel: O God, verlos mij door uw naam!
+- nummer: '55'
+  titel: God, laat mij smekend tot U treden
+- nummer: '56'
+  titel: Wees mij genadig, Heer, want een geweld
+- nummer: '57'
+  titel: Wees mij genadig, Heer, wees mij nabij
+- nummer: 57a
+  titel: De merel fluit als morgenopening
+- nummer: '58'
+  titel: Gij hoge raad, bijeengekomen
+- nummer: '59'
+  titel: Kom, Heer, mij uit de hand bevrijden
+- nummer: '60'
+  titel: O God, die ons verstoten had
+- nummer: '61'
+  titel: O Here, verhoor mijn smeken. Haast bezweken
+- nummer: '62'
+  titel: Mijn ziel is stil tot God mijn Heer
+- nummer: 62a
+  titel: Bij God alleen verstilt mijn ziel
+- nummer: 62b
+  titel: Mon âme se repose
+- nummer: 62c
+  titel: Stel je vertrouwen op God alleen
+- nummer: '63'
+  titel: Mijn God, Gij zijt mijn toeverlaat
+- nummer: 63a
+  titel: O God, u bent mijn God
+- nummer: 63b
+  titel: God, mijn God, naar U blijf ik zoeken
+- nummer: '64'
+  titel: Behoed mij, Heer, hoor naar mijn klagen!
+- nummer: '65'
+  titel: De stilte zingt U toe, o Here
+- nummer: '66'
+  titel: Breek, aarde, uit in jubelzangen
+- nummer: 66a
+  titel: Jubilate Deo
+- nummer: '67'
+  titel: God zij ons gunstig en genadig
+- nummer: 67a
+  titel: Heel de aarde jubelt en juicht
+- nummer: 67b
+  titel: God, wees ons genadig, zegen ons
+- nummer: '68'
+  titel: God richt zich op, de vijand vlucht
+- nummer: '69'
+  titel: Red mij, o God, het water stijgt en stijgt
+- nummer: '70'
+  titel: Haast U om mij te redden, God!
+- nummer: '71'
+  titel: Heer, laat mij schuilen in uw hoede
+- nummer: '72'
+  titel: Geef, Heer, de koning uwe rechten
+- nummer: 72a
+  titel: Voor kleine mensen is Hij bereikbaar
+- nummer: '73'
+  titel: Ja, God is goed voor Israël
+- nummer: '74'
+  titel: Waarom, o God, verstoot Gij voor altoos
+- nummer: '75'
+  titel: U alleen, U loven wij, U loven wij, onze Heer
+- nummer: '76'
+  titel: God wordt geëerd in Israël
+- nummer: '77'
+  titel: Roepend om gehoor te vinden
+- nummer: '78'
+  titel: Mijn volk, ik ga geheimen openleggen
+- nummer: 78a
+  titel: Luister, volk van God
+- nummer: '79'
+  titel: O God, nu zijn de heidenen gekomen
+- nummer: '80'
+  titel: O God van Jozef, leid ons verder
+- nummer: 80a
+  titel: God van de heerscharen, richt ons weer op
+- nummer: '81'
+  titel: Jubel God ter eer, Hij is onze sterkte!
+- nummer: '82'
+  titel: God staat in 't midden van de goden
+- nummer: '83'
+  titel: Zwijg niet, o God, verhef uw woord
+- nummer: '84'
+  titel: Hoe lieflijk, hoe goed is mij, Heer
+- nummer: 84a
+  titel: Wat hou ik van uw huis
+- nummer: 84b
+  titel: Gelukkig wie wonen in uw huis (Oelbrandt)
+- nummer: '85'
+  titel: Gij waart goedgunstig voor uw land, o Heer
+- nummer: 85a
+  titel: Nu mag uw land onder uw glimlach liggen
+- nummer: 85b
+  titel: Doe ons, Heer, uw genade aanschouwen
+- nummer: '86'
+  titel: Hoor mij, Heer, wil antwoord zenden
+- nummer: '87'
+  titel: Op Sions berg sticht God zijn heilige stede
+- nummer: 87a
+  titel: En dansend zingen zij
+- nummer: '88'
+  titel: Heer, die mijn heil, mijn helper zijt
+- nummer: 88a
+  titel: Nu lig ik wakker in de nacht
+- nummer: '89'
+  titel: Ik zal zo lang ik leef bezingen in mijn lied
+- nummer: 89a
+  titel: Wat de Heer genadig verleende
+- nummer: '90'
+  titel: Gij zijt geweest, o Heer, en Gij zult wezen
+- nummer: 90a
+  titel: O God, die droeg ons voorgeslacht
+- nummer: '91'
+  titel: Heil hem wien God een plaats bereidt
+- nummer: 91a
+  titel: Wie in de schaduw Gods mag wonen
+- nummer: 91b
+  titel: Wie woont onder de hoede van de allerhoogste God
+- nummer: 91c
+  titel: Hij vertrouwt je toe aan zijn engelen
+- nummer: '92'
+  titel: Waarlijk, dit is rechtvaardig
+- nummer: 92a
+  titel: Wat zo geweldig is
+- nummer: 92b
+  titel: Rechtvaardigen groeien als palmen (Oelbrandt)
+- nummer: '93'
+  titel: De Heer is Koning, Hij regeert altijd
+- nummer: 93a
+  titel: Koning is onze God
+- nummer: '94'
+  titel: Verschijn in lichtglans, God der wrake!
+- nummer: '95'
+  titel: Steekt nu voor God de loftrompet
+- nummer: 95a
+  titel: Venite, exultemus Domino
+- nummer: '96'
+  titel: Zing voor de Heer op nieuwe wijze
+- nummer: 96a
+  titel: Zing een nieuw lied, alle landen
+- nummer: 96b
+  titel: Zing voor de Eeuwige, zing een nieuw lied
+- nummer: '97'
+  titel: Groot Koning is de Heer
+- nummer: '98'
+  titel: Zing een nieuw lied voor God de Here
+- nummer: 98a
+  titel: Zing een nieuw lied voor God de Here (Grünke)
+- nummer: 98b
+  titel: Alles op aarde zing Gods eer
+- nummer: 98c
+  titel: Bergen kunnen het
+- nummer: 98d
+  titel: Alle einden der aarde aanschouwen
+- nummer: 98e
+  titel: De Heer deed nieuwe wonderen voor ons
+- nummer: 98f
+  titel: Blaas de trompetten, juich voor uw koning
+- nummer: '99'
+  titel: God is Koning
+- nummer: '100'
+  titel: Juich Gode toe, bazuin en zing
+- nummer: 100a
+  titel: Juich voor de Heer, aarde alom
+- nummer: 100b
+  titel: Juich voor de Eeuwige, aarde alom
+- nummer: '101'
+  titel: Ik wil, Heer, in mijn lied de zegeningen
+- nummer: '102'
+  titel: Heer, hoor mijn gebed, laat blijken
+- nummer: '103'
+  titel: Zegen, mijn ziel, de grote naam des Heren
+- nummer: 103a
+  titel: Loof nu, mijn ziel, de Here
+- nummer: 103b
+  titel: Loof nu, mijn ziel, de Here (canon)
+- nummer: 103c
+  titel: Loof de Koning, heel mijn wezen
+- nummer: 103d
+  titel: Barmhartige Heer, genadige God
+- nummer: 103e
+  titel: Bless the Lord, my soul
+- nummer: '104'
+  titel: Mijn ziel, verheerlijk God om zijne macht
+- nummer: 104a
+  titel: Zend Ge uw ademtocht, uw werken ontstaan
+- nummer: '105'
+  titel: Loof God de Heer, en laat ons blijde
+- nummer: '106'
+  titel: Loof nu de Heer, want Hij is goed
+- nummer: '107'
+  titel: Gods goedheid houdt ons staande
+- nummer: '108'
+  titel: Mijn hart is, Heer, in U gerust
+- nummer: '109'
+  titel: God die ik loof te allen tijde
+- nummer: '110'
+  titel: De Here God heeft tot mijn heer gesproken
+- nummer: '111'
+  titel: Van ganser harte loof ik Hem in 't midden van Jeruzalem
+- nummer: '112'
+  titel: God zij geloofd en hoog geprezen
+- nummer: '113'
+  titel: Prijs, halleluja, prijs den Heer
+- nummer: 113a
+  titel: Van de opgang der zon tot haar dalen
+- nummer: 113b
+  titel: De naam des Heren zij geprezen
+- nummer: '114'
+  titel: Toen Israël uit Egypteland ging
+- nummer: 114a
+  titel: Het volk dat uit Egypte trok
+- nummer: '115'
+  titel: Niet ons, o Heer, niet ons zij eer gewijd
+- nummer: '116'
+  titel: God heb ik lief, want die getrouwe Heer
+- nummer: '117'
+  titel: Loof, alle volken, loof de Heer
+- nummer: 117a
+  titel: Gij volken loof uw God en Heer
+- nummer: 117b
+  titel: Halleluja. Volkeren, loof de Heer
+- nummer: 117c
+  titel: Alle volken, huldig de Heer
+- nummer: 117d
+  titel: Laudate omnes gentes
+- nummer: '118'
+  titel: Laat ieder 's Heren goedheid prijzen
+- nummer: 118a
+  titel: Mijn God zijt Gij, U wil ik danken
+- nummer: '119'
+  titel: Welzalig wie de rechte wegen gaan
+- nummer: 119a
+  titel: Uw woord omvat mijn leven
+- nummer: 119b
+  titel: Een lamp voor mijn voet is uw woord
+- nummer: '120'
+  titel: Ik hief mijn stem in vrees en beven
+- nummer: '121'
+  titel: Ik sla mijn ogen op en zie
+- nummer: 121a
+  titel: Mijn hulp komt van God
+- nummer: 121b
+  titel: Onze hulp komt van de Levende
+- nummer: '122'
+  titel: Hoe sprong mijn hart hoog op in mij
+- nummer: 122a
+  titel: Laten wij gaan naar het huis van de Heer
+- nummer: '123'
+  titel: Tot U, die zetelt in de hemel hoog
+- nummer: '124'
+  titel: Laat Israël nu zeggen blij van geest
+- nummer: 124a
+  titel: Was Hij, de Heer, niet voor ons geweest
+- nummer: '125'
+  titel: Wie op de Here God vertrouwen
+- nummer: '126'
+  titel: Toen God de Heer uit 's vijands macht
+- nummer: 126a
+  titel: Als God ons thuisbrengt uit onze ballingschap
+- nummer: 126b
+  titel: Bracht niet de Heer Sion terecht
+- nummer: '127'
+  titel: Wanneer de Heer het huis niet bouwt
+- nummer: '128'
+  titel: Welzalig is een ieder die God van harte vreest
+- nummer: '129'
+  titel: Zij hebben immer van mijn jeugd af aan
+- nummer: '130'
+  titel: Uit diepten van ellende roep ik tot U, o Heer
+- nummer: 130a
+  titel: Uit angst en nood stijgt mijn gebed
+- nummer: 130b
+  titel: De Heer is steeds barmhartig
+- nummer: 130c
+  titel: Uit de diepten roep ik U
+- nummer: 130d
+  titel: Uit de diepten roep ik U (reciteerpsalm)
+- nummer: '131'
+  titel: O Heer, er is geen trots in mij
+- nummer: 131a
+  titel: U helpt mij, Heer, mijn trots te vergeten
+- nummer: '132'
+  titel: Heer, denk aan David en zijn eed
+- nummer: '133'
+  titel: Zie toch hoe goed, hoe lieflijk is 't dat zonen
+- nummer: '134'
+  titel: Gij dienaars aan de Heer gewijd
+- nummer: 134a
+  titel: Zegen de Levende nacht aan nacht
+- nummer: '135'
+  titel: Halleluja! loof de Heer
+- nummer: '136'
+  titel: Loof de Heer, want Hij is goed
+- nummer: '137'
+  titel: Aan Babels stromen zaten wij gevangen
+- nummer: 137a
+  titel: Toen wij zaten langs het water
+- nummer: 137b
+  titel: By the waters of Babylon
+- nummer: '138'
+  titel: U loof ik, Heer, met hart en ziel
+- nummer: '139'
+  titel: Heer, die mij ziet zoals ik ben
+- nummer: 139a
+  titel: Gij kent mij, Heer, leer mij U kennen
+- nummer: 139b
+  titel: Heer, U doorgrondt en kent mij
+- nummer: 139c
+  titel: Ontwaak ik, nog ben ik bij U
+- nummer: 139d
+  titel: La ténèbre n'est point ténèbre / Heel het duister is vol van luister
+  pagina: La ténèbre n'est point ténèbre
+- nummer: '140'
+  titel: Bescherm mij, Heer, behoed mijn leven
+- nummer: '141'
+  titel: U, Heer, roep ik, U geldt mijn smeken
+- nummer: '142'
+  titel: Tot God de Heer hief ik mijn stem
+- nummer: '143'
+  titel: O Here, hoor naar mijn gebeden
+- nummer: '144'
+  titel: Gezegend zij de Heer, die te allen tijde
+- nummer: '145'
+  titel: O Heer, mijn God, Gij koning van 't heelal
+- nummer: 145a
+  titel: Aller Augen warten auf dich, Herre
+- nummer: 145b
+  titel: Dichtbij is God voor wie Hem roepen
+- nummer: '146'
+  titel: Zing, mijn ziel, voor God uw Here
+- nummer: 146a
+  titel: Laat ons nu vrolijk zingen
+- nummer: 146b
+  titel: Laat ons nu vrolijk zingen (canon)
+- nummer: 146c
+  titel: Alles wat adem heeft love de Here
+- nummer: '147'
+  titel: Lof zij den Heer, goed is het leven
+- nummer: '148'
+  titel: Halleluja! Prijs God en zing
+- nummer: '149'
+  titel: Halleluja! laat opgetogen
+- nummer: '150'
+  titel: Loof God, loof Hem overal
+- nummer: 150a
+  titel: Geprezen zij God
+- nummer: 150b
+  titel: Alles wat adem heeft, love de Heer
+- nummer: '151'
+  titel: Ik zing voor de Heer en ik prijs zijn gezag
+  rubriek: Cantica
+- nummer: '152'
+  titel: Mijn hart verheugt zich zeer
+  rubriek: Cantica
+- nummer: '153'
+  titel: Vol vreugde put je water
+  rubriek: Cantica
+- nummer: 154a
+  titel: Gij werken des Heren, zegen de Heer
+  rubriek: Cantica
+- nummer: 154b
+  titel: Heel de schepping, prijs de Heer
+  rubriek: Cantica
+- nummer: '155'
+  titel: Zijt Gij mijn God
+  rubriek: Cantica
+- nummer: '156'
+  titel: Ik heb verstaan, Heer, wat Gij hebt gezegd
+  rubriek: Cantica
+- nummer: 157a
+  titel: Mijn ziel maakt groot de Heer
+  rubriek: Cantica
+- nummer: 157b
+  titel: Iedere tijd opnieuw gaat zijn genade
+  rubriek: Cantica
+- nummer: 157c
+  titel: Met hart en ziel maak ik Hem groot (Willem Vogel)
+  pagina: Met hart en ziel maak ik Hem groot
+  rubriek: Cantica
+- nummer: 157d
+  titel: Met hart en ziel maak ik Hem groot (Christiaan Winter)
+  pagina: Met hart en ziel maak ik Hem groot
+  rubriek: Cantica
+- nummer: 157e
+  titel: De Barmhartige ziet naar mij om
+  rubriek: Cantica
+- nummer: 158a
+  titel: God zij geloofd uit alle macht
+  rubriek: Cantica
+- nummer: 158b
+  titel: Een schoot van ontferming is onze God
+  rubriek: Cantica
+- nummer: 158c
+  titel: Gezegend de Heer, gezegend Isrels God
+  rubriek: Cantica
+- nummer: 159a
+  titel: Nu is het woord gezegd
+  rubriek: Cantica
+- nummer: 159b
+  titel: Nu laat Gij, Heer, mij gaan
+  rubriek: Cantica
+- nummer: 159c
+  titel: De glorie van de Eeuwige zal worden onthuld
+  rubriek: Cantica
+- nummer: 160a
+  titel: Die rechtens God gelijk
+  rubriek: Cantica
+- nummer: 160b
+  titel: Laat onder u de gezindheid zijn
+  rubriek: Cantica
+- nummer: '161'
+  titel: Christus gaat voor alles uit
+  rubriek: Cantica
+- nummer: '162'
+  titel: In het begin lag de aarde verloren
+  rubriek: Bijbelse vertelliederen
+- nummer: 163a
+  titel: Zeshonderd jaar is Noach oud (de Sutter)
+  rubriek: Bijbelse vertelliederen
+- nummer: 163b
+  titel: Zeshonderd jaar is Noach oud (Bos)
+  rubriek: Bijbelse vertelliederen
+- nummer: '164'
+  titel: Zij is een vrouw van naam in Israël
+  rubriek: Bijbelse vertelliederen
+- nummer: '165'
+  titel: Wat moet je met die zilveren schaal
+  rubriek: Bijbelse vertelliederen
+- nummer: 166a
+  titel: Hij wandelt in zijn koningsjas
+  rubriek: Bijbelse vertelliederen
+- nummer: 166b
+  titel: Jozef zoekt zijn grote broers
+  rubriek: Bijbelse vertelliederen
+- nummer: '167'
+  titel: Weet jij ook waar Mozes is
+  rubriek: Bijbelse vertelliederen
+- nummer: '168'
+  titel: When Israel was in Egypt's land
+  rubriek: Bijbelse vertelliederen
+- nummer: '169'
+  titel: De koning van Egypteland
+  rubriek: Bijbelse vertelliederen
+- nummer: '170'
+  titel: Samuël, Samuël, lig je te dromen
+  rubriek: Bijbelse vertelliederen
+- nummer: '171'
+  titel: David werd gekozen boven alles uit
+  rubriek: Bijbelse vertelliederen
+- nummer: '172'
+  titel: Een rijke man, een man van niets
+  rubriek: Bijbelse vertelliederen
+- nummer: '173'
+  titel: Kom mee, zei David, allemaal
+  rubriek: Bijbelse vertelliederen
+- nummer: '174'
+  titel: Naäman woonde in het land naast Israël
+  rubriek: Bijbelse vertelliederen
+- nummer: '175'
+  titel: Wij hebben een sterke stad
+  rubriek: Bijbelse vertelliederen
+- nummer: '176'
+  titel: Om Sions wil zwijg ik niet stil
+  rubriek: Bijbelse vertelliederen
+- nummer: 176a
+  titel: Om Sions wil zwijg ik niet stil (canon)
+  rubriek: Bijbelse vertelliederen
+- nummer: '177'
+  titel: Daar komt de man uit Anatot
+  rubriek: Bijbelse vertelliederen
+- nummer: '178'
+  titel: Wie wil uit zijn hokje komen
+  rubriek: Bijbelse vertelliederen
+- nummer: '179'
+  titel: Meisje sta op
+  rubriek: Bijbelse vertelliederen
+- nummer: '180'
+  titel: De heer gaat naar het buitenland
+  rubriek: Bijbelse vertelliederen
+- nummer: '181'
+  titel: Een heel klein zaadje
+  rubriek: Bijbelse vertelliederen
+- nummer: '182'
+  titel: Blinde man, ga voort gij
+  rubriek: Bijbelse vertelliederen
+- nummer: '183'
+  titel: Een zaaier zaaide zaad in 't rond
+  rubriek: Bijbelse vertelliederen
+- nummer: '184'
+  titel: De herder heeft zich niet vergist
+  rubriek: Bijbelse vertelliederen
+- nummer: '185'
+  titel: Een jongen met een grote mond
+  rubriek: Bijbelse vertelliederen
+- nummer: '186'
+  titel: Er is geen plaats
+  rubriek: Bijbelse vertelliederen
+- nummer: '187'
+  titel: Runderen, schapen en duiven te koop
+  rubriek: Bijbelse vertelliederen
+- nummer: '188'
+  titel: Bij de Jakobsbron
+  rubriek: Bijbelse vertelliederen
+- nummer: '189'
+  titel: Daar gaat Saulus
+  rubriek: Bijbelse vertelliederen
+- nummer: 190a
+  titel: Orde voor een getijdengebed
+  rubriek: Orden
+- nummer: 190b
+  titel: Orde voor een getijdengebed voor groepen
+  rubriek: Orden
+- nummer: 190c
+  titel: Afsluiting van een avondbijeenkomst
+  rubriek: Orden
+- nummer: 190d
+  titel: Opening of afsluiting van een bijeenkomst
+  rubriek: Orden
+- nummer: '191'
+  titel: Vaste gezangen voor een avondgebed volgens de Anglicaanse traditie
+  rubriek: Orden
+- nummer: 192a
+  titel: Nu de avond valt
+  rubriek: Bij de gebedsdiensten
+- nummer: 192b
+  titel: Nu hier de avond valt
+  rubriek: Bij de gebedsdiensten
+- nummer: '193'
+  titel: God, kom mij te hulp (IWVL)
+  rubriek: Bij de gebedsdiensten
+- nummer: '194'
+  titel: Onze hulp is in de naam van de Heer (IWVL)
+  rubriek: Bij de gebedsdiensten
+- nummer: '195'
+  titel: Ere zij de Vader en de Zoon
+  rubriek: Bij de gebedsdiensten
+- nummer: '196'
+  titel: In uw handen, Heer, beveel ik mijn leven
+  rubriek: Bij de gebedsdiensten
+- nummer: '197'
+  titel: Gij die het sprakeloze bidden hoort
+  rubriek: Bij de gebedsdiensten
+- nummer: '198'
+  titel: Heer, laat mijn woorden stijgen
+  rubriek: Bij de gebedsdiensten
+- nummer: '199'
+  titel: Koester de namen die wij hier gedenken
+  rubriek: Bij de gebedsdiensten
+- nummer: '200'
+  titel: Wek uw kracht
+  pagina: Wek uw kracht en kom ons bevrijden
+  rubriek: Bij de gebedsdiensten
+- nummer: '201'
+  titel: Die ons gedenkt
+  rubriek: Bij de gebedsdiensten
+- nummer: '202'
+  titel: Blijf bij ons, want het is avond
+  rubriek: Bij de gebedsdiensten
+- nummer: '203'
+  titel: De Heer schenke ons zijn zegen
+  rubriek: Bij de gebedsdiensten
+- nummer: '204'
+  titel: Gij bron van tijd en eeuwigheid
+  rubriek: Morgen
+- nummer: '205'
+  titel: Daar kraait een haan, een goed bericht
+  rubriek: Morgen
+- nummer: '206'
+  titel: De zon gaat op in gouden schijn
+  rubriek: Morgen
+- nummer: '207'
+  titel: De trouw en goedheid van de Heer
+  rubriek: Morgen
+- nummer: '208'
+  titel: Nu wordt het licht, de dag breekt aan
+  rubriek: Morgen
+- nummer: '209'
+  titel: Heer Jezus, o Gij dageraad
+  rubriek: Morgen
+- nummer: '210'
+  titel: God van hemel, zee en aarde
+  rubriek: Morgen
+- nummer: '211'
+  titel: De gouden zonne heeft overwonnen
+  rubriek: Morgen
+- nummer: '212'
+  titel: Laten wij zingend deze dag beginnen
+  rubriek: Morgen
+- nummer: '213'
+  titel: Morgenglans der eeuwigheid
+  rubriek: Morgen
+- nummer: '214'
+  titel: Het licht dat weer opnieuw begon
+  rubriek: Morgen
+- nummer: '215'
+  titel: Ontwaak, o mens, de dag breekt aan
+  rubriek: Morgen
+- nummer: '216'
+  titel: Dit is een morgen als ooit de eerste
+  rubriek: Morgen
+- nummer: '217'
+  titel: De dag gaat open voor het woord des Heren
+  rubriek: Morgen
+- nummer: '218'
+  titel: Dank U voor deze nieuwe morgen
+  rubriek: Morgen
+- nummer: '219'
+  titel: Licht om te leven
+  rubriek: Morgen
+- nummer: '220'
+  titel: Zoals een bloem zijn kelk heft naar de zon
+  rubriek: Morgen
+- nummer: '221'
+  titel: Zo vriendelijk en veilig als het licht
+  rubriek: Morgen
+- nummer: '222'
+  titel: De morgen is een vroege vriend
+  rubriek: Morgen
+- nummer: '223'
+  titel: Opstaan, morgen, weg je sluiers, dans
+  rubriek: Morgen
+- nummer: '224'
+  titel: Elke dag vertelt over God de Heer
+  rubriek: Morgen
+- nummer: '225'
+  titel: Zingen wij van harte zeer
+  rubriek: Maaltijd
+- nummer: '226'
+  titel: Dank U voor uw overvloed
+  rubriek: Maaltijd
+- nummer: '227'
+  titel: Loof de Heer, want Hij is goed (Heeger)
+  rubriek: Maaltijd
+- nummer: '228'
+  titel: Gezegend ben Jij
+  rubriek: Maaltijd
+- nummer: '229'
+  titel: Gezegend zijt Gij, eeuwige God
+  rubriek: Maaltijd
+- nummer: '230'
+  titel: Het eten staat op tafel klaar
+  rubriek: Maaltijd
+- nummer: '231'
+  titel: Dank U, dat wij samen eten
+  rubriek: Maaltijd
+- nummer: '232'
+  titel: Heer, blijf bij ons
+  rubriek: Maaltijd
+- nummer: '233'
+  titel: Wat klaarstaat op de tafel
+  rubriek: Maaltijd
+- nummer: '234'
+  titel: Die met ons deelt
+  rubriek: Maaltijd
+- nummer: '235'
+  titel: Voor alle goede gaven
+  rubriek: Maaltijd
+- nummer: '236'
+  titel: O, Schepper God, die alles grondt
+  rubriek: Avond
+- nummer: '237'
+  titel: O zalig licht, Drievuldigheid
+  rubriek: Avond
+- nummer: '238'
+  titel: Vriendelijk licht van de heilige glorie
+  rubriek: Avond
+- nummer: '239'
+  titel: O Christus die de zonne zijt
+  rubriek: Avond
+- nummer: '240'
+  titel: Blijf bij ons, Jezus, onze Heer
+  rubriek: Avond
+- nummer: '241'
+  titel: Gij die mijn liefste kleinood zijt
+  rubriek: Avond
+- nummer: '242'
+  titel: Nu is de dag voorbij gegaan
+  rubriek: Avond
+- nummer: '243'
+  titel: O Heer mijn God, ook deze nacht
+  rubriek: Avond
+- nummer: '244'
+  titel: Nu is de dag ten einde
+  rubriek: Avond
+- nummer: '245'
+  titel: '''k Wil U, o God, mijn dank betalen'
+  rubriek: Avond
+- nummer: 246a
+  titel: Der Mond ist aufgegangen
+  rubriek: Avond
+- nummer: 246b
+  titel: De maan is opgekomen
+  rubriek: Avond
+- nummer: '247'
+  titel: Blijf mij nabij, wanneer het duister daalt
+  rubriek: Avond
+- nummer: '248'
+  titel: De dag, door uwe gunst ontvangen
+  rubriek: Avond
+- nummer: '249'
+  titel: All night, all day
+  rubriek: Avond
+- nummer: '250'
+  titel: Ik leg mij in uw hoede neer
+  rubriek: Avond
+- nummer: '251'
+  titel: Blijf bij ons, reisgenoot
+  rubriek: Avond
+- nummer: '252'
+  titel: De avondwind draagt deze dag
+  rubriek: Avond
+- nummer: '253'
+  titel: De zon daalt in de zee
+  rubriek: Avond
+- nummer: '254'
+  titel: Vriendelijk licht, dat heel de dag
+  rubriek: Avond
+- nummer: '255'
+  titel: Gij volgt ons uit Jeruzalem
+  rubriek: Avond
+- nummer: '256'
+  titel: Bleib mit deiner Gnade bei uns
+  rubriek: Avond
+- nummer: '257'
+  titel: Night has fallen / Nu het avond is
+  pagina: Night has fallen
+  rubriek: Avond
+- nummer: '258'
+  titel: De dag gaat nu bij ons vandaan
+  rubriek: Avond
+- nummer: '259'
+  titel: Zend ons een engel in de nacht
+  rubriek: Avond
+- nummer: '260'
+  titel: Wie blijft er waken als ik ga slapen
+  rubriek: Avond
+- nummer: '261'
+  titel: Licht, verlaat ons niet
+  rubriek: Avond
+- nummer: '262'
+  titel: Deze dag, het werk gedaan
+  rubriek: Avond
+- nummer: '263'
+  titel: Wees Gij mijn toevlucht
+  rubriek: Avond
+- nummer: '264'
+  titel: Er is een dag voorbij gegaan
+  rubriek: Avond
+- nummer: '265'
+  titel: Gij waakt en draagt
+  rubriek: Avond
+- nummer: '266'
+  titel: Die ons schiep
+  rubriek: Avond
+- nummer: '267'
+  titel: Wees bij ons, wees ons een geleide
+  rubriek: Avond
+- nummer: '268'
+  titel: Goede herder, als wij slapen
+  rubriek: Avond
+- nummer: '269'
+  titel: Als ik slaap
+  rubriek: Avond
+- nummer: '270'
+  titel: De vaste gezangen voor de liturgie
+  pagina: null
+  rubriek: Vaste gezangen voor de liturgie
+- nummer: 270a
+  titel: Kyrie en Gloria Kyrie eleison / Glorie aan God in den hoge
+  pagina: Kyrie en gloria (Luthers)
+  rubriek: Vaste gezangen voor de liturgie
+- nummer: 270b
+  titel: Gebedsgroet De Heer zij met u / De Heer zal bij u zijn
+  pagina: Gebedsgroet (Luthers)
+  rubriek: Vaste gezangen voor de liturgie
+- nummer: 270c
+  titel: Halleluja
+  pagina: Halleluja (Luthers)
+  rubriek: Vaste gezangen voor de liturgie
+- nummer: 270d
+  titel: Schriftacclamatie Lof zij U, o Christus
+  pagina: Lof zij U, o Christus (Luthers)
+  rubriek: Vaste gezangen voor de liturgie
+- nummer: 270e
+  titel: Beurtzang bij de prefatie Vrede zij met u
+  pagina: Vrede zij met u (Luthers)
+  rubriek: Vaste gezangen voor de liturgie
+- nummer: 270f
+  titel: Sanctus en Benedictus Heilig, heilig, heilig is God
+  pagina: Heilig, heilig, heilig is God (Luthers)
+  rubriek: Vaste gezangen voor de liturgie
+- nummer: 270g
+  titel: Agnus Dei Lam van God, o Christus
+  pagina: Lam van God, o Christus (Luthers)
+  rubriek: Vaste gezangen voor de liturgie
+- nummer: 270h
+  titel: Postcommunio Dank de Heer, want Hij is vriendelijk
+  pagina: Dank de Heer, want Hij is vriendelijk (Luthers)
+  rubriek: Vaste gezangen voor de liturgie
+- nummer: 270j
+  titel: Zending en zegen Ga heen in de vrede van de Heer
+  pagina: Ga heen in de vrede van de Heer (Luthers)
+  rubriek: Vaste gezangen voor de liturgie
+- nummer: '271'
+  titel: Jezus Christus is het licht van God
+  rubriek: Aanvang
+- nummer: '272'
+  titel: Wij zoeken in uw huis uw aangezicht, o Here
+  rubriek: Aanvang
+- nummer: '273'
+  titel: Loof God, die zegent al wat leeft
+  rubriek: Aanvang
+- nummer: '274'
+  titel: Wij komen hier ter ere van uw naam
+  rubriek: Aanvang
+- nummer: '275'
+  titel: Heer onze Heer, hoe zijt Gij aanwezig
+  rubriek: Aanvang
+- nummer: '276'
+  titel: Zomaar een dak
+  rubriek: Aanvang
+- nummer: '277'
+  titel: Die ons voor het licht gemaakt hebt
+  rubriek: Aanvang
+- nummer: '278'
+  titel: Dit huis vol mensen
+  rubriek: Aanvang
+- nummer: '279'
+  titel: Met koning David zingen wij
+  rubriek: Aanvang
+- nummer: '280'
+  titel: De vreugde voert ons naar dit huis
+  rubriek: Aanvang
+- nummer: '281'
+  titel: Wij zoeken hier uw aangezicht
+  rubriek: Aanvang
+- nummer: '282'
+  titel: Genesteld aan uw hart
+  rubriek: Aanvang
+- nummer: '283'
+  titel: In de veelheid van geluiden
+  rubriek: Aanvang
+- nummer: '284'
+  titel: Christus, Gij zijt het licht in ons leven
+  rubriek: Aanvang
+- nummer: '285'
+  titel: Het licht is ons voorgegaan
+  rubriek: Aanvang
+- nummer: '286'
+  titel: Waar de mensen dwalen in het donker
+  rubriek: Aanvang
+- nummer: '287'
+  titel: Rond het licht dat leven doet
+  rubriek: Aanvang
+- nummer: '288'
+  titel: Goedemorgen, welkom allemaal
+  rubriek: Aanvang
+- nummer: '289'
+  titel: Heer, het licht van uw liefde schittert
+  rubriek: Aanvang
+- nummer: '290'
+  titel: Licht van Pasen
+  rubriek: Aanvang
+- nummer: 291a
+  titel: Onze hulp is in de naam van de Heer (Pasveer)
+  rubriek: Drempelgebed
+- nummer: 291b
+  titel: Onze hulp is in de naam van de Heer (Sikkema)
+  rubriek: Drempelgebed
+- nummer: 291c
+  titel: Onze hulp is in de naam van de Heer (Huibers)
+  pagina: null
+  rubriek: Drempelgebed
+- nummer: 291d
+  titel: Onze hulp is in de naam van de Heer (Vogel)
+  rubriek: Drempelgebed
+- nummer: '292'
+  titel: Onderricht mij in uw woorden
+  rubriek: Drempelgebed
+- nummer: '293'
+  titel: Hoor mijn stem, Heer
+  rubriek: Drempelgebed
+- nummer: '294'
+  titel: Wees hier aanwezig (IWVL)
+  rubriek: Drempelgebed
+- nummer: '295'
+  titel: Wees hier aanwezig, woord ons gegeven
+  rubriek: Drempelgebed
+- nummer: '296'
+  titel: Die de morgen ontbood
+  rubriek: Drempelgebed
+- nummer: '297'
+  titel: Kom tot ons, God
+  rubriek: Drempelgebed
+- nummer: '298'
+  titel: Eeuwige, onze God
+  rubriek: Drempelgebed
+- nummer: 299a
+  titel: Kyrie en Gloria
+  pagina: Kyrie en Gloria (Mehrtens)
+  rubriek: Ordinarium in een zetting van Frits Mehrtens
+- nummer: 299b
+  titel: Kyrie en Gloria
+  pagina: Kyrie en Gloria (de Sutter)
+  rubriek: Ordinarium in een zetting van Ignace de Sutter
+- nummer: 299c
+  titel: Kyrie en Gloria
+  pagina: Kyrie en Gloria (van der Putt)
+  rubriek: De Markusmis van Floris van der Putt
+- nummer: 299d
+  titel: Kyrie en Gloria
+  pagina: Kyrie en Gloria (Vogel)
+  rubriek: Ordinarium in meerstemmige zetting van Willem Vogel (ook bekend als De Vogelmis)
+- nummer: 299e
+  titel: Kyrie- en Gloriahymne
+  pagina: Kyrie- en Gloriahymne (U alle eer)
+  rubriek: Het gemeente-ordinarium U alle eer, tekstbewerking Sytze de Vries, muziek Willem Vogel
+- nummer: 299f
+  titel: Kyrie- en Gloriahymne
+  pagina: Kyrie- en Gloriahymne (Glorie de Eeuwige)
+  rubriek: Het ordinarium Glorie de Eeuwige, tekstbewerking Sytze de Vries, muziek Willem Vogel
+- nummer: 299g
+  titel: Kyrie en Gloria
+  pagina: Kyrie en Gloria (Winter)
+  rubriek: Het ordinarium Op de berg, tekstbewerking Andries Govaart, muziek Christiaan Winter
+- nummer: 299h
+  titel: Kyrie en Gloria (Straatsburg)
+  rubriek: Kyrie en Gloria
+- nummer: 299j
+  titel: Om de mensen en de dieren
+  rubriek: Kyrie en Gloria
+- nummer: 299k
+  titel: Eer aan God
+  pagina: Eer aan God (Ruessink)
+  rubriek: Kyrie en Gloria
+- nummer: 300a
+  titel: Heer Jezus, koning en gezalfde Gods
+  rubriek: Kyrie en Gloria
+- nummer: 300b
+  titel: God van ons leven, open ons hart
+  rubriek: Kyrie en Gloria
+- nummer: 300c
+  titel: Ontferm u over de aarde
+  rubriek: Kyrie en Gloria
+- nummer: 301a
+  titel: Kyrie eleison (orthodox)
+  rubriek: Kyrie en Gloria
+- nummer: 301b
+  titel: Kyrie eleison (Weiss)
+  rubriek: Kyrie en Gloria
+- nummer: 301c
+  titel: Kyrie eleison (de Sutter)
+  rubriek: Kyrie en Gloria
+- nummer: 301d
+  titel: Kyrie eleison (Beuerle)
+  rubriek: Kyrie en Gloria
+- nummer: 301e
+  titel: Kyrie eleison (Gelineau)
+  rubriek: Kyrie en Gloria
+- nummer: 301f
+  titel: Heer, ontferm u (Vogel)
+  rubriek: Kyrie en Gloria
+- nummer: 301g
+  titel: Kyrie eleison (Berthier)
+  rubriek: Kyrie en Gloria
+- nummer: 301h
+  titel: Kyrie (Toolan)
+  rubriek: Kyrie en Gloria
+- nummer: 301j
+  titel: Kyrie eleison (Reindorf)
+  rubriek: Kyrie en Gloria
+- nummer: 301k
+  titel: Kyrie eleison (Bell)
+  rubriek: Kyrie en Gloria
+- nummer: '302'
+  titel: God in den hoog' alleen zij eer
+  rubriek: Kyrie en Gloria
+- nummer: 302a
+  titel: God in den hoog' alleen zij eer (canon)
+  rubriek: Kyrie en Gloria
+- nummer: '303'
+  titel: Zonne en maan
+  rubriek: Kyrie en Gloria
+- nummer: '304'
+  titel: Zing van de Vader die in den beginne
+  rubriek: Kyrie en Gloria
+- nummer: '305'
+  titel: Alle eer en alle glorie
+  rubriek: Kyrie en Gloria
+- nummer: '306'
+  titel: Ere wie ere toekomt
+  rubriek: Kyrie en Gloria
+- nummer: '307'
+  titel: Glorie aan God in de hoge
+  rubriek: Kyrie en Gloria
+- nummer: '308'
+  titel: Gloria in excelsis
+  rubriek: Kyrie en Gloria
+- nummer: '309'
+  titel: Zing nu verheugd een vrolijk lied
+  rubriek: Kyrie en Gloria
+- nummer: 309a
+  titel: Gloria a Dios / God alle eer
+  pagina: Gloria a Dios/God alle eer
+  rubriek: Kyrie en Gloria
+- nummer: '310'
+  titel: Eén is de Heer, de God der goden
+  rubriek: Tien Woorden
+- nummer: '311'
+  titel: Wij kiezen voor de vrijheid
+  rubriek: Tien Woorden
+- nummer: '312'
+  titel: Wij geloven met hart en ziel
+  rubriek: Tien Woorden
+- nummer: '313'
+  titel: Een rijke schat van wijsheid
+  rubriek: Rond de Schriften
+- nummer: '314'
+  titel: Here Jezus, om uw woord
+  rubriek: Rond de Schriften
+- nummer: '315'
+  titel: Heb dank, o God van alle leven
+  rubriek: Rond de Schriften
+- nummer: '316'
+  titel: Het woord dat u ten leven riep
+  rubriek: Rond de Schriften
+- nummer: '317'
+  titel: Grote God, Gij hebt het zwijgen
+  rubriek: Rond de Schriften
+- nummer: '318'
+  titel: Het woord brengt de waarheid teweeg
+  rubriek: Rond de Schriften
+- nummer: '319'
+  titel: Alles wat er staat geschreven
+  rubriek: Rond de Schriften
+- nummer: '320'
+  titel: Wie oren om te horen heeft
+  rubriek: Rond de Schriften
+- nummer: '321'
+  titel: Niet als een storm, als een vloed
+  rubriek: Rond de Schriften
+- nummer: '322'
+  titel: Die chaos schiep tot mensenland
+  rubriek: Rond de Schriften
+- nummer: '323'
+  titel: Hoor. Maar ik kan niet horen
+  rubriek: Rond de Schriften
+- nummer: '324'
+  titel: Wat vrolijk over U geschreven staat
+  rubriek: Rond de Schriften
+- nummer: '325'
+  titel: Dat woord, waarin ons richting werd gegeven
+  rubriek: Rond de Schriften
+- nummer: '326'
+  titel: Van ver, van oudsher aangereikt
+  rubriek: Rond de Schriften
+- nummer: '327'
+  titel: Hierheen, dorstigen
+  rubriek: Rond de Schriften
+- nummer: '328'
+  titel: Gij wacht op ons
+  rubriek: Rond de Schriften
+- nummer: '329'
+  titel: O Heer God, erbarmend, genadig
+  rubriek: Rond de Schriften
+- nummer: '330'
+  titel: Woord dat ruimte schept
+  rubriek: Rond de Schriften
+- nummer: '331'
+  titel: Roep onze namen
+  rubriek: Rond de Schriften
+- nummer: '332'
+  titel: Heer, laat uw woord spreken
+  rubriek: Rond de Schriften
+- nummer: '333'
+  titel: Kom, Geest van God
+  rubriek: Rond de Schriften
+- nummer: '334'
+  titel: Het woord dat ik jou geef
+  rubriek: Rond de Schriften
+- nummer: '335'
+  titel: Hoor het woord
+  rubriek: Rond de Schriften
+- nummer: '336'
+  titel: Open ons en raak ons aan
+  rubriek: Rond de Schriften
+- nummer: '337'
+  titel: Down the mountain the river flows
+  rubriek: Rond de Schriften
+- nummer: 338a
+  titel: Halleluja (IWVL)
+  rubriek: Halleluja
+- nummer: 338b
+  titel: Halleluja (Berthier)
+  rubriek: Halleluja
+- nummer: 338c
+  titel: Halleluja (Hlar Hay)
+  rubriek: Halleluja
+- nummer: 338d
+  titel: Halleluja. Uw woorden, Heer, zijn geest en leven
+  rubriek: Halleluja
+- nummer: 338e
+  titel: Halleluja (Rorate)
+  rubriek: Halleluja
+- nummer: 338f
+  titel: Halleluja. Bereid de weg van de Heer
+  rubriek: Halleluja
+- nummer: 338g
+  titel: Halleluja (Puer natus)
+  rubriek: Halleluja
+- nummer: 338h
+  titel: Halleluja. Ik verkondig u een tijding van vreugde
+  rubriek: Halleluja
+- nummer: 338j
+  titel: Halleluja. Verheug u allen
+  rubriek: Halleluja
+- nummer: 338k
+  titel: Halleluja (O Filii et Filiae)
+  rubriek: Halleluja
+- nummer: 338m
+  titel: Halleluja. Kom, o Geest, vervul ons hart met licht
+  rubriek: Halleluja
+- nummer: 339a
+  titel: U komt de lof toe
+  pagina: U komt de lof toe (Mehrtens)
+  rubriek: Ordinarium in een zetting van Frits Mehrtens
+- nummer: 339b
+  titel: U komt de lof toe
+  pagina: U komt de lof toe (de Sutter)
+  rubriek: Ordinarium in een zetting van Ignace de Sutter
+- nummer: 339c
+  titel: U komt de lof toe
+  pagina: U komt de lof toe (Vogel)
+  rubriek: Ordinarium in meerstemmige zetting van Willem Vogel (ook bekend als De Vogelmis)
+- nummer: 339d
+  titel: Acclamatie na de lezingen
+  pagina: Alleluia. Uw woord, vaste grond onder de voeten
+  rubriek: Het ordinarium Op de berg, tekstbewerking Andries Govaart, muziek Christiaan Winter
+- nummer: 339e
+  titel: Waardig zijt Gij, onze Heer en onze God
+  rubriek: Schriftacclamatie
+- nummer: 339f
+  titel: Heer, Gij hebt woorden van eeuwig leven
+  rubriek: Schriftacclamatie
+- nummer: 339g
+  titel: Woorden van leven
+  rubriek: Schriftacclamatie
+- nummer: 340a
+  titel: Wij geloven in één God
+  rubriek: Credo
+- nummer: 340b
+  titel: Ik geloof in God de Vader (van Westering)
+  rubriek: Credo
+- nummer: 340c
+  titel: Ik geloof in God, de almachtige Vader
+  rubriek: Credo
+- nummer: 340d
+  titel: Ik geloof in de levende God
+  rubriek: Credo
+- nummer: '341'
+  titel: Wij geloven allen in één God
+  rubriek: Credo
+- nummer: '342'
+  titel: In God de Vader op zijn troon
+  rubriek: Credo
+- nummer: '343'
+  titel: Geloofd zij God die heel de wereld tot leven wekt
+  rubriek: Credo
+- nummer: '344'
+  titel: Wij geloven één voor één
+  rubriek: Credo
+- nummer: '345'
+  titel: Gij hebt uw woord gegeven
+  rubriek: Belijdenis en Doop
+- nummer: '346'
+  titel: Roept God een mens tot leven
+  rubriek: Belijdenis en Doop
+- nummer: '347'
+  titel: Here Jezus, wij zijn nu
+  rubriek: Belijdenis en Doop
+- nummer: '348'
+  titel: Heer van uw kerk
+  rubriek: Belijdenis en Doop
+- nummer: '349'
+  titel: Heer, zie ons aarzelend staan
+  rubriek: Belijdenis en Doop
+- nummer: '350'
+  titel: Het water van de grote vloed
+  rubriek: Belijdenis en Doop
+- nummer: '351'
+  titel: In U zijn wij begrepen
+  rubriek: Belijdenis en Doop
+- nummer: '352'
+  titel: Jezus, meester aller dingen
+  rubriek: Belijdenis en Doop
+- nummer: '353'
+  titel: Nu heeft het oude leven afgedaan
+  rubriek: Belijdenis en Doop
+- nummer: '354'
+  titel: Jouw leven staat aan het begin
+  rubriek: Belijdenis en Doop
+- nummer: '355'
+  titel: Vol van vreugde, dankbaar voor het wonder
+  rubriek: Belijdenis en Doop
+- nummer: '356'
+  titel: O God die uit het water
+  rubriek: Belijdenis en Doop
+- nummer: '357'
+  titel: Heer, een nieuwgeboren kind
+  rubriek: Belijdenis en Doop
+- nummer: '358'
+  titel: Water, water van de doop
+  rubriek: Belijdenis en Doop
+- nummer: '359'
+  titel: Leven is gegeven
+  rubriek: Belijdenis en Doop
+- nummer: '360'
+  titel: Kom Schepper, Geest, daal tot ons neer
+  rubriek: Bevestiging ambtsdragers
+- nummer: '361'
+  titel: Er heeft een stem gesproken
+  rubriek: Bevestiging ambtsdragers
+- nummer: '362'
+  titel: Hij die gesproken heeft een woord dat gáát
+  rubriek: Bevestiging ambtsdragers
+- nummer: '363'
+  titel: Dat 's Heren zegen op u daal'
+  rubriek: Bevestiging ambtsdragers
+- nummer: '364'
+  titel: Hoor Gij ons aan
+  rubriek: Inzameling gaven
+- nummer: '365'
+  titel: Wij dragen onze gaven
+  rubriek: Inzameling gaven
+- nummer: '366'
+  titel: Maak sterk
+  rubriek: Inzameling gaven
+- nummer: 367a
+  titel: Heer, ontferm u (Gregoriaans)
+  rubriek: Gebedsacclamatie
+- nummer: 367b
+  titel: Heer, onze Heer (Farrant)
+  rubriek: Gebedsacclamatie
+- nummer: 367c
+  titel: Ontferm u God
+  rubriek: Gebedsacclamatie
+- nummer: 367d
+  titel: Kyrie eleison (Pasveer)
+  rubriek: Gebedsacclamatie
+- nummer: 367e
+  titel: Heer, onze God (van der Putt)
+  rubriek: Gebedsacclamatie
+- nummer: 367f
+  titel: Heer, verhoor mijn gebed
+  rubriek: Gebedsacclamatie
+- nummer: 367g
+  titel: Kom te hulp, sta op
+  rubriek: Gebedsacclamatie
+- nummer: 367h
+  titel: Wij bidden U
+  rubriek: Gebedsacclamatie
+- nummer: 367j
+  titel: Heer, hoor ons roepen
+  rubriek: Gebedsacclamatie
+- nummer: 367k
+  titel: Hoor ons bidden, God, en luister
+  rubriek: Gebedsacclamatie
+- nummer: 368a
+  titel: Kom, Heer, en wacht niet langer
+  rubriek: Gebedsacclamatie
+- nummer: 368b
+  titel: Dauw hemel, wolken regen heil
+  rubriek: Gebedsacclamatie
+- nummer: 368c
+  titel: Doe lichten over ons
+  rubriek: Gebedsacclamatie
+- nummer: 368d
+  titel: Houd mij in leven
+  rubriek: Gebedsacclamatie
+- nummer: 368e
+  titel: God in de hemelen
+  rubriek: Gebedsacclamatie
+- nummer: 368f
+  titel: God van leven en licht
+  rubriek: Gebedsacclamatie
+- nummer: 368g
+  titel: Adem van God
+  rubriek: Gebedsacclamatie
+- nummer: 368h
+  titel: Vervul ons met uw Geest
+  rubriek: Gebedsacclamatie
+- nummer: 368j
+  titel: Heer, hoor ons bidden
+  rubriek: Gebedsacclamatie
+- nummer: 369a
+  titel: Onze Vader (gregoriaans)
+  rubriek: Onze Vader
+- nummer: 369b
+  titel: Onze Vader in de hemel (Vogel)
+  rubriek: Onze Vader
+- nummer: 369c
+  titel: Onze Vader in de hemel (Beijer)
+  rubriek: Onze Vader
+- nummer: 369d
+  titel: Onze Vader in de hemel (Abdij Maria Toevlucht)
+  rubriek: Onze Vader
+- nummer: 369e
+  titel: Onze Vader in de hemel (Podt)
+  rubriek: Onze Vader
+- nummer: '370'
+  titel: Vader, die woont in hemels licht
+  rubriek: Onze Vader
+- nummer: '371'
+  titel: Onze Vader in de hemel (Zimmer)
+  rubriek: Onze Vader
+- nummer: '372'
+  titel: De Heer heeft zijn volk gevoed
+  rubriek: Maaltijd van de Heer
+- nummer: '373'
+  titel: O Jezus, uw gedachtenis
+  rubriek: Maaltijd van de Heer
+- nummer: '374'
+  titel: U, verborgen Christus, bid 'k eerbiedig aan
+  rubriek: Maaltijd van de Heer
+- nummer: '375'
+  titel: God zij gezegend! Laat ons dank bewijzen
+  rubriek: Maaltijd van de Heer
+- nummer: '376'
+  titel: Ziel, mijn ziel, aanvaard uw luister
+  rubriek: Maaltijd van de Heer
+- nummer: '377'
+  titel: Zoals ik ben, kom ik nabij
+  rubriek: Maaltijd van de Heer
+- nummer: '378'
+  titel: Sterk, Heer, de handen tot uw dienst
+  rubriek: Maaltijd van de Heer
+- nummer: '379'
+  titel: Breek ons, Heer, het brood
+  rubriek: Maaltijd van de Heer
+- nummer: '380'
+  titel: Gij, Jezus Christus, opgestegen
+  rubriek: Maaltijd van de Heer
+- nummer: '381'
+  titel: Genadig Heer, die al mijn zwakheid weet
+  rubriek: Maaltijd van de Heer
+- nummer: '382'
+  titel: O alle gij dorstigen, kom tot de stromen
+  rubriek: Maaltijd van de Heer
+- nummer: '383'
+  titel: Zeven was voldoende
+  rubriek: Maaltijd van de Heer
+- nummer: '384'
+  titel: Als koning opgetreden
+  rubriek: Maaltijd van de Heer
+- nummer: '385'
+  titel: De tafel van samen
+  rubriek: Maaltijd van de Heer
+- nummer: '386'
+  titel: Vier met alles wat in je is
+  rubriek: Maaltijd van de Heer
+- nummer: '387'
+  titel: Als wij weer het brood gaan breken
+  rubriek: Maaltijd van de Heer
+- nummer: '388'
+  titel: Voor ieder van ons een plaats aan de tafel
+  rubriek: Maaltijd van de Heer
+- nummer: '389'
+  titel: Het brood dat ons voor ogen staat
+  rubriek: Maaltijd van de Heer
+- nummer: '390'
+  titel: Het brood in de aarde gevonden
+  rubriek: Maaltijd van de Heer
+- nummer: '391'
+  titel: Hij ging van stad tot stad
+  rubriek: Maaltijd van de Heer
+- nummer: '392'
+  titel: Wie kent de eenvoud van het breken
+  rubriek: Maaltijd van de Heer
+- nummer: '393'
+  titel: Als ik in deze stille tijd
+  rubriek: Maaltijd van de Heer
+- nummer: '394'
+  titel: Hoog staat de paaskaars opgericht
+  rubriek: Maaltijd van de Heer
+- nummer: '395'
+  titel: Op de avond toen de uittocht
+  rubriek: Maaltijd van de Heer
+- nummer: '396'
+  titel: Vrede is het woord
+  rubriek: Maaltijd van de Heer
+- nummer: '397'
+  titel: Vrede gaat van hand tot hand
+  rubriek: Maaltijd van de Heer
+- nummer: '398'
+  titel: Steek je hand uit
+  rubriek: Maaltijd van de Heer
+- nummer: '399'
+  titel: Brood van leven
+  rubriek: Maaltijd van de Heer
+- nummer: '400'
+  titel: Voordat ik kan ontvangen brood en wijn
+  rubriek: Maaltijd van de Heer
+- nummer: '401'
+  titel: Beurtspraak tafelgebed
+  pagina: Beurtspraak tafelgebed (Winter)
+  rubriek: Het ordinarium Op de berg, tekstbewerking Andries Govaart, muziek Christiaan Winter
+- nummer: 402a
+  titel: Wij zegenen U, Vader
+  rubriek: Ordinarium in meerstemmige zetting van Willem Vogel (ook bekend als De Vogelmis)
+- nummer: 402b
+  titel: Wij danken U, Vader
+  rubriek: Maaltijd van de Heer
+- nummer: 403a
+  titel: Als wij dan eten van dit brood
+  pagina: Als wij dan eten van dit brood (Oosterhuis)
+  rubriek: Maaltijd van de Heer
+- nummer: 403b
+  titel: Gezegend zijt Gij levende God
+  rubriek: Maaltijd van de Heer
+- nummer: 403c
+  titel: Danken wij de goede God
+  rubriek: Maaltijd van de Heer
+- nummer: 403d
+  titel: Die wij kennen als een Vader
+  rubriek: Maaltijd van de Heer
+- nummer: 403e
+  titel: Breng dank aan God, want Hij is goed
+  rubriek: Maaltijd van de Heer
+- nummer: 404a
+  titel: Sanctus en Benedictus
+  pagina: Heilig, heilig, heilig (Mehrtens)
+  rubriek: Ordinarium in een zetting van Frits Mehrtens
+- nummer: 404b
+  titel: Sanctus en Benedictus
+  pagina: Heilig, heilig, heilig (de Sutter)
+  rubriek: Ordinarium in een zetting van Ignace de Sutter
+- nummer: 404c
+  titel: Sanctus en Benedictus
+  pagina: Heilig, heilig, heilig (Markusmis)
+  rubriek: De Markusmis van Floris van der Putt
+- nummer: 404d
+  titel: Sanctus en Benedictus
+  pagina: Heilig, heilig, heilig (Vogel)
+  rubriek: Ordinarium in meerstemmige zetting van Willem Vogel (ook bekend als De Vogelmis)
+- nummer: 404e
+  titel: Sanctus en Benedictus
+  pagina: Heilig, heilig, heilig (U alle eer)
+  rubriek: Het gemeente-ordinarium U alle eer, tekstbewerking Sytze de Vries, muziek Willem Vogel
+- nummer: 404f
+  titel: Sanctus en Benedictus
+  pagina: Laten wij zingen met engelen en machten (Glorie de Eeuwige)
+  rubriek: Het ordinarium Glorie de Eeuwige, tekstbewerking Sytze de Vries, muziek Willem Vogel
+- nummer: 404g
+  titel: Heilig
+  pagina: Heilig, heilig, heilig (Winter)
+  rubriek: Het ordinarium Op de berg, tekstbewerking Andries Govaart, muziek Christiaan Winter
+- nummer: '405'
+  titel: Heilig, heilig, heilig! Heer, God almachtig
+  rubriek: Maaltijd van de Heer
+- nummer: 406a
+  titel: Sanctus
+  rubriek: Maaltijd van de Heer
+- nummer: 406b
+  titel: Holy, holy, holy / Heilig, heilig, heilig
+  pagina: Holy, holy, holy/Heilig, heilig, heilig
+  rubriek: Maaltijd van de Heer
+- nummer: 406c
+  titel: Holy, holy, holy Lord
+  rubriek: Maaltijd van de Heer
+- nummer: 407a
+  titel: Zijn dood gedenken wij
+  rubriek: Maaltijd van de Heer
+- nummer: 407b
+  titel: Acclamatie bij de instellingswoorden
+  pagina: Als wij dan eten van dit brood (U alle eer/Glorie de Eeuwige)
+  rubriek: Het gemeente-ordinarium U alle eer, tekstbewerking Sytze de Vries, muziek Willem Vogel
+- nummer: 407c
+  titel: Acclamatie bij de instellingswoorden
+  pagina: De Leidsman ten leven is ondergegaan
+  rubriek: Het ordinarium Op de berg, tekstbewerking Andries Govaart, muziek Christiaan Winter
+- nummer: 407d
+  titel: Christus gestorven
+  rubriek: Maaltijd van de Heer
+- nummer: 408a
+  titel: Agnus Dei
+  pagina: Lam Gods, dat de zonden der wereld wegdraagt (Mehrtens)
+  rubriek: Ordinarium in een zetting van Frits Mehrtens
+- nummer: 408b
+  titel: Agnus Dei
+  pagina: Agnus Dei (de Sutter)
+  rubriek: Ordinarium in een zetting van Ignace de Sutter
+- nummer: 408c
+  titel: Agnus Dei
+  pagina: Agnus Dei (van der Putt)
+  rubriek: De Markusmis van Floris van der Putt
+- nummer: 408d
+  titel: Agnus Dei
+  pagina: Agnus Dei (Vogel)
+  rubriek: Ordinarium in meerstemmige zetting van Willem Vogel (ook bekend als De Vogelmis)
+- nummer: 408e
+  titel: Agnus Dei
+  pagina: Agnus Dei (U alle eer)
+  rubriek: Het gemeente-ordinarium U alle eer, tekstbewerking Sytze de Vries, muziek Willem Vogel
+- nummer: 408f
+  titel: Agnus Dei
+  pagina: Agnus Dei (Glorie de Eeuwige)
+  rubriek: Het ordinarium Glorie de Eeuwige, tekstbewerking Sytze de Vries, muziek Willem Vogel
+- nummer: 408g
+  titel: Lam Gods
+  pagina: Die zich breken laat
+  rubriek: Het ordinarium Op de berg, tekstbewerking Andries Govaart, muziek Christiaan Winter
+- nummer: '409'
+  titel: Lam van God, onschuldig
+  rubriek: Maaltijd van de Heer
+- nummer: '410'
+  titel: Lamb of God that take away
+  rubriek: Maaltijd van de Heer
+- nummer: '411'
+  titel: U, God, loven wij
+  rubriek: Te Deum
+- nummer: '412'
+  titel: Wij loven U, o God, belijden U als Heer
+  rubriek: Te Deum
+- nummer: '413'
+  titel: Grote God, wij loven U
+  rubriek: Te Deum
+- nummer: '414'
+  titel: Geef ons genadig, goede God
+  rubriek: Afsluiting
+- nummer: '415'
+  titel: Zegen ons, Algoede
+  rubriek: Afsluiting
+- nummer: '416'
+  titel: Ga met God en Hij zal met je zijn
+  rubriek: Afsluiting
+- nummer: '417'
+  titel: Frieden, Frieden
+  rubriek: Afsluiting
+- nummer: '418'
+  titel: God, schenk ons de kracht
+  rubriek: Afsluiting
+- nummer: '419'
+  titel: Wonen overal
+  rubriek: Afsluiting
+- nummer: '420'
+  titel: Groot is de wereld
+  rubriek: Afsluiting
+- nummer: '421'
+  titel: Vrede voor jou (Oosterhuis)
+  rubriek: Afsluiting
+- nummer: '422'
+  titel: Laat de woorden die we hoorden
+  rubriek: Afsluiting
+- nummer: '423'
+  titel: Nu wij uiteengaan
+  rubriek: Afsluiting
+- nummer: '424'
+  titel: Verzadigd de honger
+  rubriek: Afsluiting
+- nummer: '425'
+  titel: Vervuld van uw zegen
+  rubriek: Afsluiting
+- nummer: '426'
+  titel: God to enfold you / God zal je behoeden
+  pagina: God zal je behoeden
+  rubriek: Afsluiting
+- nummer: '427'
+  titel: Vonkje van hoop
+  rubriek: Afsluiting
+- nummer: '428'
+  titel: Life so full I give to you
+  rubriek: Afsluiting
+- nummer: 429a
+  titel: Zegen
+  pagina: De Levende richt zich op
+  rubriek: Het ordinarium Op de berg, tekstbewerking Andries Govaart, muziek Christiaan Winter
+- nummer: 429b
+  titel: Zegene u de almachtige God
+  rubriek: Zending en zegen
+- nummer: 429c
+  titel: De Eeuwige zal je zegenen
+  rubriek: Zending en zegen
+- nummer: '430'
+  titel: Bevelen wij elkaar in de hoede van de Eeuwige
+  rubriek: Zending en zegen
+- nummer: 431a
+  titel: Amen (Wir glauben all)
+  rubriek: Zending en zegen
+- nummer: 431b
+  titel: Amen (enkelvoudig)
+  rubriek: Zending en zegen
+- nummer: 431c
+  titel: Amen (drievoudig)
+  rubriek: Zending en zegen
+- nummer: 432a
+  titel: Mijn leven til ik, God, naar U omhoog
+  rubriek: Adventstijd
+- nummer: 432b
+  titel: Uw God ziet uit naar het uur
+  rubriek: Adventstijd
+- nummer: 432c
+  titel: Verblijd u, nu en altijd
+  rubriek: Adventstijd
+- nummer: 432d
+  titel: Dauw, hemel, van omhoog
+  rubriek: Adventstijd
+- nummer: '433'
+  titel: Kom tot ons, de wereld wacht
+  rubriek: Adventstijd
+- nummer: 433a
+  titel: Nun komm der Heiden Heiland (canon)
+  rubriek: Adventstijd
+- nummer: '434'
+  titel: Daar komt een schip, geladen
+  rubriek: Adventstijd
+- nummer: 434a
+  titel: Daar komt een schip, geladen (canon)
+  rubriek: Adventstijd
+- nummer: '435'
+  titel: Hef op uw hoofden, poorten wijd
+  rubriek: Adventstijd
+- nummer: '436'
+  titel: Hef op uw hoofden, poorten wijd (canon)
+  rubriek: Adventstijd
+- nummer: '437'
+  titel: Kom tot ons, scheur de hemelen, Heer
+  rubriek: Adventstijd
+- nummer: '438'
+  titel: God lof! Nu is gekomen
+  rubriek: Adventstijd
+- nummer: '439'
+  titel: Verwacht de komst des Heren
+  rubriek: Adventstijd
+- nummer: '440'
+  titel: Ga, stillen in den lande
+  rubriek: Adventstijd
+- nummer: '441'
+  titel: Hoe zal ik U ontvangen
+  rubriek: Adventstijd
+- nummer: '442'
+  titel: Op U, mijn Heiland, blijf ik hopen
+  rubriek: Adventstijd
+- nummer: '443'
+  titel: De engel Gabriël komt aangesneld
+  rubriek: Adventstijd
+- nummer: '444'
+  titel: Nu daagt het in het oosten
+  rubriek: Adventstijd
+- nummer: '445'
+  titel: De nacht is haast ten einde
+  rubriek: Adventstijd
+- nummer: '446'
+  titel: Zijt Gij waarop de wereld wacht
+  rubriek: Adventstijd
+- nummer: '447'
+  titel: Het zal zijn in het laatste der tijden
+  rubriek: Adventstijd
+- nummer: '448'
+  titel: Het volk dat wandelt in het duister
+  rubriek: Adventstijd
+- nummer: '449'
+  titel: In de duisternis verwachten wij
+  rubriek: Adventstijd
+- nummer: '450'
+  titel: Verblijd u in de Heer te allen tijd
+  rubriek: Adventstijd
+- nummer: '451'
+  titel: Richt op uw macht, o Here der heerscharen
+  rubriek: Adventstijd
+- nummer: '452'
+  titel: Als tussen licht en donker
+  rubriek: Adventstijd
+- nummer: '453'
+  titel: Wachters van de tijd
+  rubriek: Adventstijd
+- nummer: '454'
+  titel: De mensen die gaan in het duister
+  rubriek: Adventstijd
+- nummer: '455'
+  titel: Het zal geschieden in de laatste dagen
+  rubriek: Adventstijd
+- nummer: 456a
+  titel: Kwam van Godswege (Huijbers)
+  rubriek: Adventstijd
+- nummer: 456b
+  titel: Kwam van Godswege (Geraedts)
+  rubriek: Adventstijd
+- nummer: '457'
+  titel: Hoever is de nacht
+  rubriek: Adventstijd
+- nummer: '458'
+  titel: Zuivere vlam
+  rubriek: Adventstijd
+- nummer: '459'
+  titel: Ik breng een rechter aan het licht
+  rubriek: Adventstijd
+- nummer: '460'
+  titel: De nacht loopt ten einde
+  rubriek: Adventstijd
+- nummer: '461'
+  titel: Wij wachten op de koning
+  rubriek: Adventstijd
+- nummer: '462'
+  titel: Zal er ooit een dag van vrede
+  rubriek: Adventstijd
+- nummer: '463'
+  titel: Licht in onze ogen
+  rubriek: Adventstijd
+- nummer: '464'
+  titel: Een engel spreekt een priester aan
+  rubriek: Adventstijd
+- nummer: '465'
+  titel: Hopen en uitzien naar het licht
+  rubriek: Adventstijd
+- nummer: '466'
+  titel: O wijsheid, daal als vruchtbare taal
+  rubriek: Adventstijd
+- nummer: 467a
+  titel: 'God sprak tot mij: mijn zoon ben jij'
+  pagina: null
+  rubriek: Kersttijd
+- nummer: 467b
+  titel: Midden in de nacht
+  rubriek: Kersttijd
+- nummer: 467c
+  titel: Een kind is ons geboren
+  rubriek: Kersttijd
+- nummer: 467d
+  titel: In de naam van Jezus zal elke knie zich buigen
+  rubriek: Kersttijd
+- nummer: '468'
+  titel: Prijs de Heer die herders prijzen
+  rubriek: Kersttijd
+- nummer: '469'
+  titel: Ik ben een engel van de Heer
+  rubriek: Kersttijd
+- nummer: '470'
+  titel: U Jezus Christus loven wij
+  rubriek: Kersttijd
+- nummer: '471'
+  titel: In dulci jubilo
+  rubriek: Kersttijd
+- nummer: '472'
+  titel: Hoor de herders, hoe ze Hem loven
+  rubriek: Kersttijd
+- nummer: '473'
+  titel: Er is een roos ontloken
+  rubriek: Kersttijd
+- nummer: 473a
+  titel: Er is een roos ontloken (canon Grünke)
+  rubriek: Kersttijd
+- nummer: 473b
+  titel: Er is een roos ontloken (canon Vulpius)
+  rubriek: Kersttijd
+- nummer: '474'
+  titel: Loof God, gij christenen, maak Hem groot
+  rubriek: Kersttijd
+- nummer: '475'
+  titel: Ik mag hier aan uw kribbe staan
+  rubriek: Kersttijd
+- nummer: '476'
+  titel: Nu zijt wellekome
+  rubriek: Kersttijd
+- nummer: '477'
+  titel: Komt allen tezamen
+  rubriek: Kersttijd
+- nummer: '478'
+  titel: Komt, verwondert u hier mensen
+  rubriek: Kersttijd
+- nummer: '479'
+  titel: Een lied weerklinkt in deze nacht
+  rubriek: Kersttijd
+- nummer: '480'
+  titel: Ik wandel in gedachten
+  rubriek: Kersttijd
+- nummer: '481'
+  titel: Hoor, de engelen zingen de eer
+  rubriek: Kersttijd
+- nummer: '482'
+  titel: Er is uit 's werelds duistere wolken
+  rubriek: Kersttijd
+- nummer: '483'
+  titel: Stille nacht, heilige nacht
+  rubriek: Kersttijd
+- nummer: '484'
+  titel: Go, tell it on the mountain
+  rubriek: Kersttijd
+- nummer: '485'
+  titel: Zeg eens herder, waar kom jij vandaan
+  rubriek: Kersttijd
+- nummer: '486'
+  titel: Midden in de winternacht
+  rubriek: Kersttijd
+- nummer: '487'
+  titel: Eer zij God in onze dagen
+  rubriek: Kersttijd
+- nummer: '488'
+  titel: In den beginne was het woord
+  rubriek: Kersttijd
+- nummer: '489'
+  titel: Komt ons in diepe nacht ter ore
+  rubriek: Kersttijd
+- nummer: '490'
+  titel: Heden zult gij zijn glorie aanschouwen
+  rubriek: Kersttijd
+- nummer: '491'
+  titel: Kind ons geboren
+  rubriek: Kersttijd
+- nummer: '492'
+  titel: Verschenen is de mildheid
+  rubriek: Kersttijd
+- nummer: '493'
+  titel: Soms breekt uw licht
+  rubriek: Kersttijd
+- nummer: '494'
+  titel: Vanwaar zijt Gij gekomen
+  rubriek: Kersttijd
+- nummer: '495'
+  titel: Toen midden in de wintertijd
+  rubriek: Kersttijd
+- nummer: '496'
+  titel: Een ster ging op uit Israël
+  rubriek: Kersttijd
+- nummer: '497'
+  titel: Maria ging op reis
+  rubriek: Kersttijd
+- nummer: '498'
+  titel: Betlehem, o uitverkoren stad
+  rubriek: Kersttijd
+- nummer: '499'
+  titel: Nu gaat de hemel open
+  rubriek: Kersttijd
+- nummer: '500'
+  titel: Uit uw verborgenheid
+  rubriek: Kersttijd
+- nummer: '501'
+  titel: Als een ster in lichte luister
+  rubriek: Kersttijd
+- nummer: '502'
+  titel: Wij zingen door de tranen heen
+  rubriek: Kersttijd
+- nummer: '503'
+  titel: Wij staan aan een kribbe
+  rubriek: Kersttijd
+- nummer: '504'
+  titel: Een engel heeft de toon gezet
+  rubriek: Kersttijd
+- nummer: '505'
+  titel: In de nacht gekomen
+  rubriek: Kersttijd
+- nummer: '506'
+  titel: Wij trekken in een lange stoet
+  rubriek: Kersttijd
+- nummer: '507'
+  titel: Het is al nacht in Betlehem
+  rubriek: Kersttijd
+- nummer: '508'
+  titel: Klaarlichte nacht
+  rubriek: Kersttijd
+- nummer: '509'
+  titel: Kindje van vrede
+  rubriek: Kersttijd
+- nummer: '510'
+  titel: O Kerstnacht, schoner dan de dagen
+  rubriek: Kersttijd
+- nummer: '511'
+  titel: Door goede machten trouw en stil omgeven
+  rubriek: Kersttijd
+- nummer: '512'
+  titel: O Jezus, hoe vertrouwd en goed
+  rubriek: Kersttijd
+- nummer: '513'
+  titel: God heeft het eerste woord
+  rubriek: Kersttijd
+- nummer: 514a
+  titel: Nu komt de Heer
+  rubriek: Epifaniëntijd
+- nummer: 514b
+  titel: Heel de aarde zal U aanbidden
+  rubriek: Epifaniëntijd
+- nummer: 514c
+  titel: God, wees ons genadig
+  rubriek: Epifaniëntijd
+- nummer: 514d
+  titel: Wees mij een rots, een toevlucht
+  rubriek: Epifaniëntijd
+- nummer: '515'
+  titel: Een kind geboren te Betlehem
+  rubriek: Epifaniëntijd
+- nummer: '516'
+  titel: Van 't vroeglicht van de dageraad
+  rubriek: Epifaniëntijd
+- nummer: '517'
+  titel: Christus, uit God geboren
+  rubriek: Epifaniëntijd
+- nummer: '518'
+  titel: Hoe helder staat de morgenster
+  rubriek: Epifaniëntijd
+- nummer: '519'
+  titel: Gij die de ster van David zijt
+  rubriek: Epifaniëntijd
+- nummer: '520'
+  titel: De wijzen
+  rubriek: Epifaniëntijd
+- nummer: '521'
+  titel: Hij komt niet uit de grote stad
+  rubriek: Epifaniëntijd
+- nummer: '522'
+  titel: Toen Jezus bij het water kwam
+  rubriek: Epifaniëntijd
+- nummer: '523'
+  titel: Christus ging als eerste
+  rubriek: Epifaniëntijd
+- nummer: '524'
+  titel: Nu Gij de doop ontvangt in de Jordaan
+  rubriek: Epifaniëntijd
+- nummer: '525'
+  titel: Wij willen de bruiloftsgasten zijn
+  rubriek: Epifaniëntijd
+- nummer: '526'
+  titel: Juich voor de koning van de Joden
+  rubriek: Epifaniëntijd
+- nummer: '527'
+  titel: Uit uw hemel zonder grenzen
+  rubriek: Epifaniëntijd
+- nummer: '528'
+  titel: Omdat Hij niet ver wou zijn
+  rubriek: Epifaniëntijd
+- nummer: '529'
+  titel: Mijn dienstknecht mijn geliefde
+  rubriek: Epifaniëntijd
+- nummer: '530'
+  titel: De Geest des Heren is op hem
+  rubriek: Epifaniëntijd
+- nummer: '531'
+  titel: Jezus, die langs het water liep
+  rubriek: Epifaniëntijd
+- nummer: '532'
+  titel: De visser ging uit vissen
+  rubriek: Epifaniëntijd
+- nummer: '533'
+  titel: Daar komt een man uit Nazaret
+  rubriek: Epifaniëntijd
+- nummer: '534'
+  titel: Hij die de blinden weer liet zien
+  rubriek: Epifaniëntijd
+- nummer: 535a
+  titel: Antwoord mij en keer u tot mij
+  rubriek: Veertigdagentijd
+- nummer: 535b
+  titel: Roept hij Mij, Ik antwoord
+  rubriek: Veertigdagentijd
+- nummer: 535c
+  titel: Gedenk uw ontferming, God
+  rubriek: Veertigdagentijd
+- nummer: 535d
+  titel: Mijn ogen zijn gericht op U
+  rubriek: Veertigdagentijd
+- nummer: 535e
+  titel: Verheug u met Jeruzalem
+  rubriek: Veertigdagentijd
+- nummer: 535f
+  titel: Doe mij recht, o God
+  rubriek: Veertigdagentijd
+- nummer: 535g
+  titel: Gezegend die komt in de naam van de Heer
+  rubriek: Veertigdagentijd
+- nummer: '536'
+  titel: Alles wat over ons geschreven is (1)
+  rubriek: Veertigdagentijd
+- nummer: '537'
+  titel: Zo spreekt de Heer die ons geschapen heeft
+  rubriek: Veertigdagentijd
+- nummer: '538'
+  titel: Een mens te zijn op aarde
+  pagina: Een mens te zijn op aarde (Barnard)
+  rubriek: Veertigdagentijd
+- nummer: '539'
+  titel: Jezus, diep in de woestijn
+  rubriek: Veertigdagentijd
+- nummer: '540'
+  titel: Het waren tien geboden
+  rubriek: Veertigdagentijd
+- nummer: '541'
+  titel: Veertig jaren lopen door het hete zand
+  rubriek: Veertigdagentijd
+- nummer: '542'
+  titel: God roept de mens op weg te gaan
+  rubriek: Veertigdagentijd
+- nummer: '543'
+  titel: Gij zijt in glans verschenen
+  rubriek: Veertigdagentijd
+- nummer: '544'
+  titel: Christus naar wie wij heten
+  rubriek: Veertigdagentijd
+- nummer: '545'
+  titel: Christus staat in majesteit
+  rubriek: Veertigdagentijd
+- nummer: '546'
+  titel: Wees blijde nu, in 't midden van het lijden
+  rubriek: Veertigdagentijd
+- nummer: '547'
+  titel: Met de boom des levens
+  rubriek: Veertigdagentijd
+- nummer: 547a
+  titel: Laten wij dan bidden
+  rubriek: Veertigdagentijd
+- nummer: '548'
+  titel: Het heeft de Heilige behaagd
+  rubriek: Veertigdagentijd
+- nummer: '549'
+  titel: De ezelruiter
+  rubriek: Veertigdagentijd
+- nummer: '550'
+  titel: Verheug u, gij dochter van Sion
+  rubriek: Veertigdagentijd
+- nummer: '551'
+  titel: Hosanna, hosanna
+  rubriek: Veertigdagentijd
+- nummer: '552'
+  titel: Dit is een dag van zingen
+  rubriek: Veertigdagentijd
+- nummer: '553'
+  titel: Stap voor stap gaat door Jeruzalem
+  rubriek: Veertigdagentijd
+- nummer: '554'
+  titel: Welkom, welkom, koning Jezus
+  rubriek: Veertigdagentijd
+- nummer: '555'
+  titel: 'Dans en zing: hosanna voor de koning'
+  pagina: null
+  rubriek: Veertigdagentijd
+- nummer: '556'
+  titel: Alles wat over ons geschreven is (2)
+  rubriek: Veertigdagentijd
+- nummer: '557'
+  titel: Naam van Jezus die ten dode
+  rubriek: Veertigdagentijd
+- nummer: '558'
+  titel: Jezus, om uw lijden groot
+  rubriek: Veertigdagentijd
+- nummer: '559'
+  titel: Gij die ver voor ons uit
+  rubriek: Veertigdagentijd
+- nummer: '560'
+  titel: Hij ging de weg zo eenzaam
+  rubriek: Veertigdagentijd
+- nummer: '561'
+  titel: O liefde die verborgen zijt
+  rubriek: Veertigdagentijd
+- nummer: '562'
+  titel: Ik wil mij gaan vertroosten
+  pagina: Ik wil mij gaan vertroosten (Zijlstra)
+  rubriek: Veertigdagentijd
+- nummer: '563'
+  titel: De geur van mirre
+  rubriek: Veertigdagentijd
+- nummer: 564a
+  titel: Het kruis van de Heer is onze trots
+  rubriek: Drie dagen van Pasen
+- nummer: 564b
+  titel: Wij roemen in 't kruis
+  rubriek: Drie dagen van Pasen
+- nummer: '565'
+  titel: Het hoogste woord daalt uit het licht
+  rubriek: Drie dagen van Pasen
+- nummer: '566'
+  titel: Midden in de dood
+  rubriek: Drie dagen van Pasen
+- nummer: '567'
+  titel: Hij onthaalde ons aan tafel
+  rubriek: Drie dagen van Pasen
+- nummer: 568a
+  titel: Ubi caritas (Berthier)
+  rubriek: Drie dagen van Pasen
+- nummer: 568b
+  titel: Ubi caritas (Gelineau)
+  rubriek: Drie dagen van Pasen
+- nummer: '569'
+  titel: 'Toen Jezus wist: nu is gekomen'
+  pagina: null
+  rubriek: Drie dagen van Pasen
+- nummer: '570'
+  titel: Toen Jezus had gebeden
+  rubriek: Drie dagen van Pasen
+- nummer: '571'
+  titel: In stille nacht houdt Hij de wacht
+  rubriek: Drie dagen van Pasen
+- nummer: '572'
+  titel: De koningsvaandels trekken uit
+  rubriek: Drie dagen van Pasen
+- nummer: '573'
+  titel: De Moeder stond door smart bevangen
+  rubriek: Drie dagen van Pasen
+- nummer: '574'
+  titel: Glorie zij U, Christus, U leed onze nood
+  rubriek: Drie dagen van Pasen
+- nummer: '575'
+  titel: Jezus, leven van ons leven
+  rubriek: Drie dagen van Pasen
+- nummer: 576a
+  titel: O hoofd vol bloed en wonden
+  rubriek: Drie dagen van Pasen
+- nummer: 576b
+  titel: O hoofd vol bloed en wonden
+  rubriek: Drie dagen van Pasen
+- nummer: '577'
+  titel: O wereld, zie uw leven
+  rubriek: Drie dagen van Pasen
+- nummer: '578'
+  titel: O kostbaar kruis, o wonder Gods
+  rubriek: Drie dagen van Pasen
+- nummer: '579'
+  titel: Niets droeg hem meer
+  rubriek: Drie dagen van Pasen
+- nummer: '580'
+  titel: Dag zo bitter en zo goed
+  rubriek: Drie dagen van Pasen
+- nummer: '581'
+  titel: Hier zwijgt het hoge denken
+  rubriek: Drie dagen van Pasen
+- nummer: '582'
+  titel: Door wat voor grote eenzaamheden
+  rubriek: Drie dagen van Pasen
+- nummer: '583'
+  titel: Maria keek toe, men hing Jezus zo hoog
+  rubriek: Drie dagen van Pasen
+- nummer: '584'
+  titel: Is zijn ure nu gekomen
+  rubriek: Drie dagen van Pasen
+- nummer: '585'
+  titel: Waar was jij, toen men Hem gekruisigd had?
+  rubriek: Drie dagen van Pasen
+- nummer: '586'
+  titel: Zie de mens die in zijn lijden
+  rubriek: Drie dagen van Pasen
+- nummer: '587'
+  titel: Licht voor de wereld
+  rubriek: Drie dagen van Pasen
+- nummer: '588'
+  titel: Heilig aanschijn van het Lam
+  rubriek: Drie dagen van Pasen
+- nummer: '589'
+  titel: O lichaam van het woord
+  rubriek: Drie dagen van Pasen
+- nummer: '590'
+  titel: Nu valt de nacht
+  rubriek: Drie dagen van Pasen
+- nummer: '591'
+  titel: O Heer, wees met uw kerk
+  rubriek: Drie dagen van Pasen
+- nummer: '592'
+  titel: Stil ligt de tuin rondom het witte graf
+  rubriek: Drie dagen van Pasen
+- nummer: '593'
+  titel: Licht van Christus
+  rubriek: Drie dagen van Pasen
+- nummer: '594'
+  titel: Wachters op de morgen
+  rubriek: Drie dagen van Pasen
+- nummer: '595'
+  titel: Juich, hemelen, één koor van engelen
+  rubriek: Drie dagen van Pasen
+- nummer: '596'
+  titel: Ontwaak, gij die slaapt, sta op uit de dood
+  rubriek: Drie dagen van Pasen
+- nummer: '597'
+  titel: Wees hier aanwezig, licht in ons midden (Grote litanie)
+  rubriek: Drie dagen van Pasen
+- nummer: '598'
+  titel: Dans nos obscurités
+  rubriek: Drie dagen van Pasen
+- nummer: '599'
+  titel: O diepe nacht die ons omringt
+  rubriek: Drie dagen van Pasen
+- nummer: '600'
+  titel: Licht, ontloken aan het donker
+  rubriek: Drie dagen van Pasen
+- nummer: '601'
+  titel: Licht dat ons aanstoot in de morgen
+  rubriek: Drie dagen van Pasen
+- nummer: '602'
+  titel: Met niets van niets zijt Gij begonnen
+  rubriek: Drie dagen van Pasen
+- nummer: '603'
+  titel: De vloed van vóór de tijd
+  rubriek: Drie dagen van Pasen
+- nummer: '604'
+  titel: De eerste dag der week
+  rubriek: Drie dagen van Pasen
+- nummer: '605'
+  titel: De toekomst is al gaande
+  rubriek: Drie dagen van Pasen
+- nummer: '606'
+  titel: Met Mozes zijn wij meegegaan
+  rubriek: Drie dagen van Pasen
+- nummer: '607'
+  titel: Gij zijt voorbijgegaan
+  rubriek: Drie dagen van Pasen
+- nummer: '608'
+  titel: De steppe zal bloeien
+  rubriek: Drie dagen van Pasen
+- nummer: '609'
+  titel: Toen ik daar zat, verweesd en zonder lied
+  rubriek: Drie dagen van Pasen
+- nummer: '610'
+  titel: Zo dor en doods
+  rubriek: Drie dagen van Pasen
+- nummer: '611'
+  titel: Wij zullen leven, God zij dank
+  rubriek: Drie dagen van Pasen
+- nummer: '612'
+  titel: Wij komen als geroepen
+  rubriek: Drie dagen van Pasen
+- nummer: '613'
+  titel: Christus is opgestaan
+  rubriek: Drie dagen van Pasen
+- nummer: '614'
+  titel: Halleluja! Ontwaak ik, nog ben ik bij U
+  rubriek: Drie dagen van Pasen
+- nummer: '615'
+  titel: Victimae paschali laudes / Christen, offer nu je loflied
+  pagina: Victimae paschali laudes
+  rubriek: Drie dagen van Pasen
+- nummer: '616'
+  titel: Christus is opgestanden
+  rubriek: Drie dagen van Pasen
+- nummer: 616a
+  titel: Christus is opgestanden (canon)
+  rubriek: Drie dagen van Pasen
+- nummer: '617'
+  titel: De Heer is waarlijk opgestaan (Rapparlié)
+  rubriek: Drie dagen van Pasen
+- nummer: '618'
+  titel: Christus lag in de dood terneer
+  rubriek: Drie dagen van Pasen
+- nummer: '619'
+  titel: Lof zij God in de hoogste troon
+  rubriek: Drie dagen van Pasen
+- nummer: 619a
+  titel: Lof zij God in de hoogste troon (canon)
+  rubriek: Drie dagen van Pasen
+- nummer: '620'
+  titel: Hoor aan, gij die Gods kinderen zijt
+  rubriek: Drie dagen van Pasen
+- nummer: '621'
+  titel: Heerlijk verschenen is de dag
+  rubriek: Drie dagen van Pasen
+- nummer: '622'
+  titel: Nu triomfeert de Zoon van God
+  rubriek: Drie dagen van Pasen
+- nummer: '623'
+  titel: O hart, spring op vol vreugde
+  rubriek: Drie dagen van Pasen
+- nummer: '624'
+  titel: Christus, onze Heer, verrees
+  rubriek: Drie dagen van Pasen
+- nummer: '625'
+  titel: Groen ontluikt de aarde
+  rubriek: Drie dagen van Pasen
+- nummer: '626'
+  titel: Ik zoek mijn Heer, het graf is leeg
+  rubriek: Drie dagen van Pasen
+- nummer: '627'
+  titel: Wij delen verdriet en zorgen
+  rubriek: Drie dagen van Pasen
+- nummer: '628'
+  titel: Nu moet gij allen vrolijk zijn
+  rubriek: Drie dagen van Pasen
+- nummer: '629'
+  titel: Ik ben in mijn hof gekomen
+  rubriek: Drie dagen van Pasen
+- nummer: '630'
+  titel: Sta op! Een morgen ongedacht
+  rubriek: Drie dagen van Pasen
+- nummer: '631'
+  titel: Tussen waken, tussen dromen
+  rubriek: Drie dagen van Pasen
+- nummer: '632'
+  titel: Dit is de dag die de Heer heeft gemaakt
+  rubriek: Drie dagen van Pasen
+- nummer: '633'
+  titel: De lichtvorst, de ontluisterde
+  rubriek: Drie dagen van Pasen
+- nummer: '634'
+  titel: U zij de glorie, opgestane Heer
+  rubriek: Drie dagen van Pasen
+- nummer: '635'
+  titel: De Heer is waarlijk opgestaan (Troost)
+  rubriek: Drie dagen van Pasen
+- nummer: '636'
+  titel: Liefde is licht, opnieuw geboren
+  rubriek: Drie dagen van Pasen
+- nummer: '637'
+  titel: O vlam van Pasen, steek ons aan
+  rubriek: Drie dagen van Pasen
+- nummer: '638'
+  titel: De Heer is waarlijk opgestaan
+  pagina: De Heer is waarlijk opgestaan (da Costa)
+  rubriek: Drie dagen van Pasen
+- nummer: '639'
+  titel: Christus in het graf geborgen
+  rubriek: Drie dagen van Pasen
+- nummer: 640a
+  titel: Halleluja! Verlang als pasgeboren kinderen
+  rubriek: Paastijd
+- nummer: 640b
+  titel: Halleluja! De trouw van God vult de aarde
+  rubriek: Paastijd
+- nummer: 640c
+  titel: Halleluja! Jubel voor God, heel de aarde
+  rubriek: Paastijd
+- nummer: 640d
+  titel: Halleluja! Zing voor God een nieuw lied
+  rubriek: Paastijd
+- nummer: 640e
+  titel: Halleluja! Verkondig het, juich, heel de aarde
+  rubriek: Paastijd
+- nummer: 640f
+  titel: Halleluja! Hoor mij, God, ik roep
+  rubriek: Paastijd
+- nummer: '641'
+  titel: Jezus leeft en ik met Hem
+  rubriek: Paastijd
+- nummer: '642'
+  titel: Ik zeg het allen, dat Hij leeft
+  rubriek: Paastijd
+- nummer: '643'
+  titel: Zing nu de Heer! Hij zag ons aan
+  rubriek: Paastijd
+- nummer: '644'
+  titel: Terwijl wij Hem bewenen
+  rubriek: Paastijd
+- nummer: '645'
+  titel: Zing ten hemel toe
+  rubriek: Paastijd
+- nummer: '646'
+  titel: De Heer is onze reisgenoot
+  rubriek: Paastijd
+- nummer: '647'
+  titel: Voor mensen die naamloos
+  rubriek: Paastijd
+- nummer: '648'
+  titel: Zing halleluja, hemel en aarde, zing
+  rubriek: Paastijd
+- nummer: '649'
+  titel: O Heer, blijf toch niet vragen
+  rubriek: Paastijd
+- nummer: '650'
+  titel: De aarde is vervuld
+  rubriek: Paastijd
+- nummer: '651'
+  titel: Christus heeft voor ons geleden
+  rubriek: Paastijd
+- nummer: '652'
+  titel: Zing jubilate voor de Heer
+  rubriek: Paastijd
+- nummer: '653'
+  titel: U kennen, uit en tot U leven
+  rubriek: Paastijd
+- nummer: '654'
+  titel: Zing nu de Heer, stem allen in
+  rubriek: Paastijd
+- nummer: 654a
+  titel: Zing nu de Heer, stem allen in (canon)
+  rubriek: Paastijd
+- nummer: '655'
+  titel: Zing voor de Heer een nieuw gezang
+  rubriek: Paastijd
+- nummer: '656'
+  titel: Ik ben de wijnstok (Oosterhuis)
+  rubriek: Paastijd
+- nummer: '657'
+  titel: Zolang wij ademhalen
+  rubriek: Paastijd
+- nummer: '658'
+  titel: Gods adem waait zijn woorden uit den hoge
+  rubriek: Paastijd
+- nummer: '659'
+  titel: Kondig het jubelend aan
+  rubriek: Paastijd
+- nummer: '660'
+  titel: Halleluja! Wat, Galileeërs, staat u daar te staren
+  rubriek: Hemelvaart
+- nummer: '661'
+  titel: Ten hemel opgevaren is
+  rubriek: Hemelvaart
+- nummer: '662'
+  titel: Heer, komt in deze tijd
+  rubriek: Hemelvaart
+- nummer: '663'
+  titel: Al heeft Hij ons verlaten
+  rubriek: Hemelvaart
+- nummer: '664'
+  titel: Naam van Jezus, nu verheven
+  rubriek: Hemelvaart
+- nummer: '665'
+  titel: Om Christus' wil zijn wij verblijd
+  rubriek: Hemelvaart
+- nummer: '666'
+  titel: De Heer is opgetogen
+  rubriek: Hemelvaart
+- nummer: '667'
+  titel: Hij leeft
+  rubriek: Hemelvaart
+- nummer: '668'
+  titel: Halleluja! Adem van God vult heel de aarde
+  rubriek: Pinksteren
+- nummer: '669'
+  titel: Kom o Geest des Heren kom
+  rubriek: Pinksteren
+- nummer: '670'
+  titel: Kom Schepper God, o heilige Geest
+  rubriek: Pinksteren
+- nummer: '671'
+  titel: Nu bidden wij de heilige Geest
+  rubriek: Pinksteren
+- nummer: '672'
+  titel: Kom laat ons deze dag
+  rubriek: Pinksteren
+- nummer: '673'
+  titel: Heilige liefdeskracht
+  rubriek: Pinksteren
+- nummer: '674'
+  titel: O God, die op het pinksterfeest
+  rubriek: Pinksteren
+- nummer: '675'
+  titel: Geest van hierboven
+  rubriek: Pinksteren
+- nummer: '676'
+  titel: De wind, wij zien hem niet
+  rubriek: Pinksteren
+- nummer: '677'
+  titel: Geest, uit de hemel neergedaald
+  rubriek: Pinksteren
+- nummer: '678'
+  titel: Vrees niet, gij land, verheug u en wees blijde
+  rubriek: Pinksteren
+- nummer: '679'
+  titel: Geweldige, gedreven wind
+  rubriek: Pinksteren
+- nummer: '680'
+  titel: Kom, heilige Geest, Gij vogel Gods
+  rubriek: Pinksteren
+- nummer: '681'
+  titel: Veni Sancte Spiritus (Berthier)
+  rubriek: Pinksteren
+- nummer: '682'
+  titel: 'Dit is het wonder: de kracht van de Geest'
+  pagina: null
+  rubriek: Pinksteren
+- nummer: '683'
+  titel: '''t Is feest vandaag, ''t is pinksterfeest'
+  rubriek: Pinksteren
+- nummer: '684'
+  titel: Uit het wachten komt de vonk
+  rubriek: Pinksteren
+- nummer: '685'
+  titel: Geest van God, zo vol van liefde
+  rubriek: Pinksteren
+- nummer: '686'
+  titel: De Geest des Heren heeft
+  rubriek: Pinksteren
+- nummer: '687'
+  titel: Wij leven van de wind
+  rubriek: Pinksteren
+- nummer: '688'
+  titel: Heilige Geest
+  pagina: Heilige Geest, Gij zijt als de wind
+  rubriek: Pinksteren
+- nummer: '689'
+  titel: Wat altijd is geweest
+  rubriek: Pinksteren
+- nummer: '690'
+  titel: Taal op de tong
+  rubriek: Pinksteren
+- nummer: '691'
+  titel: De Geest van God waait als een wind
+  rubriek: Pinksteren
+- nummer: '692'
+  titel: Wij wachten op de Geest beloofd
+  rubriek: Pinksteren
+- nummer: '693'
+  titel: Wij vieren vandaag het feest
+  rubriek: Pinksteren
+- nummer: '694'
+  titel: Dat wij volstromen met levensadem
+  rubriek: Pinksteren
+- nummer: '695'
+  titel: Heer, raak mij aan met uw adem
+  rubriek: Pinksteren
+- nummer: '696'
+  titel: Waai nu, Geest
+  rubriek: Pinksteren
+- nummer: '697'
+  titel: Kom Schepper, Geest
+  rubriek: Pinksteren
+- nummer: '698'
+  titel: Zend uw Geest, uw liefde, God
+  rubriek: Pinksteren
+- nummer: '699'
+  titel: O Pinksterdag
+  rubriek: Pinksteren
+- nummer: '700'
+  titel: Als de wind die waait met vlagen
+  rubriek: Pinksteren
+- nummer: '701'
+  titel: Zij zit als een vogel
+  rubriek: Pinksteren
+- nummer: '702'
+  titel: Geschenk uit de hemel
+  pagina: null
+  rubriek: Pinksteren
+- nummer: '703'
+  titel: Alles uit Hem ontstaan
+  rubriek: Trinitatis
+- nummer: '704'
+  titel: Dank, dank nu allen God
+  rubriek: Trinitatis
+- nummer: '705'
+  titel: Ere zij aan God, de Vader
+  rubriek: Trinitatis
+- nummer: '706'
+  titel: Dans mee met Vader, Zoon en Geest
+  rubriek: Trinitatis
+- nummer: '707'
+  titel: Dragende, moederlijke God
+  rubriek: Trinitatis
+- nummer: '708'
+  titel: Wilhelmus van Nassouwe
+  rubriek: Bevrijdingsdag
+- nummer: '709'
+  titel: Nooit lichter ving de lente aan
+  rubriek: Bevrijdingsdag
+- nummer: 710a
+  titel: In de schoot van mijn moeder riep Hij mij
+  rubriek: Zomertijd
+- nummer: 710b
+  titel: Gelukkig wie wonen in uw huis
+  rubriek: Zomertijd
+- nummer: 710c
+  titel: Rechtvaardigen groeien als palmen
+  rubriek: Zomertijd
+- nummer: 710d
+  titel: Doorgrond mij, ken mijn hart
+  rubriek: Zomertijd
+- nummer: 711a
+  titel: Zegen de Levende, jullie engelen
+  rubriek: Herfsttijd
+- nummer: 711b
+  titel: De Levende waakt over je gaan en je komen
+  rubriek: Herfsttijd
+- nummer: 711c
+  titel: Mijn ziel verlangt naar U
+  rubriek: Herfsttijd
+- nummer: 711d
+  titel: Blaas de trompetten
+  rubriek: Herfsttijd
+- nummer: '712'
+  titel: Het jaar neigt zich tot stille groet
+  rubriek: Herfsttijd
+- nummer: '713'
+  titel: Wij moeten Gode zingen
+  rubriek: Herfsttijd
+- nummer: '714'
+  titel: Dat ik recht kan staan
+  rubriek: Herfsttijd
+- nummer: '715'
+  titel: Zoals de halmen buigen in de wind
+  rubriek: Oogst
+- nummer: '716'
+  titel: Zaaien, maaien, oogsten
+  rubriek: Oogst
+- nummer: '717'
+  titel: Waartoe geploegd, als 't zaad
+  rubriek: Oogst
+- nummer: '718'
+  titel: God, die leven hebt gegeven
+  rubriek: Oogst
+- nummer: '719'
+  titel: Loof God voor de vruchten van boomgaard en land
+  rubriek: Oogst
+- nummer: '720'
+  titel: Alleen te leven om te zwoegen
+  rubriek: Oogst
+- nummer: '721'
+  titel: Houd ons bijeen, God, rond uw woord
+  rubriek: Hervormingsdag
+- nummer: '722'
+  titel: Uw stem, Heer, hebben wij gehoord
+  rubriek: Hervormingsdag
+- nummer: '723'
+  titel: Waar God de Heer zijn schreden zet
+  rubriek: Hervormingsdag
+- nummer: '724'
+  titel: Juich, rechtvaardigen, voor uw God
+  rubriek: Allerheiligen
+- nummer: '725'
+  titel: Gij boden rond Gods troon
+  rubriek: Allerheiligen
+- nummer: '726'
+  titel: Hoor, een heilig koor van stemmen
+  rubriek: Allerheiligen
+- nummer: '727'
+  titel: Voor alle heiligen in de heerlijkheid
+  rubriek: Allerheiligen
+- nummer: '728'
+  titel: De heiligen ons voorgegaan
+  rubriek: Allerheiligen
+- nummer: '729'
+  titel: Zij gaan op naar de stad van de vrede
+  rubriek: Allerheiligen
+- nummer: '730'
+  titel: Heer, herinner u de namen
+  rubriek: Allerheiligen
+- nummer: '731'
+  titel: Vergeet niet hoe wij heten
+  rubriek: Allerheiligen
+- nummer: '732'
+  titel: Voor de toegewijden
+  rubriek: Allerheiligen
+- nummer: '733'
+  titel: Vrienden die zijn overleden
+  rubriek: Allerheiligen
+- nummer: '734'
+  titel: Beati voi poveri
+  rubriek: Allerheiligen
+- nummer: '735'
+  titel: Gij, die de mens geschapen hebt
+  rubriek: Allerheiligen
+- nummer: '736'
+  titel: Dat ons zorgen en werken
+  rubriek: Allerheiligen
+- nummer: '737'
+  titel: Jeruzalem, mijn vaderstad
+  rubriek: Geloofsgetuigen
+- nummer: '738'
+  titel: Kom zing het lied van Eva
+  rubriek: Geloofsgetuigen
+- nummer: '739'
+  titel: Wat heeft Maria ons bewaard
+  rubriek: Geloofsgetuigen
+- nummer: '740'
+  titel: Maria heeft ontvangen
+  rubriek: Geloofsgetuigen
+- nummer: '741'
+  titel: Een engel roept de oude man
+  rubriek: Geloofsgetuigen
+- nummer: '742'
+  titel: Wees geprezen, bron en schenker
+  rubriek: Geloofsgetuigen
+- nummer: '743'
+  titel: Wij offerden aan goden
+  rubriek: Geloofsgetuigen
+- nummer: '744'
+  titel: Sint Maarten, strijdbaar man
+  rubriek: Geloofsgetuigen
+- nummer: '745'
+  titel: Uit de schemer van de tijden
+  rubriek: Geloofsgetuigen
+- nummer: '746'
+  titel: Sion mijn vaderland
+  rubriek: Voleinding
+- nummer: '747'
+  titel: Eens komt de grote zomer
+  rubriek: Voleinding
+- nummer: '748'
+  titel: Het duurt niet lang meer tot de tijd
+  rubriek: Voleinding
+- nummer: '749'
+  titel: '''Op, waak op!'' Zo klinkt het luide'
+  rubriek: Voleinding
+- nummer: 749a
+  titel: '''Op, waak op!'' Zo klinkt het luide (canon)'
+  rubriek: Voleinding
+- nummer: '750'
+  titel: Jeruzalem, jij stad door God gebouwd
+  rubriek: Voleinding
+- nummer: '751'
+  titel: De Heer verschijnt te middernacht
+  rubriek: Voleinding
+- nummer: '752'
+  titel: Hoe glanst bij Gods kinderen het innerlijk leven
+  rubriek: Voleinding
+- nummer: '753'
+  titel: Er is een land van louter licht
+  rubriek: Voleinding
+- nummer: '754'
+  titel: Liefde Gods die elk beminnen
+  rubriek: Voleinding
+- nummer: '755'
+  titel: Toch overwint eens de genade
+  rubriek: Voleinding
+- nummer: '756'
+  titel: Laat komen, Heer, uw rijk
+  rubriek: Voleinding
+- nummer: '757'
+  titel: Swing low, sweet chariot
+  rubriek: Voleinding
+- nummer: '758'
+  titel: Bij 't steken der bazuinen
+  rubriek: Voleinding
+- nummer: '759'
+  titel: Gods kinderen op aarde
+  rubriek: Voleinding
+- nummer: '760'
+  titel: Gij zijt de zin van wat wij zijn
+  rubriek: Voleinding
+- nummer: '761'
+  titel: Zoals het witte bliksemlicht
+  rubriek: Voleinding
+- nummer: '762'
+  titel: De Heer richt op zijn berg een maaltijd aan
+  rubriek: Voleinding
+- nummer: '763'
+  titel: Zij zullen de wereld bewonen
+  rubriek: Voleinding
+- nummer: '764'
+  titel: Een zaaier ging uit om te zaaien
+  rubriek: Voleinding
+- nummer: '765'
+  titel: Gij hebt met uw brede gebaren
+  rubriek: Voleinding
+- nummer: '766'
+  titel: Ik zag een nieuwe hemel zich verheffen
+  rubriek: Voleinding
+- nummer: '767'
+  titel: De toekomst van de Heer is daar
+  rubriek: Voleinding
+- nummer: '768'
+  titel: De hemel van hier
+  rubriek: Voleinding
+- nummer: '769'
+  titel: Eens, als de bazuinen klinken
+  rubriek: Voleinding
+- nummer: '770'
+  titel: De Here, de heerser der aarde
+  rubriek: Voleinding
+- nummer: '771'
+  titel: Ik weet van een stad die komen zal
+  rubriek: Voleinding
+- nummer: '772'
+  titel: Jesaja heeft eeuwen geleden voorzien
+  rubriek: Voleinding
+- nummer: '773'
+  titel: Van grond en vuur zult Gij ons maken
+  rubriek: Voleinding
+- nummer: '774'
+  titel: Ik ben, zegt Gij, de eerste en de laatste
+  rubriek: Voleinding
+- nummer: '775'
+  titel: Dag der dagen, als de tijden
+  rubriek: Voleinding
+- nummer: '776'
+  titel: Er wordt een nieuwe stad gebouwd
+  rubriek: Voleinding
+- nummer: '777'
+  titel: Hem komt alle eer toe
+  rubriek: Voleinding
+- nummer: '778'
+  titel: O Here God, - ons liefst verlangen
+  rubriek: Levenstijd
+- nummer: '779'
+  titel: In de ongerepte morgen
+  rubriek: Levenstijd
+- nummer: '780'
+  titel: In de schoot van mijn moeder geweven
+  rubriek: Levenstijd
+- nummer: '781'
+  titel: Kind van God gegeven
+  rubriek: Levenstijd
+- nummer: '782'
+  titel: Het koninkrijk is voor een kind
+  rubriek: Levenstijd
+- nummer: '783'
+  titel: Voor mij is geluk
+  rubriek: Levenstijd
+- nummer: '784'
+  titel: Samen spelen, zingen
+  rubriek: Levenstijd
+- nummer: '785'
+  titel: Steun in de rug
+  rubriek: Levenstijd
+- nummer: '786'
+  titel: Wij zingen God ter ere
+  rubriek: Levenstijd
+- nummer: '787'
+  titel: Wijs mij niet af, ik kan je niet verlaten
+  rubriek: Trouw
+- nummer: '788'
+  titel: God die in het begin
+  rubriek: Trouw
+- nummer: '789'
+  titel: Delf mijn gezicht op
+  rubriek: Trouw
+- nummer: '790'
+  titel: Hoog als de hemel de liefde
+  rubriek: Trouw
+- nummer: '791'
+  titel: Liefde, eenmaal uitgesproken
+  rubriek: Trouw
+- nummer: '792'
+  titel: Kom, God, en schrijf uw eigen naam
+  rubriek: Trouw
+- nummer: '793'
+  titel: Bron van liefde, licht en leven
+  rubriek: Trouw
+- nummer: '794'
+  titel: Gods zegen bidden wij je toe
+  rubriek: Trouw
+- nummer: '795'
+  titel: Wat ons bond, God, is verbroken
+  rubriek: Trouw
+- nummer: '796'
+  titel: U Here Jezus roep ik aan
+  rubriek: Levensreis
+- nummer: '797'
+  titel: Ach hoe vluchtig, ach hoe nietig
+  rubriek: Levensreis
+- nummer: '798'
+  titel: Heer geef mij vleugels dat ik reis
+  rubriek: Levensreis
+- nummer: '799'
+  titel: Kom, kinderen niet dralen
+  rubriek: Levensreis
+- nummer: '800'
+  titel: Wat zou ik zonder U geweest zijn
+  rubriek: Levensreis
+- nummer: '801'
+  titel: Door de nacht van strijd en zorgen
+  rubriek: Levensreis
+- nummer: '802'
+  titel: Door de wereld gaat een woord
+  rubriek: Levensreis
+- nummer: '803'
+  titel: Uit Oer is hij getogen
+  rubriek: Levensreis
+- nummer: '804'
+  titel: De Heer heeft naar mij omgezien
+  rubriek: Levensreis
+- nummer: '805'
+  titel: Abraham, Abraham
+  rubriek: Levensreis
+- nummer: '806'
+  titel: Zomaar te gaan met een stok in je hand
+  rubriek: Levensreis
+- nummer: '807'
+  titel: Een mens te zijn op aarde
+  pagina: Een mens te zijn op aarde (Oosterhuis)
+  rubriek: Levensreis
+- nummer: '808'
+  titel: In diepe nacht ben ik gegaan
+  rubriek: Levensreis
+- nummer: '809'
+  titel: Blijf niet staren
+  rubriek: Levensreis
+- nummer: '810'
+  titel: 'Ga: tot de einden der aarde'
+  pagina: null
+  rubriek: Levensreis
+- nummer: '811'
+  titel: Zoals een moeder zorgt
+  rubriek: Levensreis
+- nummer: '812'
+  titel: Op mijn levenslange reizen
+  rubriek: Levensreis
+- nummer: '813'
+  titel: Vreemden zijn wij
+  rubriek: Levensreis
+- nummer: '814'
+  titel: Wees gezegend
+  rubriek: Levensreis
+- nummer: '815'
+  titel: Het eerste licht raakt Jakob aan
+  rubriek: Levensreis
+- nummer: '816'
+  titel: Dat wij onszelf gewonnen geven
+  rubriek: Levensreis
+- nummer: '817'
+  titel: O, Christus, bron van lentebloei
+  rubriek: Levensreis
+- nummer: '818'
+  titel: Niet is het laatste woord gesproken
+  rubriek: Levensreis
+- nummer: '819'
+  titel: Vrede voor dit huis
+  rubriek: Levensreis
+- nummer: '820'
+  titel: Als op het einde van de weg
+  rubriek: Levensreis
+- nummer: '821'
+  titel: Dat de weg naar je toekomt
+  rubriek: Levensreis
+- nummer: '822'
+  titel: Wij trekken maar verder
+  rubriek: Levensreis
+- nummer: '823'
+  titel: Gij hebt, o Vader van het leven
+  rubriek: Levensreis
+- nummer: '824'
+  titel: Vroeg ik mijn denken
+  rubriek: Levensreis
+- nummer: '825'
+  titel: De wereld is van Hem vervuld
+  rubriek: Levensreis
+- nummer: '826'
+  titel: O Christus, woord der eeuwigheid
+  rubriek: Levensreis
+- nummer: '827'
+  titel: Mensen, wij zijn geroepen om te leven
+  rubriek: Levensreis
+- nummer: '828'
+  titel: Stem als een zee van mensen
+  rubriek: Levensreis
+- nummer: '829'
+  titel: De liefde gaat ons voor
+  rubriek: Levensreis
+- nummer: '830'
+  titel: Leven is wachten
+  rubriek: Levensreis
+- nummer: '831'
+  titel: Gestuurd op wegen ongedacht
+  rubriek: Levensreis
+- nummer: '832'
+  titel: Geroepen om op weg te gaan
+  rubriek: Levensreis
+- nummer: '833'
+  titel: Neem mij aan zoals ik ben
+  rubriek: Levensreis
+- nummer: '834'
+  titel: Vernieuw Gij mij, o eeuwig licht
+  rubriek: Levensreis
+- nummer: '835'
+  titel: Jezus, ga ons voor
+  rubriek: Levensreis
+- nummer: '836'
+  titel: O Heer die onze Vader zijt
+  rubriek: Levensreis
+- nummer: '837'
+  titel: Iedereen zoekt U, jong of oud
+  rubriek: Levensreis
+- nummer: '838'
+  titel: O grote God die liefde zijt
+  rubriek: Levensreis
+- nummer: '839'
+  titel: Ik danste die morgen toen de schepping begon
+  rubriek: Levensreis
+- nummer: '840'
+  titel: Lieve Heer, Gij zegt 'kom' en ik kom
+  rubriek: Levensreis
+- nummer: '841'
+  titel: Wat zijn de goede vruchten
+  rubriek: Levensreis
+- nummer: '842'
+  titel: Ik ben het licht van de wereld
+  rubriek: Levensreis
+- nummer: '843'
+  titel: Wat te kiezen
+  rubriek: Levensreis
+- nummer: '844'
+  titel: May we see Christ's loving face
+  rubriek: Levensreis
+- nummer: '845'
+  titel: Tijd van vloek en tijd van zegen
+  rubriek: Levensreis
+- nummer: '846'
+  titel: De wijsheid van vóór alle tijden
+  rubriek: Levensreis
+- nummer: '847'
+  titel: Mijn leven is een splinter aan de tijd
+  rubriek: Levensreis
+- nummer: '848'
+  titel: Al wat een mens te kennen zoekt
+  rubriek: Levensreis
+- nummer: '849'
+  titel: Zoek de wegen van de wijsheid
+  rubriek: Levensreis
+- nummer: '850'
+  titel: Geen taal bij machte U te meten
+  rubriek: Levensreis
+- nummer: '851'
+  titel: Gij, hemelhoog verheven
+  rubriek: Levensreis
+- nummer: '852'
+  titel: U komt mij, lieve God
+  rubriek: Levensreis
+- nummer: '853'
+  titel: Ik zoek U in den blinde
+  rubriek: Levensreis
+- nummer: '854'
+  titel: God, soms is het donker
+  rubriek: Levensreis
+- nummer: '855'
+  titel: Hem even aan te mogen raken
+  rubriek: Levensreis
+- nummer: '856'
+  titel: U, God, hebt mij opgericht
+  rubriek: Levensreis
+- nummer: '857'
+  titel: Jij zoekt mij
+  rubriek: Levensreis
+- nummer: '858'
+  titel: Vernieuw in ons, o God
+  rubriek: Levensreis
+- nummer: '859'
+  titel: Schuldig staat wij voor U, Heer
+  rubriek: Levensreis
+- nummer: '860'
+  titel: Gij die ons hebt geschapen
+  rubriek: Levensreis
+- nummer: '861'
+  titel: Hoe kan ik verder leven
+  rubriek: Levensreis
+- nummer: 862a
+  titel: Musica est Dei donum optime
+  rubriek: Bidden
+- nummer: 862b
+  titel: Célébrons sans cesse
+  rubriek: Bidden
+- nummer: '863'
+  titel: Nu laat ons God de Here
+  rubriek: Bidden
+- nummer: 863a
+  titel: Nu laat ons God de Here (canon)
+  rubriek: Bidden
+- nummer: '864'
+  titel: Laat ons de Heer lofzingen
+  rubriek: Bidden
+- nummer: '865'
+  titel: Komt nu met zang van zoete tonen
+  rubriek: Bidden
+- nummer: '866'
+  titel: Zolang als ik op aarde leven zal
+  rubriek: Bidden
+- nummer: '867'
+  titel: Loof overal, loof al wat adem heeft
+  rubriek: Bidden
+- nummer: '868'
+  titel: Lof zij de Heer, de almachtige koning der ere
+  rubriek: Bidden
+- nummer: '869'
+  titel: Lof zij de Heer, ons hoogste goed
+  rubriek: Bidden
+- nummer: '870'
+  titel: Heilige God, geprezen zij
+  rubriek: Bidden
+- nummer: '871'
+  titel: Jezus zal heersen waar de zon
+  rubriek: Bidden
+- nummer: '872'
+  titel: Masithi Amen
+  rubriek: Bidden
+- nummer: '873'
+  titel: Zingen wij God onze lof
+  rubriek: Bidden
+- nummer: '874'
+  titel: Sanctum nomen Domini
+  rubriek: Bidden
+- nummer: '875'
+  titel: Father, we love you
+  rubriek: Bidden
+- nummer: '876'
+  titel: Heel ons leven, de gave van God
+  rubriek: Bidden
+- nummer: '877'
+  titel: Ja, ik ben het beeld van onze maker
+  rubriek: Bidden
+- nummer: '878'
+  titel: Nu breekt je uittocht aan
+  rubriek: Bidden
+- nummer: '879'
+  titel: Jubel, jubel, dochter Sion
+  rubriek: Bidden
+- nummer: '880'
+  titel: Het leven op aarde is vreugde en rijkdom
+  rubriek: Bidden
+- nummer: '881'
+  titel: Gaudeamus hodie
+  rubriek: Bidden
+- nummer: '882'
+  titel: Allerhoogste God, heilig en glorierijk
+  rubriek: Bidden
+- nummer: '883'
+  titel: Kings of kings and Lords of lords
+  rubriek: Bidden
+- nummer: '884'
+  titel: De Heer is hier in glorie en luister
+  rubriek: Bidden
+- nummer: '885'
+  titel: Groot is uw trouw, o Heer
+  rubriek: Bidden
+- nummer: '886'
+  titel: Abba, Vader, U alleen
+  rubriek: Bidden
+- nummer: '887'
+  titel: 'Wees stil en weet: Ik ben uw God'
+  pagina: null
+  rubriek: Bidden
+- nummer: '888'
+  titel: Lift up your heads
+  rubriek: Bidden
+- nummer: '889'
+  titel: Heer, ik prijs uw naam
+  rubriek: Bidden
+- nummer: '890'
+  titel: Erken nu de Heer
+  rubriek: Bidden
+- nummer: '891'
+  titel: Lord, I come to You / Heer, ik kom bij U
+  pagina: Lord, I come to You/Heer, ik kom bij U
+  rubriek: Bidden
+- nummer: '892'
+  titel: Niet in 't geweldige geluid
+  rubriek: Bidden
+- nummer: '893'
+  titel: Overal zijt Gij
+  rubriek: Bidden
+- nummer: '894'
+  titel: Wanneer ik zoek naar woorden
+  rubriek: Bidden
+- nummer: '895'
+  titel: De noche iremos
+  rubriek: Bidden
+- nummer: '896'
+  titel: Wie heeft zijn geld verloren
+  rubriek: Bidden
+- nummer: '897'
+  titel: Rusteloos ben ik
+  rubriek: Bidden
+- nummer: '898'
+  titel: Een vaste burcht is onze God
+  rubriek: Geloven
+- nummer: '899'
+  titel: Wat mijn God wil, geschiede altijd
+  rubriek: Geloven
+- nummer: '900'
+  titel: Nada te turbe
+  rubriek: Geloven
+- nummer: '901'
+  titel: Ik hoor trompetten klinken
+  rubriek: Geloven
+- nummer: '902'
+  titel: Is God de Heer maar voor mij
+  rubriek: Geloven
+- nummer: '903'
+  titel: Zou ik niet van harte zingen
+  rubriek: Geloven
+- nummer: '904'
+  titel: Beveel gerust uw wegen
+  rubriek: Geloven
+- nummer: '905'
+  titel: Wie zich door God alleen laat leiden
+  rubriek: Geloven
+- nummer: '906'
+  titel: God is tegenwoordig, God is in ons midden
+  pagina: God is tegenwoordig, God is in ons midden (Schulte Nordholt)
+  rubriek: Geloven
+- nummer: '907'
+  titel: Jezus, mijn verblijden
+  rubriek: Geloven
+- nummer: '908'
+  titel: Ik heb U lief, o mijn beminde
+  rubriek: Geloven
+- nummer: '909'
+  titel: Wat God doet, dat is welgedaan
+  rubriek: Geloven
+- nummer: '910'
+  titel: Soms groet een licht van vreugde
+  rubriek: Geloven
+- nummer: '911'
+  titel: Rots waaruit het leven welt
+  rubriek: Geloven
+- nummer: '912'
+  titel: Neem mijn leven, laat het Heer
+  rubriek: Geloven
+- nummer: '913'
+  titel: Wat de toekomst brengen moge
+  rubriek: Geloven
+- nummer: '914'
+  titel: Geef mij, Heer, mij los te zingen
+  rubriek: Geloven
+- nummer: '915'
+  titel: Nobody knows the trouble I've seen
+  rubriek: Geloven
+- nummer: '916'
+  titel: Je kunt niet dieper vallen
+  rubriek: Geloven
+- nummer: '917'
+  titel: Ga in het schip, zegt Gij
+  rubriek: Geloven
+- nummer: '918'
+  titel: Stem die de stenen breekt
+  rubriek: Geloven
+- nummer: '919'
+  titel: Gij die alle sterren houdt
+  rubriek: Geloven
+- nummer: '920'
+  titel: Gij hebt, o God, dit broze bestaan gewild
+  rubriek: Geloven
+- nummer: '921'
+  titel: Christe, lux mundi
+  rubriek: Geloven
+- nummer: '922'
+  titel: In der Welt habt ihr Angst
+  rubriek: Geloven
+- nummer: '923'
+  titel: Wil je wel geloven
+  rubriek: Geloven
+- nummer: '924'
+  titel: Verdoofd en schamper van gemis
+  rubriek: Geloven
+- nummer: '925'
+  titel: Wek mijn zachtheid weer
+  rubriek: Geloven
+- nummer: '926'
+  titel: Als Gij niet zijt
+  rubriek: Geloven
+- nummer: '927'
+  titel: Ik vergeet nooit de mens die ik maakte
+  rubriek: Geloven
+- nummer: '928'
+  titel: Hoe ik ook ben
+  rubriek: Geloven
+- nummer: '929'
+  titel: Zoals de regen
+  rubriek: Geloven
+- nummer: '930'
+  titel: Jij geeft mij vleugels
+  rubriek: Geloven
+- nummer: '931'
+  titel: Don't build your house on a sandy land
+  rubriek: Geloven
+- nummer: '932'
+  titel: Rust nu mijn ziel
+  rubriek: Geloven
+- nummer: '933'
+  titel: Gij ziet ons vechten met de macht
+  rubriek: Geloven
+- nummer: '934'
+  titel: Ik ben voor jou een nieuwe naam
+  rubriek: Geloven
+- nummer: '935'
+  titel: Je hoeft niet bang te zijn
+  rubriek: Geloven
+- nummer: '936'
+  titel: Luister naar de wind
+  rubriek: Geloven
+- nummer: '937'
+  titel: When I'm feeling sad
+  rubriek: Geloven
+- nummer: '938'
+  titel: Christus die u wilt tooien
+  rubriek: Geloven
+- nummer: '939'
+  titel: Op U alleen, mijn licht, mijn kracht
+  rubriek: Geloven
+- nummer: '940'
+  titel: Hide me now / Verberg mij nu
+  pagina: Hide me now
+  rubriek: Geloven
+- nummer: '941'
+  titel: Waarom moest ik uw stem verstaan
+  rubriek: Geloven
+- nummer: '942'
+  titel: Ik sta voor U in leegte en gemis
+  rubriek: Geloven
+- nummer: '943'
+  titel: God gaat zijn ongekende gang
+  rubriek: Geloven
+- nummer: '944'
+  titel: O Heer, verberg U niet voor mij
+  rubriek: Geloven
+- nummer: '945'
+  titel: Ja, het liefst zou ook ik
+  rubriek: Geloven
+- nummer: '946'
+  titel: Als vrijheid was wat vrijheid lijkt
+  rubriek: Geloven
+- nummer: '947'
+  titel: Wanneer mijn hart vaarwel moet zeggen
+  rubriek: Levensgrens
+- nummer: '948'
+  titel: Als Gij er zijt
+  rubriek: Levensgrens
+- nummer: '949'
+  titel: Nu leef ik nog, maar eenmaal komt mijn dood
+  rubriek: Levensgrens
+- nummer: '950'
+  titel: Doe mij binnengaan in het oord van rust en vrede
+  rubriek: Levensgrens
+- nummer: '951'
+  titel: Liefelijk licht, dat ons van God verhaalt
+  rubriek: Levensgrens
+- nummer: '952'
+  titel: Waar zou het zijn, dat land van licht
+  rubriek: Levensgrens
+- nummer: '953'
+  titel: Moge God je zegenen in je laatste dagen
+  rubriek: Levensgrens
+- nummer: '954'
+  titel: Rust en vrede (Plantinga)
+  rubriek: Levensgrens
+- nummer: '955'
+  titel: Jezus, mijn verdriet is groot
+  rubriek: Levensgrens
+- nummer: '956'
+  titel: We kunnen niet meer verder voor je zorgen
+  rubriek: Levensgrens
+- nummer: '957'
+  titel: Zieke vogel, vleugellam
+  rubriek: Levensgrens
+- nummer: '958'
+  titel: Ach Herr, lass dein lieb' Engelein
+  rubriek: Levensgrens
+- nummer: 959a
+  titel: In paradisum
+  rubriek: Levensgrens
+- nummer: 959b
+  titel: Ten paradijze
+  rubriek: Levensgrens
+- nummer: '960'
+  titel: Hier leggen wij zijn / haar lichaam neer
+  pagina: Hier leggen wij zijn/haar lichaam neer
+  rubriek: Levensgrens
+- nummer: '961'
+  titel: Niemand leeft voor zichzelf
+  rubriek: Levensgrens
+- nummer: '962'
+  titel: Wat ik gewild heb
+  rubriek: Levensgrens
+- nummer: '963'
+  titel: Alleen de liefde kent jouw stem
+  rubriek: Levensgrens
+- nummer: '964'
+  titel: Met de engelen mee op reis
+  rubriek: Levensgrens
+- nummer: '965'
+  titel: Heer, stuur zelf het schip der kerk
+  rubriek: Kerk
+- nummer: '966'
+  titel: Het heil des hemels werd ons deel
+  rubriek: Kerk
+- nummer: '967'
+  titel: Zonne der gerechtigheid
+  rubriek: Kerk
+- nummer: '968'
+  titel: De ware kerk des Heren
+  rubriek: Kerk
+- nummer: '969'
+  titel: In Christus is noch west noch oost
+  rubriek: Kerk
+- nummer: '970'
+  titel: Vlammen zijn er vele
+  rubriek: Kerk
+- nummer: '971'
+  titel: Zing een nieuw lied voor God de Here (Wit)
+  rubriek: Kerk
+- nummer: '972'
+  titel: Hoe goed, o Heer, is 't hier te zijn
+  rubriek: Kerk
+- nummer: '973'
+  titel: Om voor elkaar te zijn uw oog en oor
+  rubriek: Kerk
+- nummer: '974'
+  titel: Maak ons uw liefde, God, tot opmaat
+  rubriek: Kerk
+- nummer: '975'
+  titel: Jezus roept hier mensen samen
+  rubriek: Kerk
+- nummer: '976'
+  titel: Ons heeft de Heer met liefde neergeschreven
+  rubriek: Kerk
+- nummer: '977'
+  titel: Ga uit, o mens, en zoek uw vreugd
+  rubriek: Schepping
+- nummer: '978'
+  titel: Aan U behoort, o Heer der heren
+  rubriek: Schepping
+- nummer: '979'
+  titel: De vogels van de bomen
+  rubriek: Schepping
+- nummer: '980'
+  titel: Van alle welgeschapen dingen
+  rubriek: Schepping
+- nummer: '981'
+  titel: Zolang er mensen zijn op aarde
+  rubriek: Schepping
+- nummer: 981a
+  titel: Gij voedt de vogels in de bomen
+  rubriek: Schepping
+- nummer: '982'
+  titel: In de bloembol is de krokus
+  rubriek: Schepping
+- nummer: '983'
+  titel: Lieve boetseerder
+  rubriek: Schepping
+- nummer: '984'
+  titel: Gezegend die de wereld schept
+  rubriek: Schepping
+- nummer: '985'
+  titel: Heilig, heilig, heilig, hemelhoog verheven
+  rubriek: Schepping
+- nummer: '986'
+  titel: De oorsprong van leven en licht
+  rubriek: Schepping
+- nummer: '987'
+  titel: Bron van het zijnde
+  rubriek: Schepping
+- nummer: '988'
+  titel: Zittend in het gras
+  rubriek: Schepping
+- nummer: '989'
+  titel: Gelukkig de armen van geest
+  rubriek: Gerechtigheid
+- nummer: '990'
+  titel: De laatsten worden de eersten
+  rubriek: Gerechtigheid
+- nummer: '991'
+  titel: De eersten zijn de laatsten
+  rubriek: Gerechtigheid
+- nummer: '992'
+  titel: Wat vraagt de Heer nog meer van ons
+  rubriek: Gerechtigheid
+- nummer: '993'
+  titel: Samen op de aarde
+  rubriek: Gerechtigheid
+- nummer: '994'
+  titel: Voor hen die ons regeren
+  rubriek: Gerechtigheid
+- nummer: '995'
+  titel: O Vader, trek het lot U aan
+  rubriek: Gerechtigheid
+- nummer: '996'
+  titel: Om eenvoudigen van geest
+  rubriek: Gerechtigheid
+- nummer: '997'
+  titel: – en vele duizenden, ontheemd, gevlucht uit eigen land
+  rubriek: Gerechtigheid
+- nummer: '998'
+  titel: Je hebt je vrienden toen bijeengeroepen
+  rubriek: Gerechtigheid
+- nummer: '999'
+  titel: Ik zal in mijn huis niet wonen
+  rubriek: Gerechtigheid
+- nummer: '1000'
+  titel: Wij zagen hoe het spoor van God
+  rubriek: Gerechtigheid
+- nummer: '1001'
+  titel: De wijze woorden en het groot vertoon
+  rubriek: Gerechtigheid
+- nummer: '1002'
+  titel: Een volk op weg gezet
+  rubriek: Gerechtigheid
+- nummer: '1003'
+  titel: Stil is de straat
+  rubriek: Gerechtigheid
+- nummer: '1004'
+  titel: Veelvuldig zijt Gij aan het licht gekomen
+  rubriek: Gerechtigheid
+- nummer: '1005'
+  titel: Longing for light, we wait in darkness
+  rubriek: Gerechtigheid
+- nummer: '1006'
+  titel: Onze Vader in de hemel
+  pagina: Onze Vader in de hemel (van Midden/van Amstel)
+  rubriek: Gerechtigheid
+- nummer: '1007'
+  titel: Brood zal ik geven
+  rubriek: Gerechtigheid
+- nummer: '1008'
+  titel: Rechter in het licht verheven
+  rubriek: Vrede
+- nummer: '1009'
+  titel: O lieve Heer, geef vrede
+  rubriek: Vrede
+- nummer: '1010'
+  titel: Geef vrede, Heer, geef vrede
+  rubriek: Vrede
+- nummer: '1011'
+  titel: Da pacem, Domine
+  rubriek: Vrede
+- nummer: '1012'
+  titel: Geef aan de wereld vrede, Heer
+  rubriek: Vrede
+- nummer: '1013'
+  titel: Als alle mensen vogels dromen
+  rubriek: Vrede
+- nummer: '1014'
+  titel: Geef vrede door van hand tot hand
+  rubriek: Vrede
+- nummer: '1015'
+  titel: Tot het uiterste
+  rubriek: Vrede
+- nummer: '1016'
+  titel: Kom, laat ons opgaan
+  rubriek: Vrede

@@ -207,6 +207,8 @@ Elk besluit landt in YAML in `data/` en wordt bij elke volgende verwerking opnie
 
 **Catalogus vullen.** Het stamgegevens-sheet bevat bruikbare tabbladen: Bron Opwekking (907 liederen, nummer en titel), Bron Sela (225 titels), Bron TPP (61 psalmen), Bron SvG (32 titels). Eenmalig omgezet naar de catalogus-YAML. Ontbreekt: Liedboek 2013, DNP, Psalmen voor Nu, Hemelhoog, Gereformeerd Kerkboek, Opwekking Kids; die groeien organisch via de wachtrij. Blijkt later dat een bundel zo vaak in de wachtrij komt dat een import van een publieke titellijst loont, dan doen we dat op dat moment.
 
+Dat moment kwam bij ruim 1100 liedvermeldingen. De inhoudsopgaven van Opwekking, Opwekking Kids, Liedboek 2013, Hemelhoog, Gereformeerd Kerkboek 2017, Evangelische Liedbundel, E&R (1 en 2 als één bundel, nummers 1 t/m 440) en Johannes de Heer komen van kerkliedwiki.nl, de Sela-titels van sela.nl. Ze staan in `import/kerkliedwiki/` en zijn opgehaald met het commando `importeer-kerkliedwiki`, binnen de regels van die sites: alleen gewone pagina's, niet de API, tien seconden tussen verzoeken. De liedpagina op kerkliedwiki (meestal genoemd naar de eerste regel) is de sleutel voor "hetzelfde lied in verschillende bundels". Voor psalmen geldt die sleutel net zo: een psalm in het Liedboek en dezelfde psalm in het Gereformeerd Kerkboek zijn alleen hetzelfde lied als kerkliedwiki ze aan dezelfde tekst koppelt (bij 45 van de 150 psalmen); een andere berijming is een ander lied. De Nieuwe Psalmberijming en Psalmen voor Nu zijn altijd aparte liederen.
+
 Alles is opnieuw te verwerken: de ruwe liedvermeldingen blijven bewaard en het PDF-archief blijft lokaal beschikbaar.
 
 ## Hulpvragen en dashboard

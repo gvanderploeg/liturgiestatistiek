@@ -1,0 +1,684 @@
+# Inhoudsopgave van een bundel, gemaakt door 'liturgiestatistiek importeer-kerkliedwiki'.
+# Per lied: nummer, titel zoals in de inhoudsopgave, en de rubriek als de bundel die heeft.
+# 'pagina' is de naam van de liedpagina op de bronsite. Ontbreekt het veld, dan is
+# die gelijk aan de titel; 'pagina: null' betekent dat er geen liedpagina is.
+# Lees dit bestand met kerkliedwiki.lees_import, die dat voor je invult.
+bron: https://kerkliedwiki.nl/Opwekking_Kids/Inhoud
+opgehaald: '2026-11-30'
+aantal: 337
+liederen:
+- nummer: '1'
+  titel: Alle kinderen mogen komen
+- nummer: '2'
+  titel: Het ballonnenlied
+- nummer: '3'
+  titel: Koningskind
+- nummer: '4'
+  titel: Is je deur nog op slot?
+- nummer: '5'
+  titel: Kom in de kring
+- nummer: '6'
+  titel: Kom heel dicht bij mij
+- nummer: '7'
+  titel: Zou voor de Heer iets te wonderlijk zijn?
+- nummer: '8'
+  titel: Alles wat adem heeft
+- nummer: '9'
+  titel: Who's the King of the jungle
+- nummer: '10'
+  titel: Zeg het voort
+- nummer: '11'
+  titel: Gewoon maar een knecht
+- nummer: '12'
+  titel: Wapenrusting van God
+- nummer: '13'
+  titel: God is mijn toevlucht
+- nummer: '14'
+  titel: Niet thuis voor de leeuw
+- nummer: '15'
+  titel: Ik hou van U, Heer Jezus
+- nummer: '16'
+  titel: Zing een nieuw lied, want de Heer is goed
+- nummer: '17'
+  titel: Kinderen van de Vader
+- nummer: '18'
+  titel: Ben je groot of ben je klein
+- nummer: '19'
+  titel: Lieve Here Jezus
+- nummer: '20'
+  titel: Toch weet ik wat ik wil
+- nummer: '21'
+  titel: Ho stop!
+- nummer: '22'
+  titel: Ik volg de Heer
+- nummer: '23'
+  titel: Zie de zon, zie de maan
+- nummer: '24'
+  titel: David met zijn slinger
+- nummer: '25'
+  titel: Amen, Jezus is mijn vriend
+- nummer: '26'
+  titel: Liedje in mijn hart
+- nummer: 27a
+  titel: Jezus klopt
+- nummer: 27b
+  titel: Ik heb Jezus nodig
+- nummer: 27c
+  titel: Jezus houdt van alle kind'ren
+- nummer: '28'
+  titel: Leg je hand in de hand van Jezus
+- nummer: '29'
+  titel: Hou maar vol
+- nummer: '30'
+  titel: Vader, o Vader
+- nummer: '31'
+  titel: Door de kracht
+- nummer: '32'
+  titel: Eén, twee, drie
+- nummer: '33'
+  titel: Het wonder van de regenboog
+- nummer: '34'
+  titel: Alles wordt nieuw, God heeft
+- nummer: '35'
+  titel: Ik ben een geschenk van God
+- nummer: '36'
+  titel: Is er iets wat ik kan doen?
+- nummer: '37'
+  titel: U wil ik aanbidden
+- nummer: '38'
+  titel: De "alles wordt nieuw"-yell
+- nummer: '39'
+  titel: Als je gelooft
+- nummer: '40'
+  titel: Je hoeft niet bang te zijn
+- nummer: '41'
+  titel: Daarom zing ik dit lied
+- nummer: '42'
+  titel: Van Oost tot West
+- nummer: '43'
+  titel: Ik heb een Vader
+- nummer: '44'
+  titel: Zing voor God
+- nummer: '45'
+  titel: Ik ben bij je
+- nummer: '46'
+  titel: Jezus is...
+- nummer: '47'
+  titel: Ik wil Hem prijzen
+- nummer: '48'
+  titel: Heel gewoon
+- nummer: '49'
+  titel: Hij heeft je niet alleen gelaten
+- nummer: '50'
+  titel: Jezus mijn Heer
+- nummer: '51'
+  titel: Wij zullen opstaan
+- nummer: '52'
+  titel: Ik heb de vreugde
+- nummer: '53'
+  titel: Palmtakken, mantels
+- nummer: '54'
+  titel: Immanuël (Zimmer)
+- nummer: '55'
+  titel: Glorie, glorie, halleluja
+- nummer: '56'
+  titel: Alles heeft een ritme
+- nummer: '57'
+  titel: Vlammetjes
+- nummer: '58'
+  titel: Wat zal ik geven
+- nummer: '59'
+  titel: Uw naam zij geprezen
+- nummer: '60'
+  titel: Overwinningslied
+- nummer: '61'
+  titel: This little light
+- nummer: '62'
+  titel: Wij danken U
+- nummer: '63'
+  titel: Hou je aan de regels
+- nummer: '64'
+  titel: Hij heeft mij gemaakt
+- nummer: '65'
+  titel: In een scheepje
+- nummer: '66'
+  titel: U bent alles voor mij
+- nummer: '67'
+  titel: Maar één verlangen
+- nummer: '68'
+  titel: Diep, diep, diep als de zee
+- nummer: '69'
+  titel: Uw woord
+- nummer: '70'
+  titel: Liefde, blijdschap, vrede
+- nummer: '71'
+  titel: God maakte jou
+- nummer: '72'
+  titel: In het begin schiep God de hemel
+- nummer: '73'
+  titel: Ik heb een plekje voor Jezus
+- nummer: '74'
+  titel: Een wijs man
+- nummer: '75'
+  titel: Ik geloof in God, ik geloof in Jezus
+- nummer: '76'
+  titel: Vrede van God
+- nummer: '77'
+  titel: God kent jou
+- nummer: '78'
+  titel: Jaszak
+- nummer: '79'
+  titel: Ik hoor bij Jezus
+- nummer: '80'
+  titel: Ik ben nooit alleen
+- nummer: '81'
+  titel: Als wij zingen tot de eer
+- nummer: '82'
+  titel: Dank U dat U van mij houdt
+- nummer: '83'
+  titel: Ik wil zingen
+- nummer: '84'
+  titel: Klap in je handen
+- nummer: '85'
+  titel: Als ik mijn ogen sluit
+- nummer: '86'
+  titel: Ik ben veilig in Jezus' armen
+- nummer: '87'
+  titel: Vertel ons toch geen fabeltjes
+- nummer: '88'
+  titel: Goliath
+- nummer: '89'
+  titel: Lieve trouwe Heer
+- nummer: '90'
+  titel: King Jesus is all
+- nummer: '91'
+  titel: Prijs de Heer
+- nummer: '92'
+  titel: Liedje voor de hele dag
+- nummer: '93'
+  titel: Gehoorzaam zijn
+- nummer: '94'
+  titel: Verjaardagsliedje
+- nummer: '95'
+  titel: Maleachi (lied)
+- nummer: '96'
+  titel: Het is fijn om je vriend te zijn
+- nummer: '97'
+  titel: Daarom bidden wij
+- nummer: '98'
+  titel: Vul mij met uw Geest
+- nummer: '99'
+  titel: Make a beautiful noise
+- nummer: '100'
+  titel: Sta 's even op
+- nummer: '101'
+  titel: Elke dag
+- nummer: '102'
+  titel: Nobody is like Jesus
+- nummer: '103'
+  titel: Optochtlied
+- nummer: '104'
+  titel: Buig voor de Heer
+- nummer: '105'
+  titel: Ik kan U alleen maar danken
+- nummer: '106'
+  titel: Wij zullen gaan
+- nummer: '107'
+  titel: Zing hoeveel je van God houdt
+- nummer: '108'
+  titel: Kom op het feest
+- nummer: '109'
+  titel: Dank U, Here Jezus
+- nummer: '110'
+  titel: Er gingen twee mensen
+- nummer: '111'
+  titel: Wees blij en zing
+- nummer: '112'
+  titel: Hé, luister mee!
+- nummer: '113'
+  titel: Geef nooit op
+- nummer: '114'
+  titel: In uw nabijheid
+- nummer: '115'
+  titel: Lieve Heer Jezus
+- nummer: '116'
+  titel: Paaslied
+- nummer: '117'
+  titel: J.E.Z.U.S.
+- nummer: '118'
+  titel: Meer en meer
+- nummer: '119'
+  titel: Jij hoort bij Mij
+- nummer: '120'
+  titel: Jezus, U bent mijn vriend
+- nummer: '121'
+  titel: God houdt van de hele wereld
+- nummer: '122'
+  titel: Hij is de schepper van de aarde
+- nummer: '123'
+  titel: Goed nieuws
+- nummer: '124'
+  titel: Gods liefde is altijd om mij heen
+- nummer: '125'
+  titel: Ik ben ik, ik ben goud waard
+- nummer: '126'
+  titel: Zacheüs is een tollenaar
+- nummer: '127'
+  titel: Is er troost?
+- nummer: '128'
+  titel: Zoek eerst het koninkrijk van God (Kraayenoord)
+- nummer: '129'
+  titel: Wat wil je later zijn?
+- nummer: '130'
+  titel: God kent jou veel beter
+- nummer: '131'
+  titel: Uw naam, zo groot
+- nummer: '132'
+  titel: Lucas 10 rap
+- nummer: '133'
+  titel: Kun je zeggen wat ik ben?
+- nummer: '134'
+  titel: Alle mensen, alle kind'ren
+- nummer: '135'
+  titel: Je bent bijzonder
+- nummer: '136'
+  titel: Van top tot teen
+- nummer: '137'
+  titel: Lied van de vis
+- nummer: '138'
+  titel: Lieve God, neem mijn hand
+- nummer: '139'
+  titel: Hij alleen
+- nummer: '140'
+  titel: God is de beste
+- nummer: '141'
+  titel: Hij is mijn Maker
+- nummer: '142'
+  titel: Komt, laat ons zingen vandaag
+- nummer: '143'
+  titel: Voeten heb je van de Heer gekregen
+- nummer: '144'
+  titel: Een rivier vol van vrede
+- nummer: '145'
+  titel: Jezus, ik wil U bedanken
+- nummer: '146'
+  titel: '''k Ben zo gelukkig'
+- nummer: '147'
+  titel: Daar komt nooit een einde aan
+- nummer: '148'
+  titel: Hoe komt het toch
+- nummer: '149'
+  titel: Ja is ja
+- nummer: '150'
+  titel: Vertrouw maar op God
+- nummer: '151'
+  titel: Hohohohosanna
+- nummer: '152'
+  titel: Jezus leeft
+- nummer: '153'
+  titel: Psalm 25 (OpwK)
+- nummer: '154'
+  titel: Prijs Hem
+- nummer: '155'
+  titel: Daar waar de zon opkomt
+- nummer: '156'
+  titel: Jezus is de rots
+- nummer: '157'
+  titel: You are the rock
+- nummer: '158'
+  titel: Sta eens op
+- nummer: '159'
+  titel: Vergeven
+- nummer: '160'
+  titel: Geven om een ander
+- nummer: '161'
+  titel: Hier in dit leven
+- nummer: '162'
+  titel: Wat mooi
+- nummer: '163'
+  titel: Looft de Here want Hij is goed
+- nummer: '164'
+  titel: Brief van God, mijn Vader
+- nummer: '165'
+  titel: Doe wat Jezus zegt
+- nummer: '166'
+  titel: Natuurlijk
+- nummer: '167'
+  titel: Het mosterdzaad
+- nummer: '168'
+  titel: Zwaai es met je handen
+- nummer: '169'
+  titel: Vader in de hemel (van Maastricht)
+- nummer: '170'
+  titel: U bent die U bent
+- nummer: '171'
+  titel: Jezus is de Hoeksteen
+- nummer: '172'
+  titel: Heer, U kent mij als geen ander
+- nummer: '173'
+  titel: Vraag het maar
+- nummer: '174'
+  titel: Want ik weet
+- nummer: '175'
+  titel: Prijs de Heer (Laninga)
+- nummer: '176'
+  titel: Namen van God
+- nummer: '177'
+  titel: U bent mijn Vader
+- nummer: '178'
+  titel: U alleen
+- nummer: '179'
+  titel: Lord, Your word is my delight
+- nummer: '180'
+  titel: Je mag er zijn
+- nummer: '181'
+  titel: Collecteliedje
+- nummer: '182'
+  titel: U bent de Heer die ik dien (van Maastricht)
+- nummer: '183'
+  titel: Wanneer mag ik U zien?
+- nummer: '184'
+  titel: Kom in mijn hart (Visser)
+- nummer: '185'
+  titel: De Here zegent jou
+- nummer: '186'
+  titel: Prijs de Heer met mij
+- nummer: '187'
+  titel: Uw woord is een woord van kracht
+- nummer: '188'
+  titel: U bent erbij
+- nummer: '189'
+  titel: Whoever you are
+- nummer: '190'
+  titel: Samen met Jezus
+- nummer: '191'
+  titel: Samen is veel leuker
+- nummer: '192'
+  titel: Mijn grootste wens
+- nummer: '193'
+  titel: Prijs Hem (Zuiderveld)
+- nummer: '194'
+  titel: Wiebel, wankel, waggel
+- nummer: '195'
+  titel: God is altijd heel dichtbij
+- nummer: '196'
+  titel: Wij leren van de Here Jezus
+- nummer: '197'
+  titel: Zijn naam is Jezus (Laninga)
+- nummer: '198'
+  titel: U alleen wil ik aanbidden
+- nummer: '199'
+  titel: Zolang ik adem heb
+- nummer: '200'
+  titel: Niets kan mij scheiden
+- nummer: '201'
+  titel: Lees maar in de Bijbel
+- nummer: '202'
+  titel: Hij is de Heer God almachtig
+- nummer: '203'
+  titel: Gebed
+- nummer: '204'
+  titel: Jesus is my rock
+- nummer: '205'
+  titel: Ik moet weggaan
+- nummer: '206'
+  titel: Geest van God
+- nummer: '207'
+  titel: O, ik voel me niet zo happy
+- nummer: '208'
+  titel: Kom en zing! (Laninga)
+- nummer: '209'
+  titel: Ik hou van U (Laninga)
+- nummer: '210'
+  titel: Laat heel de wereld
+- nummer: '211'
+  titel: Onder, boven, voor en achter
+- nummer: '212'
+  titel: Stinkend jaloers
+- nummer: '213'
+  titel: Ik neem even de tijd
+- nummer: '214'
+  titel: In uw huis
+- nummer: '215'
+  titel: De balk en de splinter
+- nummer: '216'
+  titel: Een koning geeft een feest
+- nummer: '217'
+  titel: Kind van God
+- nummer: '218'
+  titel: I will praise You Lord
+- nummer: '219'
+  titel: Kom op, ga je mee
+- nummer: '220'
+  titel: God is zo groot (Vermeulen)
+- nummer: '221'
+  titel: Gods Heilige Geest
+- nummer: '222'
+  titel: Alles is anders
+- nummer: '223'
+  titel: Wat zou ik aan U kunnen geven
+- nummer: '224'
+  titel: Nooit alleen
+- nummer: '225'
+  titel: Heer, ik wil U aanbidden
+- nummer: '226'
+  titel: Wereldnieuws
+- nummer: '227'
+  titel: O Heilige Geest
+- nummer: '228'
+  titel: God is zo groot (Koornstra)
+- nummer: '229'
+  titel: Prijst God (Laninga)
+- nummer: '230'
+  titel: Heb de Here lief
+- nummer: '231'
+  titel: De liefde gaat nooit voorbij
+- nummer: '232'
+  titel: Wij vieren feest
+- nummer: '233'
+  titel: God heeft een plan
+- nummer: '234'
+  titel: U bent bij mij
+- nummer: '235'
+  titel: Prijs de Heer, halleluja
+- nummer: '236'
+  titel: Alles komt van God
+- nummer: '237'
+  titel: Weet je 't al?
+- nummer: '238'
+  titel: Trek de wereld in
+- nummer: '239'
+  titel: Houd de wacht
+- nummer: '240'
+  titel: Alles begint bij God
+- nummer: '241'
+  titel: A tot Z
+- nummer: '242'
+  titel: U alleen (van Bakel / van Mull)
+  pagina: U alleen (van Bakel/van Mull)
+- nummer: '243'
+  titel: Eet van het brood
+- nummer: '244'
+  titel: Dank U wel (Zimmer)
+- nummer: '245'
+  titel: Altijd weer
+- nummer: '246'
+  titel: Eeuwige armen
+- nummer: '247'
+  titel: Ik wil doen wat U zegt
+- nummer: '248'
+  titel: Jesus is the joy of my life
+- nummer: '249'
+  titel: De Here Jezus kent mij
+- nummer: '250'
+  titel: Op dit moment
+- nummer: '251'
+  titel: Ga in vrede
+- nummer: '252'
+  titel: Ik wil klappen voor God
+- nummer: '253'
+  titel: Groot en machtig
+- nummer: '254'
+  titel: Zing want God is goed
+- nummer: '255'
+  titel: Ik hou van U (Zimmer)
+- nummer: '256'
+  titel: Er is niemand zoals U
+- nummer: '257'
+  titel: Je bent 't helemaal voor mij
+- nummer: '258'
+  titel: Hij was een generaal
+- nummer: '259'
+  titel: Verstopte wonderen
+- nummer: '260'
+  titel: Een duif
+- nummer: '261'
+  titel: Elke stap
+- nummer: '262'
+  titel: Heb jij je besluit al genomen
+- nummer: '263'
+  titel: Zegenliedje
+- nummer: '264'
+  titel: Wij zijn hier bij elkaar
+- nummer: '265'
+  titel: Zeker weten!
+- nummer: '266'
+  titel: Diep van binnen blij
+- nummer: '267'
+  titel: God roept mijn naam
+- nummer: '268'
+  titel: Ik wil vandaag alleen maar zingen
+- nummer: '269'
+  titel: Ik ben dankbaar
+- nummer: '270'
+  titel: U bent God (Hartman)
+- nummer: '271'
+  titel: De natuur zingt
+- nummer: '272'
+  titel: No-no-Noach
+- nummer: '273'
+  titel: Nooit alleen...
+- nummer: '274'
+  titel: Here Jezus
+- nummer: '275'
+  titel: Handen uit de mouwen
+- nummer: '276'
+  titel: Juich, doe mee allemaal
+- nummer: '277'
+  titel: Een plek op deze aarde
+- nummer: '278'
+  titel: Wie, wat, waar
+- nummer: '279'
+  titel: Bouw je huis
+- nummer: '280'
+  titel: Ietsie pietsie
+- nummer: '281'
+  titel: Ja, ja, ja
+- nummer: '282'
+  titel: Blijf bij mij (Laninga)
+- nummer: '283'
+  titel: Niet zo belangrijk
+- nummer: '284'
+  titel: Jesus, I love You
+- nummer: '285'
+  titel: Ken je het verhaal
+- nummer: '286'
+  titel: U bent er bij
+- nummer: '287'
+  titel: Hij zegent jou
+- nummer: '288'
+  titel: Alles wat leeft
+- nummer: '289'
+  titel: Kom en drink
+- nummer: '290'
+  titel: Schatkist vol gebeden
+- nummer: '291'
+  titel: Weer of geen weer
+- nummer: '292'
+  titel: Alles wat ik doe
+- nummer: '293'
+  titel: Ik zorg voor jou
+- nummer: '294'
+  titel: Als ik denk aan Jezus
+- nummer: '295'
+  titel: Wij danken de Heer
+- nummer: '296'
+  titel: Opnieuw alweer
+- nummer: '297'
+  titel: Samen met Jezus (Mannah)
+- nummer: '298'
+  titel: U bent de aller-aller
+- nummer: '299'
+  titel: Avondliedje
+- nummer: '300'
+  titel: Geniaal
+- nummer: '301'
+  titel: God is een kunstenaar
+- nummer: '302'
+  titel: Dank U Heer (Hartman)
+- nummer: '303'
+  titel: De allerbeste Vader
+- nummer: '304'
+  titel: Van Australië tot Sicilië
+- nummer: '305'
+  titel: De hand van God
+- nummer: '306'
+  titel: Daar bent U
+- nummer: '307'
+  titel: Onmeetbaar
+- nummer: '308'
+  titel: Wat is het geweldig
+- nummer: '309'
+  titel: Vrede, vrede
+- nummer: '310'
+  titel: Tot ziens
+- nummer: '311'
+  titel: De zegen van God
+- nummer: '312'
+  titel: Niet zonder Hem
+- nummer: '313'
+  titel: Hou vol
+- nummer: '314'
+  titel: Vlinder
+- nummer: '315'
+  titel: Irritant
+- nummer: '316'
+  titel: TomTom
+- nummer: '317'
+  titel: Ik zing een lied, een vrolijke noot
+- nummer: '318'
+  titel: Als ik jou zie
+- nummer: '319'
+  titel: Hé, weet jij
+- nummer: '320'
+  titel: Wij vieren feest
+- nummer: '321'
+  titel: Soms heb je verdriet
+- nummer: '322'
+  titel: Vader in de hemel (den Bakker)
+- nummer: '323'
+  titel: Dank U (Laninga)
+- nummer: '324'
+  titel: Ik ben gewoon zo vrolijk
+- nummer: '325'
+  titel: Hé, hallo
+- nummer: '326'
+  titel: Votum en groet (Laninga)
+- nummer: '327'
+  titel: Er was eens
+- nummer: '328'
+  titel: Koning over alles
+- nummer: '329'
+  titel: Zo is dat!
+- nummer: '330'
+  titel: Internet
+- nummer: '331'
+  titel: Een tikkeltje jaloers
+- nummer: '332'
+  titel: Waarom (Scherff)
+- nummer: '333'
+  titel: Hoe zal het in de hemel zijn
+- nummer: '334'
+  titel: Ik wil even bij U komen
+- nummer: '335'
+  titel: God zegent jou

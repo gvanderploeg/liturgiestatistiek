@@ -12,6 +12,7 @@ from pathlib import Path
 from .catalogus import Catalogus
 from .extractie import lees_liturgie
 from .importeer import importeer_sheet
+from .kerkliedwiki import importeer as importeer_kerkliedwiki
 from .koppeling import Zoekindex, koppel
 from .ontleding import bepaal_moment, is_kandidaatrij, is_liedrij, ontleed
 from .opslag import ALIASSEN_BESTAND, Aliassen, OngeldigeYaml
@@ -39,6 +40,10 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("publiceer", help="bouw site/data/dataset.json en de CSV uit data/")
 
+    p_kw = sub.add_parser("importeer-kerkliedwiki", help="haal de inhoudsopgaven van de bundels op van kerkliedwiki.nl (en sela.nl) naar import/kerkliedwiki/")
+    p_kw.add_argument("bundels", nargs="*", help="alleen deze bundelcodes (standaard: alle)")
+    p_kw.add_argument("--vers", action="store_true", help="haal de pagina's opnieuw op in plaats van de bewaarde HTML in .tmp/kerkliedwiki-ruw/ te hergebruiken")
+
     p_haal = sub.add_parser("haal-op", help="download nieuwe liturgie-PDF's uit de Scipio web-app naar archief/ (instellingen in werk/scipio.yaml, inlog via SCIPIO_EMAIL en SCIPIO_WACHTWOORD)")
     p_haal.add_argument("--log", action="store_true", help="toon elk verzoek met status, duur en omvang (zonder token)")
     p_haal.add_argument("--vanaf", type=date.fromisoformat, help="kijk terug tot deze datum (JJJJ-MM-DD) in plaats van de standaard terugkijkperiode; voor het inladen van historie")
@@ -54,6 +59,13 @@ def main(argv: list[str] | None = None) -> int:
 
 
 def _voer_uit(args, omgeving: Omgeving) -> int:
+    if args.commando == "importeer-kerkliedwiki":
+        logging.basicConfig(level=logging.INFO, format="%(message)s", stream=sys.stderr)
+        ruw = omgeving.project / ".tmp" / "kerkliedwiki-ruw"
+        for code, aantal in importeer_kerkliedwiki(omgeving.project / "import" / "kerkliedwiki", args.bundels or None, ruwmap=ruw, vers=args.vers).items():
+            print(f"{code}: {aantal} liederen")
+        return 0
+
     if args.commando == "haal-op":
         logging.basicConfig(level=logging.DEBUG if args.log else logging.INFO, format="%(levelname)s %(message)s", stream=sys.stderr)
         return _haal_op(omgeving, args.vanaf, args.dagen)
