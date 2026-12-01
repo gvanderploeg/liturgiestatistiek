@@ -16,17 +16,14 @@ liederen:
   herkenning: automatisch
 - ruw: 2 “Heerlijk spelen, eerlijk delen” van Elly en Rikkert
   moment: kindmoment
-  lied: elb-466
-  herkenning: automatisch
+  lied: heerlijk-spelen-eerlijk-delen-elly-en-rikkert
+  herkenning: handmatig
 - ruw: 'LB Lied 675 : 1 en 2 (“Geest van hierboven”)'
   lied: opw-383
   herkenning: automatisch
 - ruw: 'GK06 Gezang 142 : 1, 2, 3 en 4 (“Een vaste burcht is onze God”)'
   lied: opw-370
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: 6790ca5da915
 - ruw: 'GK Gezang 176 : 5'
   lied: gkb-176
   herkenning: handmatig

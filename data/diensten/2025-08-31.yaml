@@ -26,9 +26,9 @@ liederen:
 - ruw: Opwekking 705 – Toon mijn liefde
   lied: opw-705
   herkenning: automatisch
-- ruw: Elly en Rikkert - Kinderen van de Vader
-  lied: elb-466
-  herkenning: automatisch
+- lied: null
+  herkenning: onbekend
+  wachtrij: 9e1585ce8ed3
 - ruw: OPW 40 - Zoek eerst het koninkrijk van God
   lied: opw-40
   herkenning: automatisch

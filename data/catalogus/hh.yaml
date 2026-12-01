@@ -1,15 +1,5962 @@
+- id: hh-1
+  titel: Gelukkig zal je zijn
+  referenties:
+  - bundel: hh
+    nummer: '1'
+  kerkliedwiki: Gelukkig zal je zijn
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-2
+  titel: Welzalig de man, die niet wandelt
+  referenties:
+  - bundel: hh
+    nummer: '2'
+  kerkliedwiki: Welzalig de man, die niet wandelt
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-3
+  titel: Mijn HEER, kom toch terug
+  referenties:
+  - bundel: hh
+    nummer: '3'
+  kerkliedwiki: Mijn HEER, kom toch terug
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-4
+  titel: Heer, onze Heer, hoe machtig is uw naam op heel de aarde
+  referenties:
+  - bundel: hh
+    nummer: '4'
+  kerkliedwiki: Heer, onze Heer, hoe machtig is uw naam op heel de aarde
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+  aliassen:
+  - Psalm 8 (Zimmer)
+- id: hh-5
+  titel: Genoeg
+  referenties:
+  - bundel: hh
+    nummer: '5'
+  kerkliedwiki: Genoeg
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-6
+  titel: Hoe lang, o Heer?
+  referenties:
+  - bundel: hh
+    nummer: '6'
+  kerkliedwiki: Hoe lang, o Heer?
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-7
+  titel: Wie zo leeft
+  referenties:
+  - bundel: hh
+    nummer: '7'
+  kerkliedwiki: Wie zo leeft
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-8
+  titel: Ik val niet uit uw hand
+  referenties:
+  - bundel: hh
+    nummer: '8'
+  kerkliedwiki: Ik val niet uit uw hand
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-9
+  titel: De Here is mijn herder, mij ontbreekt niets
+  referenties:
+  - bundel: hh
+    nummer: '9'
+  kerkliedwiki: De Here is mijn herder, mij ontbreekt niets
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-10
+  titel: De Heer is mijn herder en geen ding
+  referenties:
+  - bundel: hh
+    nummer: '10'
+  kerkliedwiki: De Heer is mijn herder en geen ding
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-11
+  titel: Mijn Herder
+  referenties:
+  - bundel: hh
+    nummer: '11'
+  kerkliedwiki: Mijn Herder
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-12
+  titel: I am sure I shall see
+  referenties:
+  - bundel: hh
+    nummer: '12'
+  kerkliedwiki: I am sure I shall see
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-13
+  titel: U bent mijn anker
+  referenties:
+  - bundel: hh
+    nummer: '13'
+  kerkliedwiki: U bent mijn anker
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-14
+  titel: Wait for the Lord
+  referenties:
+  - bundel: hh
+    nummer: '14'
+  kerkliedwiki: Wait for the Lord
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-15
+  titel: Grote God die mij bevrijdt
+  referenties:
+  - bundel: hh
+    nummer: '15'
+  kerkliedwiki: Grote God die mij bevrijdt
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-16
+  titel: Als een hert dat verlangt naar water
+  referenties:
+  - bundel: hh
+    nummer: '16'
+  kerkliedwiki: Als een hert dat verlangt naar water
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-17
+  titel: Schuilplaats (Visser)
+  referenties:
+  - bundel: hh
+    nummer: '17'
+  kerkliedwiki: Schuilplaats (Visser)
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-18
+  titel: Hoe sterk U bent
+  referenties:
+  - bundel: hh
+    nummer: '18'
+  kerkliedwiki: Hoe sterk U bent
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-19
+  titel: Waarlijk, mijn ziel keert zich stil tot God
+  referenties:
+  - bundel: hh
+    nummer: '19'
+  kerkliedwiki: Waarlijk, mijn ziel keert zich stil tot God
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-20
+  titel: Uw trouw en liefde
+  referenties:
+  - bundel: hh
+    nummer: '20'
+  kerkliedwiki: Uw trouw en liefde
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-21
+  titel: God zegent ons
+  referenties:
+  - bundel: hh
+    nummer: '21'
+  kerkliedwiki: God zegent ons
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-22
+  titel: Altijd bij U
+  referenties:
+  - bundel: hh
+    nummer: '22'
+  kerkliedwiki: Altijd bij U
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-23
+  titel: Wat hou ik van uw huis
+  referenties:
+  - bundel: hh
+    nummer: '23'
+  kerkliedwiki: Wat hou ik van uw huis
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-24
+  titel: Alles komt goed
+  referenties:
+  - bundel: hh
+    nummer: '24'
+  kerkliedwiki: Alles komt goed
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-25
+  titel: Mijn toevlucht
+  referenties:
+  - bundel: hh
+    nummer: '25'
+  kerkliedwiki: Mijn toevlucht
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-26
+  titel: Zing een nieuw lied(PvN)
+  referenties:
+  - bundel: hh
+    nummer: '26'
+  kerkliedwiki: Zing een nieuw lied(PvN)
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-27
+  titel: Ik wil juichen voor U
+  referenties:
+  - bundel: hh
+    nummer: '27'
+  kerkliedwiki: Ik wil juichen voor U
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-28
+  titel: Kom en prijs de Heer
+  referenties:
+  - bundel: hh
+    nummer: '28'
+  kerkliedwiki: Kom en prijs de Heer
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-29
+  titel: Loof de Here, mijn ziel
+  referenties:
+  - bundel: hh
+    nummer: '29'
+  kerkliedwiki: Loof de Here, mijn ziel
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-30
+  titel: Bless the Lord, my soul
+  referenties:
+  - bundel: hh
+    nummer: '30'
+  kerkliedwiki: Bless the Lord, my soul
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-31
+  titel: Cantarei ao Senhor
+  referenties:
+  - bundel: hh
+    nummer: '31'
+  kerkliedwiki: Cantarei ao Senhor
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-32
+  titel: Daar waar de zon opkomt
+  referenties:
+  - bundel: hh
+    nummer: '32'
+  kerkliedwiki: Daar waar de zon opkomt
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-33
+  titel: Looft de Here, alle gij volken
+  referenties:
+  - bundel: hh
+    nummer: '33'
+  kerkliedwiki: Looft de Here, alle gij volken
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-34
+  titel: Laudate omnes gentes
+  referenties:
+  - bundel: hh
+    nummer: '34'
+  kerkliedwiki: Laudate omnes gentes
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+  aliassen:
+  - Verblijdt u alle volken
+- id: hh-35
+  titel: Met ons
+  referenties:
+  - bundel: hh
+    nummer: '35'
+  kerkliedwiki: Met ons
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-36
+  titel: Confitemini Domino
+  referenties:
+  - bundel: hh
+    nummer: '36'
+  kerkliedwiki: Confitemini Domino
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-37
+  titel: Uw woord
+  referenties:
+  - bundel: hh
+    nummer: '37'
+  kerkliedwiki: Uw woord
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-38
+  titel: Mijn hulp is van U, Heer
+  referenties:
+  - bundel: hh
+    nummer: '38'
+  kerkliedwiki: Mijn hulp is van U, Heer
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-39
+  titel: Ik hef mijn ogen
+  referenties:
+  - bundel: hh
+    nummer: '39'
+  kerkliedwiki: Ik hef mijn ogen op naar de bergen (Doerksen)
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-40
+  titel: Waar komt mijn hulp vandaan?
+  referenties:
+  - bundel: hh
+    nummer: '40'
+  kerkliedwiki: Waar komt mijn hulp vandaan?
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-41
+  titel: Jeruzalem Jeruzalem
+  referenties:
+  - bundel: hh
+    nummer: '41'
+  kerkliedwiki: Jeruzalem Jeruzalem
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-42
+  titel: Vrede voor Gods volk
+  referenties:
+  - bundel: hh
+    nummer: '42'
+  kerkliedwiki: Vrede voor Gods volk
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-43
+  titel: God onze Heer zal ons uit de woestijn
+  referenties:
+  - bundel: hh
+    nummer: '43'
+  kerkliedwiki: God onze Heer zal ons uit de woestijn
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-44
+  titel: Uit de diepten
+  referenties:
+  - bundel: hh
+    nummer: '44'
+  kerkliedwiki: Uit de diepten
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-45
+  titel: Hiney matov oema nayim
+  referenties:
+  - bundel: hh
+    nummer: '45'
+  kerkliedwiki: Hiney matov oema nayim
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-46
+  titel: Zo mooi
+  referenties:
+  - bundel: hh
+    nummer: '46'
+  kerkliedwiki: Zo mooi
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-47
+  titel: Familie
+  referenties:
+  - bundel: hh
+    nummer: '47'
+  kerkliedwiki: Familie
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-48
+  titel: God kijkt naar ons om
+  referenties:
+  - bundel: hh
+    nummer: '48'
+  kerkliedwiki: God kijkt naar ons om
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-49
+  titel: Heer, U bent altijd bij mij
+  referenties:
+  - bundel: hh
+    nummer: '49'
+  kerkliedwiki: Heer, U bent altijd bij mij
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-50
+  titel: Heer, U kent mij als geen ander
+  referenties:
+  - bundel: hh
+    nummer: '50'
+  kerkliedwiki: Heer, U kent mij als geen ander
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-51
+  titel: Adem om van U te zingen
+  referenties:
+  - bundel: hh
+    nummer: '51'
+  kerkliedwiki: Adem om van U te zingen
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-52
+  titel: Psalm 146 (Kromhout)
+  referenties:
+  - bundel: hh
+    nummer: '52'
+  kerkliedwiki: Psalm 146 (Kromhout)
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-53
+  titel: Halleluja, looft God in zijn heiligdom
+  referenties:
+  - bundel: hh
+    nummer: '53'
+  kerkliedwiki: Halleluja, looft God in zijn heiligdom
+  rubriek: Psalmen
+  herkomst: kerkliedwiki
+- id: hh-54
+  titel: Na de zondvloed
+  referenties:
+  - bundel: hh
+    nummer: '54'
+  kerkliedwiki: Na de zondvloed
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-55
+  titel: Ken je dit verhaal?
+  referenties:
+  - bundel: hh
+    nummer: '55'
+  kerkliedwiki: Ken je dit verhaal?
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-56
+  titel: God, de stem die sprak
+  referenties:
+  - bundel: hh
+    nummer: '56'
+  kerkliedwiki: God, de stem die sprak
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-57
+  titel: De dromen
+  referenties:
+  - bundel: hh
+    nummer: '57'
+  kerkliedwiki: De dromen
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-58
+  titel: Klein klein kindje
+  referenties:
+  - bundel: hh
+    nummer: '58'
+  kerkliedwiki: Klein klein kindje
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-59
+  titel: Hoe kwam Mozes
+  referenties:
+  - bundel: hh
+    nummer: '59'
+  kerkliedwiki: Hoe kwam Mozes
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-60
+  titel: Gods volk ging op weg
+  referenties:
+  - bundel: hh
+    nummer: '60'
+  kerkliedwiki: Gods volk ging op weg
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-61
+  titel: De Here zegent jou
+  referenties:
+  - bundel: hh
+    nummer: '61'
+  kerkliedwiki: De Here zegent jou
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-62
+  titel: De muren van Jericho
+  referenties:
+  - bundel: hh
+    nummer: '62'
+  kerkliedwiki: De muren van Jericho
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-63
+  titel: Simson
+  referenties:
+  - bundel: hh
+    nummer: '63'
+  kerkliedwiki: Simson
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-64
+  titel: Ruth (lied)
+  referenties:
+  - bundel: hh
+    nummer: '64'
+  kerkliedwiki: Ruth (lied)
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-65
+  titel: Hanna had geen kindje
+  referenties:
+  - bundel: hh
+    nummer: '65'
+  kerkliedwiki: Hanna had geen kindje
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-66
+  titel: David met zijn slinger
+  referenties:
+  - bundel: hh
+    nummer: '66'
+  kerkliedwiki: David met zijn slinger
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-67
+  titel: David is gevlucht
+  referenties:
+  - bundel: hh
+    nummer: '67'
+  kerkliedwiki: David is gevlucht
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-68
+  titel: Naäman
+  referenties:
+  - bundel: hh
+    nummer: '68'
+  kerkliedwiki: Naäman
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-69
+  titel: Herstel ons land
+  referenties:
+  - bundel: hh
+    nummer: '69'
+  kerkliedwiki: Herstel ons land
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-70
+  titel: Zoals Nehemia
+  referenties:
+  - bundel: hh
+    nummer: '70'
+  kerkliedwiki: Zoals Nehemia
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-71
+  titel: Banqueting table
+  referenties:
+  - bundel: hh
+    nummer: '71'
+  kerkliedwiki: Banqueting table
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-72
+  titel: Bevrijd uit slavernij
+  referenties:
+  - bundel: hh
+    nummer: '72'
+  kerkliedwiki: Bevrijd uit slavernij
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-73
+  titel: De woestijn zal bloeien als een roos
+  referenties:
+  - bundel: hh
+    nummer: '73'
+  kerkliedwiki: De woestijn zal bloeien als een roos
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-74
+  titel: Kom, laten wij aanbidden
+  referenties:
+  - bundel: hh
+    nummer: '74'
+  kerkliedwiki: Kom, laten wij aanbidden
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-75
+  titel: Die eeuwig trouw is schonk mij tong en taal
+  referenties:
+  - bundel: hh
+    nummer: '75'
+  kerkliedwiki: Die eeuwig trouw is schonk mij tong en taal
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-76
+  titel: Man van smarten (Sela)
+  referenties:
+  - bundel: hh
+    nummer: '76'
+  kerkliedwiki: Man van smarten (Sela)
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-77
+  titel: Zoals klei in de hand van de pottenbakker
+  referenties:
+  - bundel: hh
+    nummer: '77'
+  kerkliedwiki: Zoals klei in de hand van de pottenbakker
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-78
+  titel: Hoopvolle toekomst
+  referenties:
+  - bundel: hh
+    nummer: '78'
+  kerkliedwiki: Hoopvolle toekomst
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-79
+  titel: Sadrach, Mesach en Abednego
+  referenties:
+  - bundel: hh
+    nummer: '79'
+  kerkliedwiki: Sadrach, Mesach en Abednego
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-80
+  titel: Daniël (lied)
+  referenties:
+  - bundel: hh
+    nummer: '80'
+  kerkliedwiki: Daniël (lied)
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-81
+  titel: Didn’t my Lord deliver Daniel
+  referenties:
+  - bundel: hh
+    nummer: '81'
+  kerkliedwiki: Didn’t my Lord deliver Daniel
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-82
+  titel: Zeeën van recht
+  referenties:
+  - bundel: hh
+    nummer: '82'
+  kerkliedwiki: Zeeën van recht
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-83
+  titel: Jona (lied)
+  referenties:
+  - bundel: hh
+    nummer: '83'
+  kerkliedwiki: Jona (lied)
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-84
+  titel: Waarom, waarom
+  referenties:
+  - bundel: hh
+    nummer: '84'
+  kerkliedwiki: Waarom, waarom
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-85
+  titel: Zacharias en Elizabet
+  referenties:
+  - bundel: hh
+    nummer: '85'
+  kerkliedwiki: Zacharias en Elizabet
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-86
+  titel: Wees niet bezorgd
+  referenties:
+  - bundel: hh
+    nummer: '86'
+  kerkliedwiki: Wees niet bezorgd
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-87
+  titel: Hoor de leeuwerik boven het graan
+  referenties:
+  - bundel: hh
+    nummer: '87'
+  kerkliedwiki: Hoor de leeuwerik boven het graan
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-88
+  titel: Zoek eerst het koninkrijk van God
+  referenties:
+  - bundel: hh
+    nummer: '88'
+  kerkliedwiki: Zoek eerst het koninkrijk van God
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-89
+  titel: Een wijs man bouwde zijn huis op de rots
+  referenties:
+  - bundel: hh
+    nummer: '89'
+  kerkliedwiki: Een wijs man bouwde zijn huis op de rots
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-90
+  titel: Kom tot Mij
+  referenties:
+  - bundel: hh
+    nummer: '90'
+  kerkliedwiki: Kom tot Mij
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-91
+  titel: Weet je waar 't hemels koninkrijk op lijkt
+  referenties:
+  - bundel: hh
+    nummer: '91'
+  kerkliedwiki: Weet je waar 't hemels koninkrijk op lijkt
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-92
+  titel: In een scheepje
+  referenties:
+  - bundel: hh
+    nummer: '92'
+  kerkliedwiki: In een scheepje
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-93
+  titel: Weinig is veel
+  referenties:
+  - bundel: hh
+    nummer: '93'
+  kerkliedwiki: Weinig is veel
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-94
+  titel: Tot zeven maal zeventig maal
+  referenties:
+  - bundel: hh
+    nummer: '94'
+  kerkliedwiki: Tot zeven maal zeventig maal
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-95
+  titel: Jij krijgt evenveel
+  referenties:
+  - bundel: hh
+    nummer: '95'
+  kerkliedwiki: Jij krijgt evenveel
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-96
+  titel: Met lampen voor het feest gereed
+  referenties:
+  - bundel: hh
+    nummer: '96'
+  kerkliedwiki: Met lampen voor het feest gereed
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-97
+  titel: Door de ogen van de ander
+  referenties:
+  - bundel: hh
+    nummer: '97'
+  kerkliedwiki: Door de ogen van de ander
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-98
+  titel: Vier mannen en een zieke vriend
+  referenties:
+  - bundel: hh
+    nummer: '98'
+  kerkliedwiki: Vier mannen en een zieke vriend
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-99
+  titel: Kleine dochter van Jaïrus
+  referenties:
+  - bundel: hh
+    nummer: '99'
+  kerkliedwiki: Kleine dochter van Jaïrus
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-100
+  titel: De Samaritaan
+  referenties:
+  - bundel: hh
+    nummer: '100'
+  kerkliedwiki: De Samaritaan
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-101
+  titel: Als je bidt zal Hij je geven
+  referenties:
+  - bundel: hh
+    nummer: '101'
+  kerkliedwiki: Als je bidt zal Hij je geven
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-102
+  titel: Er is geen plaats
+  referenties:
+  - bundel: hh
+    nummer: '102'
+  kerkliedwiki: Er is geen plaats
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-103
+  titel: Meester, tot wie zouden wij gaan?
+  referenties:
+  - bundel: hh
+    nummer: '103'
+  kerkliedwiki: Meester, tot wie zouden wij gaan?
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-104
+  titel: Alzo lief had God de wereld
+  referenties:
+  - bundel: hh
+    nummer: '104'
+  kerkliedwiki: Alzo lief had God de wereld
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-105
+  titel: Waar zal ik heen gaan
+  referenties:
+  - bundel: hh
+    nummer: '105'
+  kerkliedwiki: Waar zal ik heen gaan
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-106
+  titel: U bent de wijnstok
+  referenties:
+  - bundel: hh
+    nummer: '106'
+  kerkliedwiki: U bent de wijnstok
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-107
+  titel: Tabitha
+  referenties:
+  - bundel: hh
+    nummer: '107'
+  kerkliedwiki: Tabitha
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-108
+  titel: Ook al zitten wij gevangen
+  referenties:
+  - bundel: hh
+    nummer: '108'
+  kerkliedwiki: Ook al zitten wij gevangen
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-109
+  titel: Jezus ging Gods weg
+  referenties:
+  - bundel: hh
+    nummer: '109'
+  kerkliedwiki: Jezus ging Gods weg
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-110
+  titel: Dit is mijn hand en dat mijn voet
+  referenties:
+  - bundel: hh
+    nummer: '110'
+  kerkliedwiki: Dit is mijn hand en dat mijn voet
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-111
+  titel: Wees standvastig, onwankelbaar
+  referenties:
+  - bundel: hh
+    nummer: '111'
+  kerkliedwiki: Wees standvastig, onwankelbaar
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-112
+  titel: Heer Jezus, Uw genade
+  referenties:
+  - bundel: hh
+    nummer: '112'
+  kerkliedwiki: Heer Jezus, Uw genade
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-113
+  titel: Vrijheid (Jezus heeft ons bij God gebracht)
+  referenties:
+  - bundel: hh
+    nummer: '113'
+  kerkliedwiki: Jezus heeft ons bij God gebracht
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-114
+  titel: Ik wens je
+  referenties:
+  - bundel: hh
+    nummer: '114'
+  kerkliedwiki: Ik wens je
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-115
+  titel: Liefde, blijdschap, vrede
+  referenties:
+  - bundel: hh
+    nummer: '115'
+  kerkliedwiki: Liefde, blijdschap, vrede
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-116
+  titel: Alles draait om Hem
+  referenties:
+  - bundel: hh
+    nummer: '116'
+  kerkliedwiki: Alles draait om Hem
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-117
+  titel: Door het geloof
+  referenties:
+  - bundel: hh
+    nummer: '117'
+  kerkliedwiki: Door het geloof
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-118
+  titel: De wedloop
+  referenties:
+  - bundel: hh
+    nummer: '118'
+  kerkliedwiki: De wedloop
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-119
+  titel: Ik zie de Heer
+  referenties:
+  - bundel: hh
+    nummer: '119'
+  kerkliedwiki: Ik zie de Heer
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-120
+  titel: De zaligheid is van God
+  referenties:
+  - bundel: hh
+    nummer: '120'
+  kerkliedwiki: De zaligheid is van God
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-121
+  titel: Nu gaan de bloemen nog dood
+  referenties:
+  - bundel: hh
+    nummer: '121'
+  kerkliedwiki: Nu gaan de bloemen nog dood
+  rubriek: Bijbelliederen
+  herkomst: kerkliedwiki
+- id: hh-122
+  titel: Al wie dolend in het donker
+  referenties:
+  - bundel: hh
+    nummer: '122'
+  kerkliedwiki: Al wie dolend in het donker
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-123
+  titel: De minsten van de mensen
+  referenties:
+  - bundel: hh
+    nummer: '123'
+  kerkliedwiki: De minsten van de mensen
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-124
+  titel: Donker de nacht
+  referenties:
+  - bundel: hh
+    nummer: '124'
+  kerkliedwiki: Donker de nacht
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-125
+  titel: Als je veel van iemand houdt
+  referenties:
+  - bundel: hh
+    nummer: '125'
+  kerkliedwiki: Als je veel van iemand houdt
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-126
+  titel: Een Koning is geboren
+  referenties:
+  - bundel: hh
+    nummer: '126'
+  kerkliedwiki: Een Koning is geboren
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-127
+  titel: Een rijsje is ontsproten
+  referenties:
+  - bundel: hh
+    nummer: '127'
+  kerkliedwiki: Een rijsje is ontsproten
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-128
+  titel: Eer zij God in onze dagen
+  referenties:
+  - bundel: hh
+    nummer: '128'
+  kerkliedwiki: Eer zij God in onze dagen
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-129
+  titel: Er is een Kindeke geboren op aard
+  referenties:
+  - bundel: hh
+    nummer: '129'
+  kerkliedwiki: Er is een Kindeke geboren op aard
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-130
+  titel: Geen windvlaag van buiten
+  referenties:
+  - bundel: hh
+    nummer: '130'
+  kerkliedwiki: Geen windvlaag van buiten
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-131
+  titel: Eer aan God, de hoogste Heer!
+  referenties:
+  - bundel: hh
+    nummer: '131'
+  kerkliedwiki: Eer aan God, de hoogste Heer!
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-132
+  titel: Goed nieuws
+  referenties:
+  - bundel: hh
+    nummer: '132'
+  kerkliedwiki: Goed nieuws
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-133
+  titel: Zing nu voor de Hoogste
+  referenties:
+  - bundel: hh
+    nummer: '133'
+  kerkliedwiki: Zing nu voor de Hoogste
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-134
+  titel: Gloria, gloria (Ere zij God)
+  referenties:
+  - bundel: hh
+    nummer: '134'
+  kerkliedwiki: Gloria, gloria (Ere zij God)
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-135
+  titel: God met ons (Kendrick)
+  referenties:
+  - bundel: hh
+    nummer: '135'
+  kerkliedwiki: God met ons (Kendrick)
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-136
+  titel: Heel gewoon
+  referenties:
+  - bundel: hh
+    nummer: '136'
+  kerkliedwiki: Heel gewoon
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-137
+  titel: Het ezeltje
+  referenties:
+  - bundel: hh
+    nummer: '137'
+  kerkliedwiki: Het ezeltje
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-138
+  titel: Hoor, de eng'len zingen d'eer
+  referenties:
+  - bundel: hh
+    nummer: '138'
+  kerkliedwiki: Hoor, de eng'len zingen d'eer
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-139
+  titel: Ik kniel aan uwe kribbe neer
+  referenties:
+  - bundel: hh
+    nummer: '139'
+  kerkliedwiki: Ik kniel aan uwe kribbe neer
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-140
+  titel: In het licht
+  referenties:
+  - bundel: hh
+    nummer: '140'
+  kerkliedwiki: In het licht
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-141
+  titel: Kom, vier het feest met mij
+  referenties:
+  - bundel: hh
+    nummer: '141'
+  kerkliedwiki: Kom, vier het feest met mij
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-142
+  titel: Komt allen tezamen
+  referenties:
+  - bundel: hh
+    nummer: '142'
+  kerkliedwiki: Komt allen tezamen
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-143
+  titel: Lied van het Licht
+  referenties:
+  - bundel: hh
+    nummer: '143'
+  kerkliedwiki: Lied van het Licht
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-144
+  titel: Maria was met Jozef
+  referenties:
+  - bundel: hh
+    nummer: '144'
+  kerkliedwiki: Maria was met Jozef
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-146
+  titel: Mary Did You Know?
+  referenties:
+  - bundel: hh
+    nummer: '146'
+  kerkliedwiki: Mary Did You Know?
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-147
+  titel: Het is een wonder, een geheim
+  referenties:
+  - bundel: hh
+    nummer: '147'
+  kerkliedwiki: Het is een wonder, een geheim
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-148
+  titel: Poor Little Jesus
+  referenties:
+  - bundel: hh
+    nummer: '148'
+  kerkliedwiki: Poor Little Jesus
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-149
+  titel: Offer van aanbidding
+  referenties:
+  - bundel: hh
+    nummer: '149'
+  kerkliedwiki: Offer van aanbidding
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-150
+  titel: Verwachting (lied)
+  referenties:
+  - bundel: hh
+    nummer: '150'
+  kerkliedwiki: Verwachting (lied)
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-151
+  titel: Rise up shepherds
+  referenties:
+  - bundel: hh
+    nummer: '151'
+  kerkliedwiki: Rise up shepherds
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-152
+  titel: Vlucht, Jozef, vlucht
+  referenties:
+  - bundel: hh
+    nummer: '152'
+  kerkliedwiki: Vlucht, Jozef, vlucht
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-153
+  titel: Verwachten
+  referenties:
+  - bundel: hh
+    nummer: '153'
+  kerkliedwiki: Verwachten
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-154
+  titel: Volheid van God
+  referenties:
+  - bundel: hh
+    nummer: '154'
+  kerkliedwiki: Volheid van God
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-155
+  titel: Volheid van genade
+  referenties:
+  - bundel: hh
+    nummer: '155'
+  kerkliedwiki: Volheid van genade
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-156
+  titel: Vrolijk kerstfeest
+  referenties:
+  - bundel: hh
+    nummer: '156'
+  kerkliedwiki: Vrolijk kerstfeest
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-157
+  titel: Wij trekken in een lange stoet
+  referenties:
+  - bundel: hh
+    nummer: '157'
+  kerkliedwiki: Wij trekken in een lange stoet
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-158
+  titel: Wij zijn de herders
+  referenties:
+  - bundel: hh
+    nummer: '158'
+  kerkliedwiki: Wij zijn de herders
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-159
+  titel: Wijs mij de weg naar Betlehem
+  referenties:
+  - bundel: hh
+    nummer: '159'
+  kerkliedwiki: Wijs mij de weg naar Betlehem
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-160
+  titel: Zo is het beloofd
+  referenties:
+  - bundel: hh
+    nummer: '160'
+  kerkliedwiki: Zo is het beloofd
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
+- id: hh-161
+  titel: Zeg eens herder, waar kom jij vandaan
+  referenties:
+  - bundel: hh
+    nummer: '161'
+  kerkliedwiki: Zeg eens herder, waar kom jij vandaan
+  rubriek: Rondom Kerst
+  herkomst: kerkliedwiki
 - id: hh-162
   titel: Lam van God, Lam van God, dat de zonde der wereld draagt
   referenties:
   - bundel: hh
     nummer: '162'
+  kerkliedwiki: Agnus Dei
+  rubriek: Rondom Pasen
+  aliassen:
+  - Agnus Dei ( Lam van God, Lam van God )
+- id: hh-163
+  titel: Als ik mijn ogen sluit
+  referenties:
+  - bundel: hh
+    nummer: '163'
+  kerkliedwiki: Als ik mijn ogen sluit
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-164
+  titel: Bleibet hier
+  referenties:
+  - bundel: hh
+    nummer: '164'
+  kerkliedwiki: Bleibet hier
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+  aliassen:
+  - Blijf bij mij
+- id: hh-165
+  titel: Brother, Did You Hear When Jesus Rose?
+  referenties:
+  - bundel: hh
+    nummer: '165'
+  kerkliedwiki: Brother, Did You Hear When Jesus Rose?
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-166
+  titel: Calvary
+  referenties:
+  - bundel: hh
+    nummer: '166'
+  kerkliedwiki: Calvary
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-167
+  titel: Christus, onze Heer, verrees
+  referenties:
+  - bundel: hh
+    nummer: '167'
+  kerkliedwiki: Christus, onze Heer, verrees
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-168
+  titel: Daar gaat een lam en draagt de schuld
+  referenties:
+  - bundel: hh
+    nummer: '168'
+  kerkliedwiki: Daar gaat een lam en draagt de schuld
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-169
+  titel: Daar juicht een toon, daar klinkt een stem
+  referenties:
+  - bundel: hh
+    nummer: '169'
+  kerkliedwiki: Daar juicht een toon, daar klinkt een stem
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-170
+  titel: De Heer is waarlijk opgestaan (Modderman)
+  referenties:
+  - bundel: hh
+    nummer: '170'
+  kerkliedwiki: De Heer is waarlijk opgestaan (Modderman)
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-171
+  titel: Geprezen zij de Heer
+  referenties:
+  - bundel: hh
+    nummer: '171'
+  kerkliedwiki: Geprezen zij de Heer die eeuwig leeft
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-172
+  titel: Getsémane, die nacht moest eenmaal komen
+  referenties:
+  - bundel: hh
+    nummer: '172'
+  kerkliedwiki: Getsémane, die nacht moest eenmaal komen
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-173
+  titel: Getsémane (van Nienes)
+  referenties:
+  - bundel: hh
+    nummer: '173'
+  kerkliedwiki: Getsémane (van Nienes)
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+  aliassen:
+  - U weet wat er komen gaat
+- id: hh-174
+  titel: Gezegend Hij, die komt
+  referenties:
+  - bundel: hh
+    nummer: '174'
+  kerkliedwiki: Gezegend Hij, die komt
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-175
+  titel: Getsémane
+  referenties:
+  - bundel: hh
+    nummer: '175'
+  kerkliedwiki: Getsémane
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+  aliassen:
+  - De Vader die de Zoon een beker reikt
+- id: hh-176
+  titel: God enkel licht
+  referenties:
+  - bundel: hh
+    nummer: '176'
+  kerkliedwiki: God enkel licht
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-177
+  titel: Heer, ik prijs uw grote naam
+  referenties:
+  - bundel: hh
+    nummer: '177'
+  kerkliedwiki: Heer, ik prijs uw grote naam
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-178
+  titel: Happy Day
+  referenties:
+  - bundel: hh
+    nummer: '178'
+  kerkliedwiki: Happy Day
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-179
+  titel: Het is volbracht
+  referenties:
+  - bundel: hh
+    nummer: '179'
+  kerkliedwiki: Het is volbracht
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-180
+  titel: Het leven krijgt weer kleur
+  referenties:
+  - bundel: hh
+    nummer: '180'
+  kerkliedwiki: Het leven krijgt weer kleur
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+  aliassen:
+  - Van donker naar licht
+- id: hh-181
+  titel: Hij kwam bij ons
+  referenties:
+  - bundel: hh
+    nummer: '181'
+  kerkliedwiki: Hij kwam bij ons
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-182
+  titel: Hij leeft (Zuiderveld)
+  referenties:
+  - bundel: hh
+    nummer: '182'
+  kerkliedwiki: Hij leeft (Zuiderveld)
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-183
+  titel: Hoe kom ik van zonde vrij?
+  referenties:
+  - bundel: hh
+    nummer: '183'
+  kerkliedwiki: Hoe kom ik van zonde vrij?
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-184
+  titel: I Must Walk My Lonesome Valley
+  referenties:
+  - bundel: hh
+    nummer: '184'
+  kerkliedwiki: I Must Walk My Lonesome Valley
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-185
+  titel: In manus tuas, Pater
+  referenties:
+  - bundel: hh
+    nummer: '185'
+  kerkliedwiki: In manus tuas, Pater
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-186
+  titel: In een donker graf gevangen
+  referenties:
+  - bundel: hh
+    nummer: '186'
+  kerkliedwiki: In een donker graf gevangen
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-187
+  titel: Ik zie het kruis
+  referenties:
+  - bundel: hh
+    nummer: '187'
+  kerkliedwiki: Ik zie het kruis
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-188
+  titel: Jezus is ons licht en leven
+  referenties:
+  - bundel: hh
+    nummer: '188'
+  kerkliedwiki: Jezus is ons licht en leven
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-189
+  titel: Onze Heer is opgestaan!
+  referenties:
+  - bundel: hh
+    nummer: '189'
+  kerkliedwiki: Onze Heer is opgestaan!
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-190
+  titel: Juich Hosanna!
+  referenties:
+  - bundel: hh
+    nummer: '190'
+  kerkliedwiki: Juich Hosanna!
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-191
+  titel: Leer mij, o Heer, uw lijden recht betrachten
+  referenties:
+  - bundel: hh
+    nummer: '191'
+  kerkliedwiki: Leer mij, o Heer, uw lijden recht betrachten
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-192
+  titel: Mijn Verlosser hangt aan 't kruis
+  referenties:
+  - bundel: hh
+    nummer: '192'
+  kerkliedwiki: Mijn Verlosser hangt aan 't kruis
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-193
+  titel: Morgen zal het Pasen zijn
+  referenties:
+  - bundel: hh
+    nummer: '193'
+  kerkliedwiki: Morgen zal het Pasen zijn
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-194
+  titel: Nu wordt het licht
+  referenties:
+  - bundel: hh
+    nummer: '194'
+  kerkliedwiki: Nu wordt het licht
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-195
+  titel: Palmpasen (lied)
+  referenties:
+  - bundel: hh
+    nummer: '195'
+  kerkliedwiki: Palmpasen (lied)
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-196
+  titel: Omdat U zoveel van mij hield
+  referenties:
+  - bundel: hh
+    nummer: '196'
+  kerkliedwiki: Omdat U zoveel van mij hield
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-197
+  titel: Jesus, remember me
+  referenties:
+  - bundel: hh
+    nummer: '197'
+  kerkliedwiki: Jesus, remember me
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-198
+  titel: The Angel Roll The Stone Away
+  referenties:
+  - bundel: hh
+    nummer: '198'
+  kerkliedwiki: The Angel Roll The Stone Away
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-199
+  titel: Toen de Heer was opgestaan
+  referenties:
+  - bundel: hh
+    nummer: '199'
+  kerkliedwiki: Toen de Heer was opgestaan
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-200
+  titel: U zij de glorie opgestane Heer
+  referenties:
+  - bundel: hh
+    nummer: '200'
+  kerkliedwiki: U zij de glorie opgestane Heer
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-201
+  titel: U zond uw Zoon
+  referenties:
+  - bundel: hh
+    nummer: '201'
+  kerkliedwiki: U zond uw Zoon
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-202
+  titel: Uw genade is mij genoeg
+  referenties:
+  - bundel: hh
+    nummer: '202'
+  kerkliedwiki: Uw genade is mij genoeg
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-203
+  titel: Via Dolorosa
+  referenties:
+  - bundel: hh
+    nummer: '203'
+  kerkliedwiki: Via Dolorosa
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-204
+  titel: Waardig is het Lam
+  referenties:
+  - bundel: hh
+    nummer: '204'
+  kerkliedwiki: Waardig is het Lam
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-205
+  titel: Waarom
+  referenties:
+  - bundel: hh
+    nummer: '205'
+  kerkliedwiki: Waarom
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-206
+  titel: Wees gegroet, gij eersteling der dagen
+  referenties:
+  - bundel: hh
+    nummer: '206'
+  kerkliedwiki: Wees gegroet, gij eersteling der dagen
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-207
+  titel: Weet je dat de lente komt
+  referenties:
+  - bundel: hh
+    nummer: '207'
+  kerkliedwiki: Weet je dat de lente komt
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-208
+  titel: Zie het kruis
+  referenties:
+  - bundel: hh
+    nummer: '208'
+  kerkliedwiki: Zie het kruis
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-209
+  titel: Zie hoe Jezus lijdt voor mij
+  referenties:
+  - bundel: hh
+    nummer: '209'
+  kerkliedwiki: Zie hoe Jezus lijdt voor mij
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-210
+  titel: Zo lief had God de Vader ons
+  referenties:
+  - bundel: hh
+    nummer: '210'
+  kerkliedwiki: Zo lief had God de Vader ons
+  rubriek: Rondom Pasen
+  herkomst: kerkliedwiki
+- id: hh-211
+  titel: De dag van onze Vorst brak aan
+  referenties:
+  - bundel: hh
+    nummer: '211'
+  kerkliedwiki: De dag van onze Vorst brak aan
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-212
+  titel: De hemel juicht
+  referenties:
+  - bundel: hh
+    nummer: '212'
+  kerkliedwiki: De hemel juicht
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-213
+  titel: Heer, U draagt de hoogste kroon
+  referenties:
+  - bundel: hh
+    nummer: '213'
+  kerkliedwiki: Heer, U draagt de hoogste kroon
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-214
+  titel: In bidden en in smeken
+  referenties:
+  - bundel: hh
+    nummer: '214'
+  kerkliedwiki: In bidden en in smeken
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-215
+  titel: Koning Jezus, wij verhogen U
+  referenties:
+  - bundel: hh
+    nummer: '215'
+  kerkliedwiki: Koning Jezus, wij verhogen U
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-216
+  titel: Kroon Hem met gouden kroon
+  referenties:
+  - bundel: hh
+    nummer: '216'
+  kerkliedwiki: Kroon Hem met gouden kroon
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-217
+  titel: Majesteit, groot is zijn majesteit
+  referenties:
+  - bundel: hh
+    nummer: '217'
+  kerkliedwiki: Majesteit, groot is zijn majesteit
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-218
+  titel: Verheven Heer
+  referenties:
+  - bundel: hh
+    nummer: '218'
+  kerkliedwiki: Verheven Heer
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-219
+  titel: Een grote Hogepriester
+  referenties:
+  - bundel: hh
+    nummer: '219'
+  kerkliedwiki: Een grote Hogepriester
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-220
+  titel: Wij knielen voor uw zetel neer
+  referenties:
+  - bundel: hh
+    nummer: '220'
+  kerkliedwiki: Wij knielen voor uw zetel neer
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-221
+  titel: De wind steekt op
+  referenties:
+  - bundel: hh
+    nummer: '221'
+  kerkliedwiki: De wind steekt op
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-222
+  titel: Door de kracht
+  referenties:
+  - bundel: hh
+    nummer: '222'
+  kerkliedwiki: Door de kracht
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-223
+  titel: Geef, Heer, uw volk vrijmoedigheid
+  referenties:
+  - bundel: hh
+    nummer: '223'
+  kerkliedwiki: Geef, Heer, uw volk vrijmoedigheid
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-224
+  titel: Een machtige rivier
+  referenties:
+  - bundel: hh
+    nummer: '224'
+  kerkliedwiki: Een machtige rivier
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-225
+  titel: Geest van God, blaas op mij
+  referenties:
+  - bundel: hh
+    nummer: '225'
+  kerkliedwiki: Geest van God, blaas op mij
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-226
+  titel: God is getrouw, zijn plannen falen niet
+  referenties:
+  - bundel: hh
+    nummer: '226'
+  kerkliedwiki: God is getrouw, zijn plannen falen niet
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-227
+  titel: Geloof, hoop en liefde
+  referenties:
+  - bundel: hh
+    nummer: '227'
+  kerkliedwiki: Geloof, hoop en liefde
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-228
+  titel: Heer, ik hoor van rijke zegen
+  referenties:
+  - bundel: hh
+    nummer: '228'
+  kerkliedwiki: Heer, ik hoor van rijke zegen
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-229
+  titel: Heilige Geest van God
+  referenties:
+  - bundel: hh
+    nummer: '229'
+  kerkliedwiki: Heilige Geest van God
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-230
+  titel: Kom, o heilige Geest
+  referenties:
+  - bundel: hh
+    nummer: '230'
+  kerkliedwiki: Kom, o heilige Geest
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-231
+  titel: Ik moet weggaan
+  referenties:
+  - bundel: hh
+    nummer: '231'
+  kerkliedwiki: Ik moet weggaan
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-232
+  titel: Laat het huis gevuld zijn
+  referenties:
+  - bundel: hh
+    nummer: '232'
+  kerkliedwiki: Laat het huis gevuld zijn
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-233
+  titel: Laat me in U blijven, groeien, bloeien
+  referenties:
+  - bundel: hh
+    nummer: '233'
+  kerkliedwiki: Laat me in U blijven, groeien, bloeien
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-234
+  titel: Laat uw vrede heersen
+  referenties:
+  - bundel: hh
+    nummer: '234'
+  kerkliedwiki: Laat uw vrede heersen
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-235
+  titel: Ruach
+  referenties:
+  - bundel: hh
+    nummer: '235'
+  kerkliedwiki: Ruach
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-236
+  titel: Steek een vuur aan
+  referenties:
+  - bundel: hh
+    nummer: '236'
+  kerkliedwiki: Steek een vuur aan
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-237
+  titel: Vlammetjes
+  referenties:
+  - bundel: hh
+    nummer: '237'
+  kerkliedwiki: Vlammetjes
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-238
+  titel: Veni Creator Spiritus (van Setten)
+  referenties:
+  - bundel: hh
+    nummer: '238'
+  kerkliedwiki: Veni Creator Spiritus (van Setten)
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-239
+  titel: Veni Creator Spiritus
+  referenties:
+  - bundel: hh
+    nummer: '239'
+  kerkliedwiki: Veni Creator Spiritus (canon)
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-240
+  titel: Wees niet bedroefd
+  referenties:
+  - bundel: hh
+    nummer: '240'
+  kerkliedwiki: Wees niet bedroefd
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-241
+  titel: Welkom, heil'ge Geest van God
+  referenties:
+  - bundel: hh
+    nummer: '241'
+  kerkliedwiki: Welkom, heil'ge Geest van God
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-242
+  titel: Zend het vuur vandaag
+  referenties:
+  - bundel: hh
+    nummer: '242'
+  kerkliedwiki: Zend het vuur vandaag
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-243
+  titel: Zij zit als een vogel
+  referenties:
+  - bundel: hh
+    nummer: '243'
+  kerkliedwiki: Zij zit als een vogel
+  rubriek: Rondom Hemelvaart
+  herkomst: kerkliedwiki
+- id: hh-244
+  titel: De aard' is van God en al wat daarin is
+  referenties:
+  - bundel: hh
+    nummer: '244'
+  kerkliedwiki: De aard' is van God en al wat daarin is
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-245
+  titel: De hemel vertelt
+  referenties:
+  - bundel: hh
+    nummer: '245'
+  kerkliedwiki: De hemel vertelt
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-246
+  titel: De schepping prijst haar Makers pracht!
+  referenties:
+  - bundel: hh
+    nummer: '246'
+  kerkliedwiki: De schepping prijst haar Makers pracht!
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-247
+  titel: God die alles maakte
+  referenties:
+  - bundel: hh
+    nummer: '247'
+  kerkliedwiki: God die alles maakte
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-248
+  titel: Kom en laat ons prijzen
+  referenties:
+  - bundel: hh
+    nummer: '248'
+  kerkliedwiki: Kom en laat ons prijzen
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-249
+  titel: God is a god
+  referenties:
+  - bundel: hh
+    nummer: '249'
+  kerkliedwiki: God is a god
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-250
+  titel: Komt, laat ons vrolijk zingen
+  referenties:
+  - bundel: hh
+    nummer: '250'
+  kerkliedwiki: Komt, laat ons vrolijk zingen
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-251
+  titel: Lof, aanbidding
+  referenties:
+  - bundel: hh
+    nummer: '251'
+  kerkliedwiki: Lof, aanbidding
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-252
+  titel: Maker van alles
+  referenties:
+  - bundel: hh
+    nummer: '252'
+  kerkliedwiki: Maker van alles
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-253
+  titel: O eeuw'ge Vader, sterk in macht
+  referenties:
+  - bundel: hh
+    nummer: '253'
+  kerkliedwiki: O eeuw'ge Vader, sterk in macht
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-254
+  titel: U zag dat het goed was
+  referenties:
+  - bundel: hh
+    nummer: '254'
+  kerkliedwiki: U zag dat het goed was
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-255
+  titel: U bent Heer van de schepping
+  referenties:
+  - bundel: hh
+    nummer: '255'
+  kerkliedwiki: U bent Heer van de schepping
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-256
+  titel: Zeg, wie heeft geschapen?
+  referenties:
+  - bundel: hh
+    nummer: '256'
+  kerkliedwiki: Zeg, wie heeft geschapen?
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-257
+  titel: Zie de zon
+  referenties:
+  - bundel: hh
+    nummer: '257'
+  kerkliedwiki: Zie de zon
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-258
+  titel: Zie ik sterren aan de hemel staan
+  referenties:
+  - bundel: hh
+    nummer: '258'
+  kerkliedwiki: Zie ik sterren aan de hemel staan
+  rubriek: Schepping
+  herkomst: kerkliedwiki
+- id: hh-259
+  titel: Adonai
+  referenties:
+  - bundel: hh
+    nummer: '259'
+  kerkliedwiki: Adonai
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-260
+  titel: Als God zijn stem doet horen
+  referenties:
+  - bundel: hh
+    nummer: '260'
+  kerkliedwiki: Als God zijn stem doet horen
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-261
+  titel: Baruch Haba
+  referenties:
+  - bundel: hh
+    nummer: '261'
+  kerkliedwiki: Baruch Haba
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-262
+  titel: Gebed voor Israël
+  referenties:
+  - bundel: hh
+    nummer: '262'
+  kerkliedwiki: Gebed voor Israël
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-263
+  titel: Hoor, o Israël
+  referenties:
+  - bundel: hh
+    nummer: '263'
+  kerkliedwiki: Hoor, o Israël
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-264
+  titel: Eer en glorie
+  referenties:
+  - bundel: hh
+    nummer: '264'
+  kerkliedwiki: Eer en glorie
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-265
+  titel: El Shaddai
+  referenties:
+  - bundel: hh
+    nummer: '265'
+  kerkliedwiki: El Shaddai
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-266
+  titel: Hoor Israël
+  referenties:
+  - bundel: hh
+    nummer: '266'
+  kerkliedwiki: Hoor Israël
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-267
+  titel: Jeruzalem, zo zegt de Heer
+  referenties:
+  - bundel: hh
+    nummer: '267'
+  kerkliedwiki: Jeruzalem, zo zegt de Heer
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-268
+  titel: Sta op! O Israël
+  referenties:
+  - bundel: hh
+    nummer: '268'
+  kerkliedwiki: Sta op! O Israël
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-269
+  titel: Jubel, jubel, dochter Sions
+  referenties:
+  - bundel: hh
+    nummer: '269'
+  kerkliedwiki: Jubel, jubel, dochter Sions
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-270
+  titel: Nu laat U mij in vrede gaan
+  referenties:
+  - bundel: hh
+    nummer: '270'
+  kerkliedwiki: Nu laat U mij in vrede gaan
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-271
+  titel: Vrede voor Jeruzalem
+  referenties:
+  - bundel: hh
+    nummer: '271'
+  kerkliedwiki: Vrede voor Jeruzalem
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-272
+  titel: Sjaloom chaverim
+  referenties:
+  - bundel: hh
+    nummer: '272'
+  kerkliedwiki: Sjaloom chaverim
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-273
+  titel: Sta op, o kind'ren van Israël
+  referenties:
+  - bundel: hh
+    nummer: '273'
+  kerkliedwiki: Sta op, o kind'ren van Israël
+  rubriek: Israël
+  herkomst: kerkliedwiki
+- id: hh-274
+  titel: Create in me a clean heart
+  referenties:
+  - bundel: hh
+    nummer: '274'
+  kerkliedwiki: Create in me a clean heart
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-275
+  titel: Heer, ik kom tot U, hoor naar mijn gebed
+  referenties:
+  - bundel: hh
+    nummer: '275'
+  kerkliedwiki: Heer, ik kom tot U, hoor naar mijn gebed
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-277
+  titel: Heer, vergeef ons
+  referenties:
+  - bundel: hh
+    nummer: '277'
+  kerkliedwiki: Heer, vergeef ons
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-278
+  titel: Het woord van God
+  referenties:
+  - bundel: hh
+    nummer: '278'
+  kerkliedwiki: Het woord van God
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-279
+  titel: Humble Thyself
+  referenties:
+  - bundel: hh
+    nummer: '279'
+  kerkliedwiki: Humble Thyself
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-280
+  titel: I'm troubled in mind
+  referenties:
+  - bundel: hh
+    nummer: '280'
+  kerkliedwiki: I'm troubled in mind
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-281
+  titel: Lead me to the rock
+  referenties:
+  - bundel: hh
+    nummer: '281'
+  kerkliedwiki: Lead me to the rock
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-282
+  titel: Maak ons hart onrustig, God
+  referenties:
+  - bundel: hh
+    nummer: '282'
+  kerkliedwiki: Maak ons hart onrustig, God
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-283
+  titel: O Heer, de nacht komt over ons
+  referenties:
+  - bundel: hh
+    nummer: '283'
+  kerkliedwiki: O Heer, de nacht komt over ons
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-284
+  titel: Sorry zeggen
+  referenties:
+  - bundel: hh
+    nummer: '284'
+  kerkliedwiki: Sorry zeggen
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-285
+  titel: Stilte over alle landen
+  referenties:
+  - bundel: hh
+    nummer: '285'
+  kerkliedwiki: Stilte over alle landen
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-286
+  titel: Vader, vol van vrees en schaamte
+  referenties:
+  - bundel: hh
+    nummer: '286'
+  kerkliedwiki: Vader, vol van vrees en schaamte
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-287
+  titel: Wees genadig (Merkel)
+  referenties:
+  - bundel: hh
+    nummer: '287'
+  kerkliedwiki: Wees genadig (Merkel)
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-288
+  titel: Zie mij staan, Heer, bij de klaagmuur
+  referenties:
+  - bundel: hh
+    nummer: '288'
+  kerkliedwiki: Zie mij staan, Heer, bij de klaagmuur
+  rubriek: Verootmoediging
+  herkomst: kerkliedwiki
+- id: hh-289
+  titel: Als Hij maar van mij is
+  referenties:
+  - bundel: hh
+    nummer: '289'
+  kerkliedwiki: Als Hij maar van mij is
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-290
+  titel: Blij, blij
+  referenties:
+  - bundel: hh
+    nummer: '290'
+  kerkliedwiki: Blij, blij
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-291
+  titel: Al wat ik ben
+  referenties:
+  - bundel: hh
+    nummer: '291'
+  kerkliedwiki: Al wat ik ben
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-292
+  titel: '''k Ben een schip in de storm'
+  referenties:
+  - bundel: hh
+    nummer: '292'
+  kerkliedwiki: '''k Ben een schip in de storm'
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-293
+  titel: Ancient Words
+  referenties:
+  - bundel: hh
+    nummer: '293'
+  kerkliedwiki: Ancient Words
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-294
+  titel: De rivier
+  referenties:
+  - bundel: hh
+    nummer: '294'
+  kerkliedwiki: De rivier
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-295
+  titel: Doorgrond mijn hart
+  referenties:
+  - bundel: hh
+    nummer: '295'
+  kerkliedwiki: Doorgrond mijn hart
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-296
+  titel: Down by the Riverside
+  referenties:
+  - bundel: hh
+    nummer: '296'
+  kerkliedwiki: Down by the Riverside
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-297
+  titel: Genade zo groot
+  referenties:
+  - bundel: hh
+    nummer: '297'
+  kerkliedwiki: Genade zo groot
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-298
+  titel: Genade, zo oneindig groot
+  referenties:
+  - bundel: hh
+    nummer: '298'
+  kerkliedwiki: Genade, zo oneindig groot
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-299
+  titel: '''k Heb Jezus nodig'
+  referenties:
+  - bundel: hh
+    nummer: '299'
+  kerkliedwiki: '''k Heb Jezus nodig'
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-300
+  titel: Hungry
+  referenties:
+  - bundel: hh
+    nummer: '300'
+  kerkliedwiki: Hungry
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-301
+  titel: Hier ben ik, Heer
+  referenties:
+  - bundel: hh
+    nummer: '301'
+  kerkliedwiki: Hier ben ik, Heer
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-302
+  titel: Ho! Stop!
+  referenties:
+  - bundel: hh
+    nummer: '302'
+  kerkliedwiki: Ho! Stop!
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-303
+  titel: I Do Belong to that Band
+  referenties:
+  - bundel: hh
+    nummer: '303'
+  kerkliedwiki: I Do Belong to that Band
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-304
+  titel: Ik wil zingen van mijn Heiland
+  referenties:
+  - bundel: hh
+    nummer: '304'
+  kerkliedwiki: Ik wil zingen van mijn Heiland
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-305
+  titel: Ik volg de Heer
+  referenties:
+  - bundel: hh
+    nummer: '305'
+  kerkliedwiki: Ik volg de Heer
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-306
+  titel: Kom met uw genade, Heer
+  referenties:
+  - bundel: hh
+    nummer: '306'
+  kerkliedwiki: Kom met uw genade, Heer
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-307
+  titel: Iedere nacht
+  referenties:
+  - bundel: hh
+    nummer: '307'
+  kerkliedwiki: Iedere nacht
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-308
+  titel: Little by Little
+  referenties:
+  - bundel: hh
+    nummer: '308'
+  kerkliedwiki: Little by Little
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-309
+  titel: Meer liefde, meer kracht
+  referenties:
+  - bundel: hh
+    nummer: '309'
+  kerkliedwiki: Meer liefde, meer kracht
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-310
+  titel: O Lamb, Beautiful Lamb
+  referenties:
+  - bundel: hh
+    nummer: '310'
+  kerkliedwiki: O Lamb, Beautiful Lamb
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-311
+  titel: O waar wil je heen gaan?
+  referenties:
+  - bundel: hh
+    nummer: '311'
+  kerkliedwiki: O waar wil je heen gaan?
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-312
+  titel: Open mijn ogen
+  referenties:
+  - bundel: hh
+    nummer: '312'
+  kerkliedwiki: Open mijn ogen
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-313
+  titel: The Happy Side of Life
+  referenties:
+  - bundel: hh
+    nummer: '313'
+  kerkliedwiki: The Happy Side of Life
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-314
+  titel: Reddingslied
+  referenties:
+  - bundel: hh
+    nummer: '314'
+  kerkliedwiki: Reddingslied
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-315
+  titel: Schijn met uw licht in mijn hart, Heer
+  referenties:
+  - bundel: hh
+    nummer: '315'
+  kerkliedwiki: Schijn met uw licht in mijn hart, Heer
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-316
+  titel: Today
+  referenties:
+  - bundel: hh
+    nummer: '316'
+  kerkliedwiki: Today
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-317
+  titel: Wat mij dierbaar was
+  referenties:
+  - bundel: hh
+    nummer: '317'
+  kerkliedwiki: Wat mij dierbaar was
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-318
+  titel: Uw sterke hand
+  referenties:
+  - bundel: hh
+    nummer: '318'
+  kerkliedwiki: Uw sterke hand
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-319
+  titel: Jezus, vul ons met uw Geest
+  referenties:
+  - bundel: hh
+    nummer: '319'
+  kerkliedwiki: Jezus, vul ons met uw Geest
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-320
+  titel: Leer me uw discipel zijn
+  referenties:
+  - bundel: hh
+    nummer: '320'
+  kerkliedwiki: Leer me uw discipel zijn
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-321
+  titel: Wees mijn verlangen
+  referenties:
+  - bundel: hh
+    nummer: '321'
+  kerkliedwiki: Wees mijn verlangen
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-322
+  titel: Zoals ik ben, geen andere grond
+  referenties:
+  - bundel: hh
+    nummer: '322'
+  kerkliedwiki: Zoals ik ben, geen andere grond
+  rubriek: Genade en bekering
+  herkomst: kerkliedwiki
+- id: hh-323
+  titel: All night, all day
+  referenties:
+  - bundel: hh
+    nummer: '323'
+  kerkliedwiki: All night, all day
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-324
+  titel: Christus, Woord van den beginne
+  referenties:
+  - bundel: hh
+    nummer: '324'
+  kerkliedwiki: Christus, Woord van den beginne
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-325
+  titel: Cornerstone
+  referenties:
+  - bundel: hh
+    nummer: '325'
+  kerkliedwiki: Cornerstone
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-326
+  titel: Daar ruist langs de wolken
+  referenties:
+  - bundel: hh
+    nummer: '326'
+  kerkliedwiki: Daar ruist langs de wolken
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-327
+  titel: Diep, diep, diep als de zee
+  referenties:
+  - bundel: hh
+    nummer: '327'
+  kerkliedwiki: Diep, diep, diep als de zee
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-328
+  titel: De enige die redt
+  referenties:
+  - bundel: hh
+    nummer: '328'
+  kerkliedwiki: De enige die redt
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-328b
+  titel: Saviour of the World
+  referenties:
+  - bundel: hh
+    nummer: 328b
+  kerkliedwiki: Saviour of the World
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-329
+  titel: Heaven is a Wonderful Place
+  referenties:
+  - bundel: hh
+    nummer: '329'
+  kerkliedwiki: Heaven is a Wonderful Place
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-330
+  titel: Eigen roem is uitgesloten
+  referenties:
+  - bundel: hh
+    nummer: '330'
+  kerkliedwiki: Eigen roem is uitgesloten
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-331
+  titel: Geen andere naam
+  referenties:
+  - bundel: hh
+    nummer: '331'
+  kerkliedwiki: Geen andere naam
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-332
+  titel: Gezegend is de Vader
+  referenties:
+  - bundel: hh
+    nummer: '332'
+  kerkliedwiki: Gezegend is de Vader
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-333
+  titel: Een vaste burg is onze God
+  referenties:
+  - bundel: hh
+    nummer: '333'
+  kerkliedwiki: Een vaste burg is onze God
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-334
+  titel: God keert alles om
+  referenties:
+  - bundel: hh
+    nummer: '334'
+  kerkliedwiki: God keert alles om
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-335
+  titel: God van trouw
+  referenties:
+  - bundel: hh
+    nummer: '335'
+  kerkliedwiki: God van trouw
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-336
+  titel: Groot is uw trouw
+  referenties:
+  - bundel: hh
+    nummer: '336'
+  kerkliedwiki: Groot is uw trouw
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-337
+  titel: Hij alleen
+  referenties:
+  - bundel: hh
+    nummer: '337'
+  kerkliedwiki: Hij alleen
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-338
+  titel: '''k Stel mijn vertrouwen'
+  referenties:
+  - bundel: hh
+    nummer: '338'
+  kerkliedwiki: '''k Stel mijn vertrouwen'
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-339
+  titel: Hij heeft de hele wereld in zijn hand
+  referenties:
+  - bundel: hh
+    nummer: '339'
+  kerkliedwiki: Hij heeft de hele wereld in zijn hand
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-340
+  titel: Hij is de Rots
+  referenties:
+  - bundel: hh
+    nummer: '340'
+  kerkliedwiki: Hij is de Rots
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-341
+  titel: Hij was bij God, Hij was er kind aan huis
+  referenties:
+  - bundel: hh
+    nummer: '341'
+  kerkliedwiki: Hij was bij God, Hij was er kind aan huis
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-342
+  titel: His Love is Warmer
+  referenties:
+  - bundel: hh
+    nummer: '342'
+  kerkliedwiki: His Love is Warmer
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-343
+  titel: Ik ben
+  referenties:
+  - bundel: hh
+    nummer: '343'
+  kerkliedwiki: Ik ben
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-344
+  titel: Ik geloof dat God mijn Vader
+  referenties:
+  - bundel: hh
+    nummer: '344'
+  kerkliedwiki: Ik geloof dat God mijn Vader
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-345
+  titel: Ik heb de vaste grond gevonden
+  referenties:
+  - bundel: hh
+    nummer: '345'
+  kerkliedwiki: Ik heb de vaste grond gevonden
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-346
+  titel: Ik wandel in het licht met Jezus
+  referenties:
+  - bundel: hh
+    nummer: '346'
+  kerkliedwiki: Ik wandel in het licht met Jezus
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-347
+  titel: Jezus alleen
+  referenties:
+  - bundel: hh
+    nummer: '347'
+  kerkliedwiki: Jezus alleen
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-347b
+  titel: In Christ Alone
+  referenties:
+  - bundel: hh
+    nummer: 347b
+  kerkliedwiki: In Christ Alone
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-348
+  titel: Jezus is
+  referenties:
+  - bundel: hh
+    nummer: '348'
+  kerkliedwiki: Jezus is
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-349
+  titel: Jezus roept alle kleine kinderen
+  referenties:
+  - bundel: hh
+    nummer: '349'
+  kerkliedwiki: Jezus roept alle kleine kinderen
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-350
+  titel: Jezus, hoop van de volken
+  referenties:
+  - bundel: hh
+    nummer: '350'
+  kerkliedwiki: Jezus, hoop van de volken
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-351
+  titel: Eén naam is onze hope
+  referenties:
+  - bundel: hh
+    nummer: '351'
+  kerkliedwiki: Eén naam is onze hope
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-352
+  titel: Jezus' liefde voor mij
+  referenties:
+  - bundel: hh
+    nummer: '352'
+  kerkliedwiki: Jezus' liefde voor mij
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-353
+  titel: King Jesus is All
+  referenties:
+  - bundel: hh
+    nummer: '353'
+  kerkliedwiki: King Jesus is All
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-354
+  titel: Mijn Redder
+  referenties:
+  - bundel: hh
+    nummer: '354'
+  kerkliedwiki: Mijn Redder
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-354b
+  titel: Mighty to Save
+  referenties:
+  - bundel: hh
+    nummer: 354b
+  kerkliedwiki: Mighty to Save
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-355
+  titel: God heeft mij zijn Zoon gegeven
+  referenties:
+  - bundel: hh
+    nummer: '355'
+  kerkliedwiki: God heeft mij zijn Zoon gegeven
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-356
+  titel: Kom aan boord
+  referenties:
+  - bundel: hh
+    nummer: '356'
+  kerkliedwiki: Kom aan boord
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-357
+  titel: Mildheid en majesteit
+  referenties:
+  - bundel: hh
+    nummer: '357'
+  kerkliedwiki: Mildheid en majesteit
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-358
+  titel: Nabij Gods hoog verheven troon
+  referenties:
+  - bundel: hh
+    nummer: '358'
+  kerkliedwiki: Nabij Gods hoog verheven troon
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-359
+  titel: Nooit kan 't geloof teveel verwachten
+  referenties:
+  - bundel: hh
+    nummer: '359'
+  kerkliedwiki: Nooit kan 't geloof teveel verwachten
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-360
+  titel: Onder, boven, voor en achter
+  referenties:
+  - bundel: hh
+    nummer: '360'
+  kerkliedwiki: Onder, boven, voor en achter
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-361
+  titel: Thy Word
+  referenties:
+  - bundel: hh
+    nummer: '361'
+  kerkliedwiki: Thy Word
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-362
+  titel: U hebt de overwinning behaald
+  referenties:
+  - bundel: hh
+    nummer: '362'
+  kerkliedwiki: U hebt de overwinning behaald
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-363
+  titel: Uw naam is heilig
+  referenties:
+  - bundel: hh
+    nummer: '363'
+  kerkliedwiki: Uw naam is heilig
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-364
+  titel: Verlosser, Vriend, o hoop, o lust
+  referenties:
+  - bundel: hh
+    nummer: '364'
+  kerkliedwiki: Verlosser, Vriend, o hoop, o lust
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-365
+  titel: Welk een vriend is onze Jezus
+  referenties:
+  - bundel: hh
+    nummer: '365'
+  kerkliedwiki: Welk een vriend is onze Jezus
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-366
+  titel: Wie op de Heer vertrouwen
+  referenties:
+  - bundel: hh
+    nummer: '366'
+  kerkliedwiki: Wie op de Heer vertrouwen
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-367
+  titel: Wij blijven geloven
+  referenties:
+  - bundel: hh
+    nummer: '367'
+  kerkliedwiki: Wij blijven geloven
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-368
+  titel: Wonderlijke raad van God
+  referenties:
+  - bundel: hh
+    nummer: '368'
+  kerkliedwiki: Wonderlijke raad van God
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-369
+  titel: You Alone Can Rescue
+  referenties:
+  - bundel: hh
+    nummer: '369'
+  kerkliedwiki: You Alone Can Rescue
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-370
+  titel: ’k Geloof in God, Hij is mijn Vader
+  referenties:
+  - bundel: hh
+    nummer: '370'
+  kerkliedwiki: ’k Geloof in God, Hij is mijn Vader
+  rubriek: Belijdende liederen
+  herkomst: kerkliedwiki
+- id: hh-371
+  titel: Bewaar je oog
+  referenties:
+  - bundel: hh
+    nummer: '371'
+  kerkliedwiki: Bewaar je oog
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-372
+  titel: Bouw je huis
+  referenties:
+  - bundel: hh
+    nummer: '372'
+  kerkliedwiki: Bouw je huis
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-373
+  titel: Grote God, zie ons verlegen
+  referenties:
+  - bundel: hh
+    nummer: '373'
+  kerkliedwiki: Grote God, zie ons verlegen
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-374
+  titel: Heer, doorgrond mijn hart
+  referenties:
+  - bundel: hh
+    nummer: '374'
+  kerkliedwiki: Heer, doorgrond mijn hart
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-375
+  titel: Heer, raak mijn hart aan
+  referenties:
+  - bundel: hh
+    nummer: '375'
+  kerkliedwiki: Heer, raak mijn hart aan
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-376
+  titel: Hold On
+  referenties:
+  - bundel: hh
+    nummer: '376'
+  kerkliedwiki: Hold On
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-377
+  titel: Ik sta aan de deur en ik klop
+  referenties:
+  - bundel: hh
+    nummer: '377'
+  kerkliedwiki: Ik sta aan de deur en ik klop
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-378
+  titel: Jezus neemt de zondaars aan
+  referenties:
+  - bundel: hh
+    nummer: '378'
+  kerkliedwiki: Jezus neemt de zondaars aan
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-379
+  titel: In my life
+  referenties:
+  - bundel: hh
+    nummer: '379'
+  kerkliedwiki: In my life
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-380
+  titel: Jezus vol liefde
+  referenties:
+  - bundel: hh
+    nummer: '380'
+  kerkliedwiki: Jezus vol liefde
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-381
+  titel: Jezus, alles geef ik U
+  referenties:
+  - bundel: hh
+    nummer: '381'
+  kerkliedwiki: Jezus, alles geef ik U
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-382
+  titel: Lees je bijbel, bid elke dag
+  referenties:
+  - bundel: hh
+    nummer: '382'
+  kerkliedwiki: Lees je bijbel, bid elke dag
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-383
+  titel: Maak mij rein voor U
+  referenties:
+  - bundel: hh
+    nummer: '383'
+  kerkliedwiki: Maak mij rein voor U
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-384
+  titel: Meer en meer
+  referenties:
+  - bundel: hh
+    nummer: '384'
+  kerkliedwiki: Meer en meer
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-385
+  titel: Nederig van hart
+  referenties:
+  - bundel: hh
+    nummer: '385'
+  kerkliedwiki: Nederig van hart
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-386
+  titel: Wil je opstaan en Mij volgen
+  referenties:
+  - bundel: hh
+    nummer: '386'
+  kerkliedwiki: Wil je opstaan en Mij volgen
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-387
+  titel: Ontwaak, gij die slaapt, en sta op uit de doôn
+  referenties:
+  - bundel: hh
+    nummer: '387'
+  kerkliedwiki: Ontwaak, gij die slaapt, en sta op uit de doôn
+  rubriek: Heiliging
+  herkomst: kerkliedwiki
+- id: hh-388
+  titel: Als je geen liefde hebt voor elkaar
+  referenties:
+  - bundel: hh
+    nummer: '388'
+  kerkliedwiki: Als je geen liefde hebt voor elkaar
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-389
+  titel: Ben je groot of ben je klein
+  referenties:
+  - bundel: hh
+    nummer: '389'
+  kerkliedwiki: Ben je groot of ben je klein
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-390
+  titel: Dit is mijn gebod
+  referenties:
+  - bundel: hh
+    nummer: '390'
+  kerkliedwiki: Dit is mijn gebod
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-391
+  titel: Breng ons samen
+  referenties:
+  - bundel: hh
+    nummer: '391'
+  kerkliedwiki: Breng ons samen
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-392a
+  titel: Eén kerk
+  referenties:
+  - bundel: hh
+    nummer: 392a
+  kerkliedwiki: Eén kerk
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-392b
+  titel: One Church (Your Hand O God)
+  referenties:
+  - bundel: hh
+    nummer: 392b
+  kerkliedwiki: One Church (Your Hand O God)
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-393
+  titel: Gij die gelooft, verheugt u samen
+  referenties:
+  - bundel: hh
+    nummer: '393'
+  kerkliedwiki: Gij die gelooft, verheugt u samen
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-394
+  titel: Heer, wij zijn bijeengekomen
+  referenties:
+  - bundel: hh
+    nummer: '394'
+  kerkliedwiki: Heer, wij zijn bijeengekomen
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-395
+  titel: Ik wil jou van harte dienen
+  referenties:
+  - bundel: hh
+    nummer: '395'
+  kerkliedwiki: Ik wil jou van harte dienen
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-396
+  titel: Kijk eens om je heen
+  referenties:
+  - bundel: hh
+    nummer: '396'
+  kerkliedwiki: Kijk eens om je heen
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-397
+  titel: Kijken met uw ogen
+  referenties:
+  - bundel: hh
+    nummer: '397'
+  kerkliedwiki: Kijken met uw ogen
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-398
+  titel: Kom in de kring
+  referenties:
+  - bundel: hh
+    nummer: '398'
+  kerkliedwiki: Kom in de kring
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-399
+  titel: Samen in de naam van Jezus
+  referenties:
+  - bundel: hh
+    nummer: '399'
+  kerkliedwiki: Samen in de naam van Jezus
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-400
+  titel: Kom naar het feest
+  referenties:
+  - bundel: hh
+    nummer: '400'
+  kerkliedwiki: Kom naar het feest
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-401
+  titel: Toon mijn liefde
+  referenties:
+  - bundel: hh
+    nummer: '401'
+  kerkliedwiki: Toon mijn liefde
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-402
+  titel: U maakt ons één
+  referenties:
+  - bundel: hh
+    nummer: '402'
+  kerkliedwiki: U maakt ons één
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-403
+  titel: We Are One in the Spirit
+  referenties:
+  - bundel: hh
+    nummer: '403'
+  kerkliedwiki: We Are One in the Spirit
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-404
+  titel: Waar God de Heer zijn schreden zet
+  referenties:
+  - bundel: hh
+    nummer: '404'
+  kerkliedwiki: Waar God de Heer zijn schreden zet
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-405
+  titel: Ubi caritas
+  referenties:
+  - bundel: hh
+    nummer: '405'
+  kerkliedwiki: Ubi caritas (Berthier)
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-406
+  titel: Wil jij mijn vriendje zijn
+  referenties:
+  - bundel: hh
+    nummer: '406'
+  kerkliedwiki: Wil jij mijn vriendje zijn
+  rubriek: De gemeente als gemeenschap
+  herkomst: kerkliedwiki
+- id: hh-407
+  titel: Jezus, U staat bij ons
+  referenties:
+  - bundel: hh
+    nummer: '407'
+  kerkliedwiki: Jezus, U staat bij ons
+  rubriek: Huwelijk
+  herkomst: kerkliedwiki
+- id: hh-408
+  titel: Gaat heen in vrede
+  referenties:
+  - bundel: hh
+    nummer: '408'
+  kerkliedwiki: Gaat heen in vrede
+  rubriek: Huwelijk
+  herkomst: kerkliedwiki
+- id: hh-409
+  titel: Three Part Harmony
+  referenties:
+  - bundel: hh
+    nummer: '409'
+  kerkliedwiki: Three Part Harmony
+  rubriek: Huwelijk
+  herkomst: kerkliedwiki
+- id: hh-410
+  titel: Zegen ons Heer
+  referenties:
+  - bundel: hh
+    nummer: '410'
+  kerkliedwiki: Zegen ons Heer
+  rubriek: Huwelijk
+  herkomst: kerkliedwiki
+- id: hh-411
+  titel: Aber du weisst den Weg für mich
+  referenties:
+  - bundel: hh
+    nummer: '411'
+  kerkliedwiki: Aber du weisst den Weg für mich
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-412
+  titel: Al mijn dagen
+  referenties:
+  - bundel: hh
+    nummer: '412'
+  kerkliedwiki: Al mijn dagen
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-413
+  titel: Dans nos obscurités
+  referenties:
+  - bundel: hh
+    nummer: '413'
+  kerkliedwiki: Dans nos obscurités
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+  aliassen:
+  - Als alles duister is
+- id: hh-414
+  titel: Als er vergeving is
+  referenties:
+  - bundel: hh
+    nummer: '414'
+  kerkliedwiki: Als er vergeving is
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-415
+  titel: De Heer is onze spiegel
+  referenties:
+  - bundel: hh
+    nummer: '415'
+  kerkliedwiki: De Heer is onze spiegel
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-416
+  titel: Jésus le Christ
+  referenties:
+  - bundel: hh
+    nummer: '416'
+  kerkliedwiki: Jésus le Christ
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+  aliassen:
+  - Jezus, U bent
+- id: hh-417
+  titel: Een parel in Gods hand
+  referenties:
+  - bundel: hh
+    nummer: '417'
+  kerkliedwiki: Een parel in Gods hand
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-418
+  titel: God wijst mij een weg
+  referenties:
+  - bundel: hh
+    nummer: '418'
+  kerkliedwiki: God wijst mij een weg
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-419
+  titel: God zal met je zijn
+  referenties:
+  - bundel: hh
+    nummer: '419'
+  kerkliedwiki: God zal met je zijn
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-420
+  titel: Heer, wijs mij uw weg
+  referenties:
+  - bundel: hh
+    nummer: '420'
+  kerkliedwiki: Heer, wijs mij uw weg
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-421
+  titel: He Who Began a Good Work in You
+  referenties:
+  - bundel: hh
+    nummer: '421'
+  kerkliedwiki: He Who Began a Good Work in You
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-422
+  titel: Hoger dan de blauwe luchten
+  referenties:
+  - bundel: hh
+    nummer: '422'
+  kerkliedwiki: Hoger dan de blauwe luchten
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-423
+  titel: Hij is erbij
+  referenties:
+  - bundel: hh
+    nummer: '423'
+  kerkliedwiki: Hij is erbij
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-424
+  titel: Hij kent mijn naam
+  referenties:
+  - bundel: hh
+    nummer: '424'
+  kerkliedwiki: Hij kent mijn naam
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-425
+  titel: I Heard the Voice of Jesus Say
+  referenties:
+  - bundel: hh
+    nummer: '425'
+  kerkliedwiki: I Heard the Voice of Jesus Say
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-426
+  titel: Ik ben veilig
+  referenties:
+  - bundel: hh
+    nummer: '426'
+  kerkliedwiki: Ik ben veilig
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-427
+  titel: Ik zag een kuikentje
+  referenties:
+  - bundel: hh
+    nummer: '427'
+  kerkliedwiki: Ik zag een kuikentje
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-428
+  titel: Jezus is de goede herder
+  referenties:
+  - bundel: hh
+    nummer: '428'
+  kerkliedwiki: Jezus is de goede herder
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-429
+  titel: Kom tot de Vader
+  referenties:
+  - bundel: hh
+    nummer: '429'
+  kerkliedwiki: Kom tot de Vader
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-430
+  titel: Je hoeft niet bang te zijn
+  referenties:
+  - bundel: hh
+    nummer: '430'
+  kerkliedwiki: Je hoeft niet bang te zijn
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-431
+  titel: Nobody knows the trouble I've seen
+  referenties:
+  - bundel: hh
+    nummer: '431'
+  kerkliedwiki: Nobody knows the trouble I've seen
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-432
+  titel: O laat Gods Zoon je thans omhullen
+  referenties:
+  - bundel: hh
+    nummer: '432'
+  kerkliedwiki: O laat Gods Zoon je thans omhullen
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-433
+  titel: Stil, mijn ziel, wees stil
+  referenties:
+  - bundel: hh
+    nummer: '433'
+  kerkliedwiki: Stil, mijn ziel, wees stil
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-434
+  titel: Vaderhart
+  referenties:
+  - bundel: hh
+    nummer: '434'
+  kerkliedwiki: Vaderhart
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-435
+  titel: U weet wat ik denk
+  referenties:
+  - bundel: hh
+    nummer: '435'
+  kerkliedwiki: U weet wat ik denk
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-436
+  titel: U bent mijn schuilplaats Heer
+  referenties:
+  - bundel: hh
+    nummer: '436'
+  kerkliedwiki: U bent mijn schuilplaats Heer
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-437
+  titel: Uw tederheid genas
+  referenties:
+  - bundel: hh
+    nummer: '437'
+  kerkliedwiki: Uw tederheid genas
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-438
+  titel: Vader, daal nu met uw Geest neer
+  referenties:
+  - bundel: hh
+    nummer: '438'
+  kerkliedwiki: Vader, daal nu met uw Geest neer
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-439
+  titel: Vinden
+  referenties:
+  - bundel: hh
+    nummer: '439'
+  kerkliedwiki: Vinden
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-440
+  titel: Vrede
+  referenties:
+  - bundel: hh
+    nummer: '440'
+  kerkliedwiki: Vrede
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-441
+  titel: Weest stil en weet
+  referenties:
+  - bundel: hh
+    nummer: '441'
+  kerkliedwiki: Weest stil en weet
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-442
+  titel: Zo vriendelijk en veilig als het licht
+  referenties:
+  - bundel: hh
+    nummer: '442'
+  kerkliedwiki: Zo vriendelijk en veilig als het licht
+  rubriek: Pastorale liederen
+  herkomst: kerkliedwiki
+- id: hh-443
+  titel: Ach, blijf met uw genade
+  referenties:
+  - bundel: hh
+    nummer: '443'
+  kerkliedwiki: Ach, blijf met uw genade
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-444
+  titel: Als God, mijn God, maar voor mij is
+  referenties:
+  - bundel: hh
+    nummer: '444'
+  kerkliedwiki: Als God, mijn God, maar voor mij is
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-445
+  titel: Ik bouw op U
+  referenties:
+  - bundel: hh
+    nummer: '445'
+  kerkliedwiki: Ik bouw op U
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-446
+  titel: Door mijn God
+  referenties:
+  - bundel: hh
+    nummer: '446'
+  kerkliedwiki: Door mijn God
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-447
+  titel: Gelukkig is het land
+  referenties:
+  - bundel: hh
+    nummer: '447'
+  kerkliedwiki: Gelukkig is het land
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-448
+  titel: Heel mijn hart
+  referenties:
+  - bundel: hh
+    nummer: '448'
+  kerkliedwiki: Heel mijn hart
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-449
+  titel: Be Bold, Be Strong
+  referenties:
+  - bundel: hh
+    nummer: '449'
+  kerkliedwiki: Be Bold, Be Strong
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-450
+  titel: In Gods overwinning
+  referenties:
+  - bundel: hh
+    nummer: '450'
+  kerkliedwiki: In Gods overwinning
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-451
+  titel: Tryin’ to Get Home
+  referenties:
+  - bundel: hh
+    nummer: '451'
+  kerkliedwiki: Tryin’ to Get Home
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-452
+  titel: O kerk, sta op
+  referenties:
+  - bundel: hh
+    nummer: '452'
+  kerkliedwiki: O kerk, sta op
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-453
+  titel: Wat komt en weer gaat, rotsvast blijft mijn God
+  referenties:
+  - bundel: hh
+    nummer: '453'
+  kerkliedwiki: Wat komt en weer gaat, rotsvast blijft mijn God
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-454
+  titel: Wees bij ons
+  referenties:
+  - bundel: hh
+    nummer: '454'
+  kerkliedwiki: Wees bij ons
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-455
+  titel: Zou voor de Heer iets te wonderlijk zijn?
+  referenties:
+  - bundel: hh
+    nummer: '455'
+  kerkliedwiki: Zou voor de Heer iets te wonderlijk zijn?
+  rubriek: Geestelijke strijd
+  herkomst: kerkliedwiki
+- id: hh-456
+  titel: Als het ademen faalt
+  referenties:
+  - bundel: hh
+    nummer: '456'
+  kerkliedwiki: Als het ademen faalt
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-457
+  titel: Friends are friends forever
+  referenties:
+  - bundel: hh
+    nummer: '457'
+  kerkliedwiki: Friends are friends forever
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-458
+  titel: Als ik maar weet
+  referenties:
+  - bundel: hh
+    nummer: '458'
+  kerkliedwiki: Als ik maar weet
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-459
+  titel: Het was de tijd
+  referenties:
+  - bundel: hh
+    nummer: '459'
+  kerkliedwiki: Het was de tijd
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-460
+  titel: Ik zal er zijn
+  referenties:
+  - bundel: hh
+    nummer: '460'
+  kerkliedwiki: Ik zal er zijn
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-461
+  titel: In dit moment van afscheid
+  referenties:
+  - bundel: hh
+    nummer: '461'
+  kerkliedwiki: In dit moment van afscheid
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-462
+  titel: Give Me Jesus
+  referenties:
+  - bundel: hh
+    nummer: '462'
+  kerkliedwiki: Give Me Jesus
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-463
+  titel: De dood is niet het eind
+  referenties:
+  - bundel: hh
+    nummer: '463'
+  kerkliedwiki: De dood is niet het eind
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-464
+  titel: Neem, Heer, mijn beide handen
+  referenties:
+  - bundel: hh
+    nummer: '464'
+  kerkliedwiki: Neem, Heer, mijn beide handen
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-465
+  titel: Nu word je uitgedragen
+  referenties:
+  - bundel: hh
+    nummer: '465'
+  kerkliedwiki: Nu word je uitgedragen
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-466
+  titel: Vaste Rots van mijn behoud
+  referenties:
+  - bundel: hh
+    nummer: '466'
+  kerkliedwiki: Vaste Rots van mijn behoud
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-467
+  titel: Veilig in Jezus' armen
+  referenties:
+  - bundel: hh
+    nummer: '467'
+  kerkliedwiki: Veilig in Jezus' armen
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-468
+  titel: Zalig, die in Christus sterven
+  referenties:
+  - bundel: hh
+    nummer: '468'
+  kerkliedwiki: Zalig, die in Christus sterven
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-469
+  titel: You May Bury Me in the East
+  referenties:
+  - bundel: hh
+    nummer: '469'
+  kerkliedwiki: You May Bury Me in the East
+  rubriek: Sterven en rouw
+  herkomst: kerkliedwiki
+- id: hh-470
+  titel: Genade en vrede
+  referenties:
+  - bundel: hh
+    nummer: '470'
+  kerkliedwiki: Genade en vrede
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-471
+  titel: Door uw genade, Vader
+  referenties:
+  - bundel: hh
+    nummer: '471'
+  kerkliedwiki: Door uw genade, Vader
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-472
+  titel: Ga nu heen in vrede
+  referenties:
+  - bundel: hh
+    nummer: '472'
+  kerkliedwiki: Ga nu heen in vrede
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-473
+  titel: Gebed om zegen
+  referenties:
+  - bundel: hh
+    nummer: '473'
+  kerkliedwiki: Gebed om zegen
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-474
+  titel: Als een kind de kaars aansteekt
+  referenties:
+  - bundel: hh
+    nummer: '474'
+  kerkliedwiki: Als een kind de kaars aansteekt
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-475
+  titel: God maakt vrij
+  referenties:
+  - bundel: hh
+    nummer: '475'
+  kerkliedwiki: God maakt vrij
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-476
+  titel: Heer, laat zien (respons bij voorbeden)
+  referenties:
+  - bundel: hh
+    nummer: '476'
+  kerkliedwiki: Heer, laat zien (respons bij voorbeden)
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-477
+  titel: Heb de Heer je God lief
+  referenties:
+  - bundel: hh
+    nummer: '477'
+  kerkliedwiki: Heb de Heer je God lief
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-478
+  titel: Gods volk wordt uitgeleid
+  referenties:
+  - bundel: hh
+    nummer: '478'
+  kerkliedwiki: Gods volk wordt uitgeleid
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-479
+  titel: Heer, U bent mijn leven
+  referenties:
+  - bundel: hh
+    nummer: '479'
+  kerkliedwiki: Heer, U bent mijn leven
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-480
+  titel: Hosanna
+  referenties:
+  - bundel: hh
+    nummer: '480'
+  kerkliedwiki: Hosanna
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-481
+  titel: Hé luister mee
+  referenties:
+  - bundel: hh
+    nummer: '481'
+  kerkliedwiki: Hé luister mee
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-482
+  titel: Klein gloria
+  referenties:
+  - bundel: hh
+    nummer: '482'
+  kerkliedwiki: Klein gloria
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-483
+  titel: Kom uit de hemel tot ons neer
+  referenties:
+  - bundel: hh
+    nummer: '483'
+  kerkliedwiki: Kom uit de hemel tot ons neer
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-484
+  titel: Kom, o heil'ge Geest van God
+  referenties:
+  - bundel: hh
+    nummer: '484'
+  kerkliedwiki: Kom, o heil'ge Geest van God
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-485
+  titel: Heer, wij dragen onze gaven
+  referenties:
+  - bundel: hh
+    nummer: '485'
+  kerkliedwiki: Heer, wij dragen onze gaven
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-486
+  titel: Laat ons Christus zien
+  referenties:
+  - bundel: hh
+    nummer: '486'
+  kerkliedwiki: Laat ons Christus zien
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-487
+  titel: Komt nu zijn poorten met dankzegging
+  referenties:
+  - bundel: hh
+    nummer: '487'
+  kerkliedwiki: Komt nu zijn poorten met dankzegging
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-488
+  titel: Leef met de woorden
+  referenties:
+  - bundel: hh
+    nummer: '488'
+  kerkliedwiki: Leef met de woorden
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-489
+  titel: Lees maar in de Bijbel
+  referenties:
+  - bundel: hh
+    nummer: '489'
+  kerkliedwiki: Lees maar in de Bijbel
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-490
+  titel: Magnificat (met hart en ziel)
+  referenties:
+  - bundel: hh
+    nummer: '490'
+  kerkliedwiki: Magnificat (met hart en ziel)
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-491
+  titel: Spreek, o Heer
+  referenties:
+  - bundel: hh
+    nummer: '491'
+  kerkliedwiki: Spreek, o Heer
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-492
+  titel: Spreek Heer
+  referenties:
+  - bundel: hh
+    nummer: '492'
+  kerkliedwiki: Spreek Heer
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-493
+  titel: U bent welkom
+  referenties:
+  - bundel: hh
+    nummer: '493'
+  kerkliedwiki: U bent welkom
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-494
+  titel: Uw Woord is een lamp voor mijn voet
+  referenties:
+  - bundel: hh
+    nummer: '494'
+  kerkliedwiki: Uw Woord is een lamp voor mijn voet
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
 - id: hh-495
   titel: Onze hulp en onze verwachting is van God, onze Heer
   referenties:
   - bundel: hh
     nummer: '495'
+  kerkliedwiki: Votum en groet (Sela)
+  rubriek: De eredienst
+  aliassen:
+  - Votum en groet
+- id: hh-496
+  titel: Waar twee of drie bijeen zijn in mijn naam
+  referenties:
+  - bundel: hh
+    nummer: '496'
+  kerkliedwiki: Waar twee of drie bijeen zijn in mijn naam
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-497
+  titel: Wij kiezen voor vrijheid
+  referenties:
+  - bundel: hh
+    nummer: '497'
+  kerkliedwiki: Wij kiezen voor vrijheid
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-498
+  titel: Wij leggen onze gaven
+  referenties:
+  - bundel: hh
+    nummer: '498'
+  kerkliedwiki: Wij leggen onze gaven
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-499
+  titel: Wij zijn hier bijeen in Jezus' naam
+  referenties:
+  - bundel: hh
+    nummer: '499'
+  kerkliedwiki: Wij zijn hier bijeen in Jezus' naam
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-500
+  titel: Zegen de kind’ren Heer
+  referenties:
+  - bundel: hh
+    nummer: '500'
+  kerkliedwiki: Zegen de kind’ren Heer
+  rubriek: De eredienst
+  herkomst: kerkliedwiki
+- id: hh-501
+  titel: Belijdenis (lied)
+  referenties:
+  - bundel: hh
+    nummer: '501'
+  kerkliedwiki: Belijdenis (lied)
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-503
+  titel: God kent jou
+  referenties:
+  - bundel: hh
+    nummer: '503'
+  kerkliedwiki: God kent jou
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-504
+  titel: Heer, wij brengen onze kinderen bij U
+  referenties:
+  - bundel: hh
+    nummer: '504'
+  kerkliedwiki: Heer, wij brengen onze kinderen bij U
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-505
+  titel: Kind, wij dragen je op handen
+  referenties:
+  - bundel: hh
+    nummer: '505'
+  kerkliedwiki: Kind, wij dragen je op handen
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-506
+  titel: Laat de kinderen tot mij komen
+  referenties:
+  - bundel: hh
+    nummer: '506'
+  kerkliedwiki: Laat de kinderen tot mij komen
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-507
+  titel: Ik zegen jou in Jezus' naam
+  referenties:
+  - bundel: hh
+    nummer: '507'
+  kerkliedwiki: Ik zegen jou in Jezus' naam
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-508
+  titel: Mens zo klein, groot Godsgeschenk
+  referenties:
+  - bundel: hh
+    nummer: '508'
+  kerkliedwiki: Mens zo klein, groot Godsgeschenk
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-509
+  titel: Met Christus ben ik gekruisigd
+  referenties:
+  - bundel: hh
+    nummer: '509'
+  kerkliedwiki: Met Christus ben ik gekruisigd
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-510
+  titel: Van U zijn alle dingen
+  referenties:
+  - bundel: hh
+    nummer: '510'
+  kerkliedwiki: Van U zijn alle dingen
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-511
+  titel: Wade in the Water
+  referenties:
+  - bundel: hh
+    nummer: '511'
+  kerkliedwiki: Wade in the Water
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-512
+  titel: Wij zegenen jou
+  referenties:
+  - bundel: hh
+    nummer: '512'
+  kerkliedwiki: Wij zegenen jou
+  rubriek: Doop en belijdenis
+  herkomst: kerkliedwiki
+- id: hh-513
+  titel: Eet het brood met Mij
+  referenties:
+  - bundel: hh
+    nummer: '513'
+  kerkliedwiki: Eet het brood met Mij
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-514
+  titel: Brood, hier gedeeld
+  referenties:
+  - bundel: hh
+    nummer: '514'
+  kerkliedwiki: Brood, hier gedeeld
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-515
+  titel: Dit is het Lam
+  referenties:
+  - bundel: hh
+    nummer: '515'
+  kerkliedwiki: Dit is het Lam
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-516
+  titel: Halleluja! Zing voor Jezus
+  referenties:
+  - bundel: hh
+    nummer: '516'
+  kerkliedwiki: Halleluja! Zing voor Jezus
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-517
+  titel: Aan uw tafel
+  referenties:
+  - bundel: hh
+    nummer: '517'
+  kerkliedwiki: Aan uw tafel
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-518
+  titel: Heer, uw bloed dat reinigt mij
+  referenties:
+  - bundel: hh
+    nummer: '518'
+  kerkliedwiki: Heer, uw bloed dat reinigt mij
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-519
+  titel: Heer, wij komen vol verlangen
+  referenties:
+  - bundel: hh
+    nummer: '519'
+  kerkliedwiki: Heer, wij komen vol verlangen
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-520
+  titel: Hemelse Vader
+  referenties:
+  - bundel: hh
+    nummer: '520'
+  kerkliedwiki: Hemelse Vader
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-521
+  titel: Heilig, heilig, heilig, heilig is de Heer
+  referenties:
+  - bundel: hh
+    nummer: '521'
+  kerkliedwiki: Heilig, heilig, heilig, heilig is de Heer
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-522
+  titel: Huis van God
+  referenties:
+  - bundel: hh
+    nummer: '522'
+  kerkliedwiki: Huis van God
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
 - id: hh-523
   titel: Ik geloof in God, de Vader
   referenties:
   - bundel: hh
     nummer: '523'
+  kerkliedwiki: Ik geloof in God de Vader die een bron van vreugde is
+  rubriek: De maaltijd van de Heer
+  aliassen:
+  - Ik geloof in God de Vader die een bron van vreugde is
+- id: hh-524
+  titel: Ik zal er zijn voor jou
+  referenties:
+  - bundel: hh
+    nummer: '524'
+  kerkliedwiki: Ik zal er zijn voor jou
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-525
+  titel: Jesus Christ, bread of life
+  referenties:
+  - bundel: hh
+    nummer: '525'
+  kerkliedwiki: Jesus Christ, bread of life
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+  aliassen:
+  - Jezus, Heer, levend brood
+- id: hh-526
+  titel: Let Us Break Bread Together
+  referenties:
+  - bundel: hh
+    nummer: '526'
+  kerkliedwiki: Let Us Break Bread Together
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-527
+  titel: Neemt en gedenkt
+  referenties:
+  - bundel: hh
+    nummer: '527'
+  kerkliedwiki: Neemt en gedenkt
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-528
+  titel: Toen wij samen aten
+  referenties:
+  - bundel: hh
+    nummer: '528'
+  kerkliedwiki: Toen wij samen aten
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-529
+  titel: Wij danken voor de tafel
+  referenties:
+  - bundel: hh
+    nummer: '529'
+  kerkliedwiki: Wij danken voor de tafel
+  rubriek: De maaltijd van de Heer
+  herkomst: kerkliedwiki
+- id: hh-530
+  titel: Bewaar ons, Here, bij uw woord
+  referenties:
+  - bundel: hh
+    nummer: '530'
+  kerkliedwiki: Bewaar ons, Here, bij uw woord
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-531
+  titel: Verborgen zegen
+  referenties:
+  - bundel: hh
+    nummer: '531'
+  kerkliedwiki: Verborgen zegen
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-532
+  titel: Breng de hemel dichterbij
+  referenties:
+  - bundel: hh
+    nummer: '532'
+  kerkliedwiki: Breng de hemel dichterbij
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-533
+  titel: In deze stilte
+  referenties:
+  - bundel: hh
+    nummer: '533'
+  kerkliedwiki: In deze stilte
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-534
+  titel: En daarom bidden wij
+  referenties:
+  - bundel: hh
+    nummer: '534'
+  kerkliedwiki: En daarom bidden wij
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-535
+  titel: Heer, wees om mij heen
+  referenties:
+  - bundel: hh
+    nummer: '535'
+  kerkliedwiki: Heer, wees om mij heen
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-536
+  titel: Heer, ontferm U (Goedbloed)
+  referenties:
+  - bundel: hh
+    nummer: '536'
+  kerkliedwiki: Heer, ontferm U (Goedbloed)
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-537
+  titel: Heer, ontferm U (Taizé)
+  referenties:
+  - bundel: hh
+    nummer: '537'
+  kerkliedwiki: Heer, ontferm U (Taizé)
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-538
+  titel: Heer, onze God
+  referenties:
+  - bundel: hh
+    nummer: '538'
+  kerkliedwiki: Heer, onze God
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-539
+  titel: Hier in uw heiligdom
+  referenties:
+  - bundel: hh
+    nummer: '539'
+  kerkliedwiki: Hier in uw heiligdom
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-540
+  titel: In de morgen
+  referenties:
+  - bundel: hh
+    nummer: '540'
+  kerkliedwiki: In de morgen
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-541
+  titel: It’s me, o Lord
+  referenties:
+  - bundel: hh
+    nummer: '541'
+  kerkliedwiki: It’s me, o Lord
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-542
+  titel: Mon âme se repose
+  referenties:
+  - bundel: hh
+    nummer: '542'
+  kerkliedwiki: Mon âme se repose
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-543
+  titel: O Heer, mijn God, o Heer, mijn God
+  referenties:
+  - bundel: hh
+    nummer: '543'
+  kerkliedwiki: O Heer, mijn God, o Heer, mijn God
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-544
+  titel: O Lord, hear my prayer
+  referenties:
+  - bundel: hh
+    nummer: '544'
+  kerkliedwiki: O Lord, hear my prayer
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-545
+  titel: Onze Vader (Marcel Zimmer)
+  referenties:
+  - bundel: hh
+    nummer: '545'
+  kerkliedwiki: Onze Vader (Marcel Zimmer)
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-546
+  titel: Kyrie eleison (Berthier)
+  referenties:
+  - bundel: hh
+    nummer: '546'
+  kerkliedwiki: Kyrie eleison (Berthier)
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+- id: hh-547
+  titel: Onze Vader (Zuiderveld
+  referenties:
+  - bundel: hh
+    nummer: '547'
+  kerkliedwiki: Onze Vader (Zuiderveld/Zuiderveld)
+  rubriek: Gebed
+  herkomst: kerkliedwiki
+  aliassen:
+  - Zuiderveld)
+- id: hh-548
+  titel: Breng dank aan de Eeuwige
+  referenties:
+  - bundel: hh
+    nummer: '548'
+  kerkliedwiki: Breng dank aan de Eeuwige
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-549
+  titel: Dank U
+  referenties:
+  - bundel: hh
+    nummer: '549'
+  kerkliedwiki: Dank U
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-550
+  titel: Dank U Heer
+  referenties:
+  - bundel: hh
+    nummer: '550'
+  kerkliedwiki: Dank U Heer
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-551
+  titel: Dank U wel voor de sterren en de maan
+  referenties:
+  - bundel: hh
+    nummer: '551'
+  kerkliedwiki: Dank U wel voor de sterren en de maan
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-552
+  titel: Voor alle goede gaven, Heer
+  referenties:
+  - bundel: hh
+    nummer: '552'
+  kerkliedwiki: Voor alle goede gaven, Heer
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-553
+  titel: Dank U, Heer, voor al wat leeft
+  referenties:
+  - bundel: hh
+    nummer: '553'
+  kerkliedwiki: Dank U, Heer, voor al wat leeft
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-554
+  titel: Dank U voor deze nieuwe morgen
+  referenties:
+  - bundel: hh
+    nummer: '554'
+  kerkliedwiki: Dank U voor deze nieuwe morgen
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-555
+  titel: Danklied
+  referenties:
+  - bundel: hh
+    nummer: '555'
+  kerkliedwiki: Danklied
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-556
+  titel: De vreugde van U is mijn kracht
+  referenties:
+  - bundel: hh
+    nummer: '556'
+  kerkliedwiki: De vreugde van U is mijn kracht
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-557
+  titel: Er is een Verlosser
+  referenties:
+  - bundel: hh
+    nummer: '557'
+  kerkliedwiki: Er is een Verlosser
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-558
+  titel: I Know the Lord
+  referenties:
+  - bundel: hh
+    nummer: '558'
+  kerkliedwiki: I Know the Lord
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-559
+  titel: In the Lord I'll Be Ever Thankful
+  referenties:
+  - bundel: hh
+    nummer: '559'
+  kerkliedwiki: In the Lord I'll Be Ever Thankful
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-560
+  titel: It's a Happy Day
+  referenties:
+  - bundel: hh
+    nummer: '560'
+  kerkliedwiki: It's a Happy Day
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-561
+  titel: Ik ben zo dankbaar
+  referenties:
+  - bundel: hh
+    nummer: '561'
+  kerkliedwiki: Ik ben zo dankbaar
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-562
+  titel: Mijn Vader, dank U wel
+  referenties:
+  - bundel: hh
+    nummer: '562'
+  kerkliedwiki: Mijn Vader, dank U wel
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-563
+  titel: Vader God, ik vraag mij af
+  referenties:
+  - bundel: hh
+    nummer: '563'
+  kerkliedwiki: Vader God, ik vraag mij af
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-564
+  titel: Voor uw liefde, Heer Jezus
+  referenties:
+  - bundel: hh
+    nummer: '564'
+  kerkliedwiki: Voor uw liefde, Heer Jezus
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-565
+  titel: Wij leven van de wind
+  referenties:
+  - bundel: hh
+    nummer: '565'
+  kerkliedwiki: Wij leven van de wind
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-566
+  titel: We Wanna Thank You
+  referenties:
+  - bundel: hh
+    nummer: '566'
+  kerkliedwiki: We Wanna Thank You
+  rubriek: Dankzegging
+  herkomst: kerkliedwiki
+- id: hh-567
+  titel: Adembenemend
+  referenties:
+  - bundel: hh
+    nummer: '567'
+  kerkliedwiki: Adembenemend
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-568
+  titel: Blessed Be Your Name
+  referenties:
+  - bundel: hh
+    nummer: '568'
+  kerkliedwiki: Blessed Be Your Name
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-569
+  titel: ABC
+  referenties:
+  - bundel: hh
+    nummer: '569'
+  kerkliedwiki: ABC
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-570
+  titel: Bron van licht en leven
+  referenties:
+  - bundel: hh
+    nummer: '570'
+  kerkliedwiki: Bron van licht en leven
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-571
+  titel: Come let us sing
+  referenties:
+  - bundel: hh
+    nummer: '571'
+  kerkliedwiki: Come let us sing
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-572
+  titel: Daar komt nooit een einde aan
+  referenties:
+  - bundel: hh
+    nummer: '572'
+  kerkliedwiki: Daar komt nooit een einde aan
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-573
+  titel: De Heer is hier
+  referenties:
+  - bundel: hh
+    nummer: '573'
+  kerkliedwiki: De Heer is hier
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-574
+  titel: De God die eeuwig leeft
+  referenties:
+  - bundel: hh
+    nummer: '574'
+  kerkliedwiki: De God die eeuwig leeft
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-575
+  titel: Alle volken, looft de Here
+  referenties:
+  - bundel: hh
+    nummer: '575'
+  kerkliedwiki: Alle volken, looft de Here
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-576
+  titel: De Koning in zijn pracht
+  referenties:
+  - bundel: hh
+    nummer: '576'
+  kerkliedwiki: De Koning in zijn pracht
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-577
+  titel: Hoor de vogels zingen weer
+  referenties:
+  - bundel: hh
+    nummer: '577'
+  kerkliedwiki: Hoor de vogels zingen weer
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-578
+  titel: De naam van de Heer
+  referenties:
+  - bundel: hh
+    nummer: '578'
+  kerkliedwiki: De naam van de Heer
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-579
+  titel: Eeuwig Woord, U willen wij bezingen
+  referenties:
+  - bundel: hh
+    nummer: '579'
+  kerkliedwiki: Eeuwig Woord, U willen wij bezingen
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-580
+  titel: God is goed, komt, zingt en jubelt
+  referenties:
+  - bundel: hh
+    nummer: '580'
+  kerkliedwiki: God is goed, komt, zingt en jubelt
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-581
+  titel: Geprezen zij de Here
+  referenties:
+  - bundel: hh
+    nummer: '581'
+  kerkliedwiki: Geprezen zij de Here
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-582
+  titel: Dit is de dag
+  referenties:
+  - bundel: hh
+    nummer: '582'
+  kerkliedwiki: Dit is de dag die de Heer ons geeft
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-582b
+  titel: This is The Day
+  referenties:
+  - bundel: hh
+    nummer: 582b
+  kerkliedwiki: This is The Day
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-583
+  titel: Glorie aan God
+  referenties:
+  - bundel: hh
+    nummer: '583'
+  kerkliedwiki: Glorie aan God
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-584
+  titel: Glorie, glorie, glorie aan het Lam
+  referenties:
+  - bundel: hh
+    nummer: '584'
+  kerkliedwiki: Glorie, glorie, glorie aan het Lam
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-585
+  titel: Groot en machtig is Hij
+  referenties:
+  - bundel: hh
+    nummer: '585'
+  kerkliedwiki: Groot en machtig is Hij
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-586
+  titel: Groot is de Heer
+  referenties:
+  - bundel: hh
+    nummer: '586'
+  kerkliedwiki: Groot is de Heer
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-587
+  titel: Halleluja Adonai
+  referenties:
+  - bundel: hh
+    nummer: '587'
+  kerkliedwiki: Halleluja Adonai
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-588
+  titel: Halleluja! Lof zij het Lam
+  referenties:
+  - bundel: hh
+    nummer: '588'
+  kerkliedwiki: Halleluja! Lof zij het Lam
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-589
+  titel: Halleluja, eeuwig dank en ere
+  referenties:
+  - bundel: hh
+    nummer: '589'
+  kerkliedwiki: Halleluja, eeuwig dank en ere
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-590
+  titel: Heer, God, U loven wij
+  referenties:
+  - bundel: hh
+    nummer: '590'
+  kerkliedwiki: Heer, God, U loven wij
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-591
+  titel: Heer, onze God, hoe heerlijk is uw naam
+  referenties:
+  - bundel: hh
+    nummer: '591'
+  kerkliedwiki: Heer, onze God, hoe heerlijk is uw naam
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-592
+  titel: HEMELHOOG (lied)
+  referenties:
+  - bundel: hh
+    nummer: '592'
+  kerkliedwiki: HEMELHOOG (lied)
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+  aliassen:
+  - U bent eeuwig, steeds dezelfde
+- id: hh-593
+  titel: Here der Heren
+  referenties:
+  - bundel: hh
+    nummer: '593'
+  kerkliedwiki: Here der Heren
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-594
+  titel: Hij is verheerlijkt
+  referenties:
+  - bundel: hh
+    nummer: '594'
+  kerkliedwiki: Hij is verheerlijkt
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-595
+  titel: Hij is Heer
+  referenties:
+  - bundel: hh
+    nummer: '595'
+  kerkliedwiki: Hij is Heer
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-596
+  titel: Hoor ons loflied
+  referenties:
+  - bundel: hh
+    nummer: '596'
+  kerkliedwiki: Hoor ons loflied
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-597
+  titel: Hosanna, hosanna, hosanna in de hoge
+  referenties:
+  - bundel: hh
+    nummer: '597'
+  kerkliedwiki: Hosanna, hosanna, hosanna in de hoge
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-598
+  titel: Ik prijs U Heer
+  referenties:
+  - bundel: hh
+    nummer: '598'
+  kerkliedwiki: Ik prijs U Heer
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-599
+  titel: Ik zing en juich
+  referenties:
+  - bundel: hh
+    nummer: '599'
+  kerkliedwiki: Ik zing en juich
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-600
+  titel: Jezus, wat een heerlijke naam
+  referenties:
+  - bundel: hh
+    nummer: '600'
+  kerkliedwiki: Jezus, wat een heerlijke naam
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-601
+  titel: Jezus, wij vieren dat U overwon
+  referenties:
+  - bundel: hh
+    nummer: '601'
+  kerkliedwiki: Jezus, wij vieren dat U overwon
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-602
+  titel: Liefde was het, onuitputt'lijk
+  referenties:
+  - bundel: hh
+    nummer: '602'
+  kerkliedwiki: Liefde was het, onuitputt'lijk
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-603
+  titel: Juich voor de Heer
+  referenties:
+  - bundel: hh
+    nummer: '603'
+  kerkliedwiki: Juich voor de Heer
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-604
+  titel: Lof, eer, aanbidding
+  referenties:
+  - bundel: hh
+    nummer: '604'
+  kerkliedwiki: Lof, eer, aanbidding
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-605
+  titel: Juicht, want Jezus is Heer
+  referenties:
+  - bundel: hh
+    nummer: '605'
+  kerkliedwiki: Juicht, want Jezus is Heer
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-606
+  titel: King of Kings
+  referenties:
+  - bundel: hh
+    nummer: '606'
+  kerkliedwiki: King of Kings
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-607
+  titel: Komt, laat ons zingen al te zaam
+  referenties:
+  - bundel: hh
+    nummer: '607'
+  kerkliedwiki: Komt, laat ons zingen al te zaam
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-608
+  titel: Maak een vrolijk geluid voor de Heer
+  referenties:
+  - bundel: hh
+    nummer: '608'
+  kerkliedwiki: Maak een vrolijk geluid voor de Heer
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-609
+  titel: Machtig God, sterke Rots
+  referenties:
+  - bundel: hh
+    nummer: '609'
+  kerkliedwiki: Machtig God, sterke Rots
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-610
+  titel: Mijn verlosser leeft
+  referenties:
+  - bundel: hh
+    nummer: '610'
+  kerkliedwiki: Mijn verlosser leeft
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-611
+  titel: O hoogt' en diepte, looft nu God
+  referenties:
+  - bundel: hh
+    nummer: '611'
+  kerkliedwiki: O hoogt' en diepte, looft nu God
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-612
+  titel: O, kom nu en jubel
+  referenties:
+  - bundel: hh
+    nummer: '612'
+  kerkliedwiki: O, kom nu en jubel
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-613
+  titel: Our God
+  referenties:
+  - bundel: hh
+    nummer: '613'
+  kerkliedwiki: Our God
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-614
+  titel: U bent God
+  referenties:
+  - bundel: hh
+    nummer: '614'
+  kerkliedwiki: U bent God
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-615
+  titel: Prijs Adonai
+  referenties:
+  - bundel: hh
+    nummer: '615'
+  kerkliedwiki: Prijs Adonai
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-616
+  titel: Prijs onze Heer
+  referenties:
+  - bundel: hh
+    nummer: '616'
+  kerkliedwiki: Prijs onze Heer
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-617
+  titel: Tienduizend redenen
+  referenties:
+  - bundel: hh
+    nummer: '617'
+  kerkliedwiki: Tienduizend redenen
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-617b
+  titel: Ten Thousand Reasons (Bless the Lord)
+  referenties:
+  - bundel: hh
+    nummer: 617b
+  kerkliedwiki: Ten Thousand Reasons (Bless the Lord)
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-618
+  titel: Prijst Hem, prijst Hem
+  referenties:
+  - bundel: hh
+    nummer: '618'
+  kerkliedwiki: Prijst Hem, prijst Hem
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-619
+  titel: Zing halleluja voor de Heer
+  referenties:
+  - bundel: hh
+    nummer: '619'
+  kerkliedwiki: Zing halleluja voor de Heer
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-620
+  titel: U bent heilig
+  referenties:
+  - bundel: hh
+    nummer: '620'
+  kerkliedwiki: U bent heilig
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-621
+  titel: Van A tot Z
+  referenties:
+  - bundel: hh
+    nummer: '621'
+  kerkliedwiki: Van A tot Z
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-622
+  titel: Wie is God behalve onze Heer?
+  referenties:
+  - bundel: hh
+    nummer: '622'
+  kerkliedwiki: Wie is God behalve onze Heer?
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-623
+  titel: Voor eeuwig
+  referenties:
+  - bundel: hh
+    nummer: '623'
+  kerkliedwiki: Voor eeuwig
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-624
+  titel: Vreugde, vreugde, louter vreugde
+  referenties:
+  - bundel: hh
+    nummer: '624'
+  kerkliedwiki: Vreugde, vreugde, louter vreugde
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-625
+  titel: Zingen maakt blij
+  referenties:
+  - bundel: hh
+    nummer: '625'
+  kerkliedwiki: Zingen maakt blij
+  rubriek: Lofprijzing
+  herkomst: kerkliedwiki
+- id: hh-626
+  titel: Aan uw voeten Heer
+  referenties:
+  - bundel: hh
+    nummer: '626'
+  kerkliedwiki: Aan uw voeten Heer
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-627
+  titel: Abba, Vader
+  referenties:
+  - bundel: hh
+    nummer: '627'
+  kerkliedwiki: Abba, Vader
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-628
+  titel: Agnus Dei (Halleluja)
+  referenties:
+  - bundel: hh
+    nummer: '628'
+  kerkliedwiki: Agnus Dei (Halleluja)
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-629
+  titel: De kracht van uw liefde
+  referenties:
+  - bundel: hh
+    nummer: '629'
+  kerkliedwiki: De kracht van uw liefde
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-630
+  titel: Father, we love you
+  referenties:
+  - bundel: hh
+    nummer: '630'
+  kerkliedwiki: Father, we love you
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-631
+  titel: Dit is mijn verlangen
+  referenties:
+  - bundel: hh
+    nummer: '631'
+  kerkliedwiki: Dit is mijn verlangen
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-632
+  titel: God in ons midden
+  referenties:
+  - bundel: hh
+    nummer: '632'
+  kerkliedwiki: God in ons midden
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-633
+  titel: God is in ons midden
+  referenties:
+  - bundel: hh
+    nummer: '633'
+  kerkliedwiki: God is in ons midden
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-634
+  titel: Ik hou van U
+  referenties:
+  - bundel: hh
+    nummer: '634'
+  kerkliedwiki: Ik hou van U
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-635
+  titel: Heerlijk is Uw naam
+  referenties:
+  - bundel: hh
+    nummer: '635'
+  kerkliedwiki: Heerlijk is Uw naam
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-636
+  titel: Het wordt stil in mijn hart
+  referenties:
+  - bundel: hh
+    nummer: '636'
+  kerkliedwiki: Het wordt stil in mijn hart
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-637
+  titel: Houd me dicht bij U
+  referenties:
+  - bundel: hh
+    nummer: '637'
+  kerkliedwiki: Houd me dicht bij U
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-638
+  titel: Heer, U bent El Elohim
+  referenties:
+  - bundel: hh
+    nummer: '638'
+  kerkliedwiki: Heer, U bent El Elohim
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-639
+  titel: Ik aanbid U
+  referenties:
+  - bundel: hh
+    nummer: '639'
+  kerkliedwiki: Ik aanbid U
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-640
+  titel: Ik kniel neer en belijd
+  referenties:
+  - bundel: hh
+    nummer: '640'
+  kerkliedwiki: Ik kniel neer en belijd
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-641
+  titel: Ik kom in uw heiligdom binnen
+  referenties:
+  - bundel: hh
+    nummer: '641'
+  kerkliedwiki: Ik kom in uw heiligdom binnen
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-642
+  titel: Ik verhoog U
+  referenties:
+  - bundel: hh
+    nummer: '642'
+  kerkliedwiki: Ik verhoog U
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-643
+  titel: In moments like these (Wij zijn bij elkaar)
+  referenties:
+  - bundel: hh
+    nummer: '643'
+  kerkliedwiki: In moments like these
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-644
+  titel: Jezus, ik wil heel dicht bij U komen
+  referenties:
+  - bundel: hh
+    nummer: '644'
+  kerkliedwiki: Jezus, ik wil heel dicht bij U komen
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-645
+  titel: Jezus, wij verhogen U
+  referenties:
+  - bundel: hh
+    nummer: '645'
+  kerkliedwiki: Jezus, wij verhogen U
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-646
+  titel: Kadosh
+  referenties:
+  - bundel: hh
+    nummer: '646'
+  kerkliedwiki: Kadosh
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+  aliassen:
+  - Heilig
+- id: hh-647
+  titel: Kom, nu is de tijd aanbid Hem
+  referenties:
+  - bundel: hh
+    nummer: '647'
+  kerkliedwiki: Kom, nu is de tijd aanbid Hem
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-648
+  titel: Levende offers
+  referenties:
+  - bundel: hh
+    nummer: '648'
+  kerkliedwiki: Levende offers
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-648b
+  titel: Living Sacrifices
+  referenties:
+  - bundel: hh
+    nummer: 648b
+  kerkliedwiki: Living Sacrifices
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-649
+  titel: Licht van de wereld
+  referenties:
+  - bundel: hh
+    nummer: '649'
+  kerkliedwiki: Licht van de wereld
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-650
+  titel: Majesteit (Klein en stil)
+  referenties:
+  - bundel: hh
+    nummer: '650'
+  kerkliedwiki: Majesteit (Klein en stil)
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-651
+  titel: Niemand is als U
+  referenties:
+  - bundel: hh
+    nummer: '651'
+  kerkliedwiki: Niemand is als U
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-652
+  titel: O Jezus, hoe vertrouwd en goed
+  referenties:
+  - bundel: hh
+    nummer: '652'
+  kerkliedwiki: O Jezus, hoe vertrouwd en goed
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-653
+  titel: Majesteit, Koning in eeuwigheid
+  referenties:
+  - bundel: hh
+    nummer: '653'
+  kerkliedwiki: Majesteit, Koning in eeuwigheid
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-654
+  titel: O, Heer mijn God
+  referenties:
+  - bundel: hh
+    nummer: '654'
+  kerkliedwiki: O, Heer mijn God
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-655
+  titel: Symfonie
+  referenties:
+  - bundel: hh
+    nummer: '655'
+  kerkliedwiki: Symfonie
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-656
+  titel: U Heer, bent wonderschoon
+  referenties:
+  - bundel: hh
+    nummer: '656'
+  kerkliedwiki: U Heer, bent wonderschoon
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-657
+  titel: U die mij geschapen hebt
+  referenties:
+  - bundel: hh
+    nummer: '657'
+  kerkliedwiki: U die mij geschapen hebt
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-658
+  titel: Omdat U groot bent
+  referenties:
+  - bundel: hh
+    nummer: '658'
+  kerkliedwiki: Omdat U groot bent
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-659
+  titel: Wij willen U ontmoeten
+  referenties:
+  - bundel: hh
+    nummer: '659'
+  kerkliedwiki: Wij willen U ontmoeten
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-660
+  titel: Vader, Zoon en Geest
+  referenties:
+  - bundel: hh
+    nummer: '660'
+  kerkliedwiki: Vader, Zoon en Geest
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-661
+  titel: Voor uw grote naam
+  referenties:
+  - bundel: hh
+    nummer: '661'
+  kerkliedwiki: Voor uw grote naam
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-662
+  titel: Waardig, o waardig
+  referenties:
+  - bundel: hh
+    nummer: '662'
+  kerkliedwiki: Waardig, o waardig
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-663
+  titel: Vader, ik aanbid U
+  referenties:
+  - bundel: hh
+    nummer: '663'
+  kerkliedwiki: Vader, ik aanbid U
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-664
+  titel: Waiting Here For You
+  referenties:
+  - bundel: hh
+    nummer: '664'
+  kerkliedwiki: Waiting Here For You
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-665
+  titel: You Are Holy
+  referenties:
+  - bundel: hh
+    nummer: '665'
+  kerkliedwiki: You Are Holy
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-666
+  titel: Ik wil komen en knielen aan uw voeten
+  referenties:
+  - bundel: hh
+    nummer: '666'
+  kerkliedwiki: Ik wil komen en knielen aan uw voeten
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-667
+  titel: Wees stil voor het aangezicht van God
+  referenties:
+  - bundel: hh
+    nummer: '667'
+  kerkliedwiki: Wees stil voor het aangezicht van God
+  rubriek: Aanbidding
+  herkomst: kerkliedwiki
+- id: hh-668
+  titel: Daar is kracht
+  referenties:
+  - bundel: hh
+    nummer: '668'
+  kerkliedwiki: Daar is kracht
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-669
+  titel: Bouw uw koninkrijk
+  referenties:
+  - bundel: hh
+    nummer: '669'
+  kerkliedwiki: Bouw uw koninkrijk
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-670
+  titel: Er is een Heer
+  referenties:
+  - bundel: hh
+    nummer: '670'
+  kerkliedwiki: Er is een Heer
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-671
+  titel: Delen
+  referenties:
+  - bundel: hh
+    nummer: '671'
+  kerkliedwiki: Delen
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-672
+  titel: Kom en help ons oogsten
+  referenties:
+  - bundel: hh
+    nummer: '672'
+  kerkliedwiki: Kom en help ons oogsten
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-673
+  titel: Ga dan in zijn naam
+  referenties:
+  - bundel: hh
+    nummer: '673'
+  kerkliedwiki: Ga dan in zijn naam
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-674
+  titel: Gezonden door de Heer
+  referenties:
+  - bundel: hh
+    nummer: '674'
+  kerkliedwiki: Gezonden door de Heer
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-675
+  titel: God heeft een plan
+  referenties:
+  - bundel: hh
+    nummer: '675'
+  kerkliedwiki: God heeft een plan
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-676
+  titel: God roept ons
+  referenties:
+  - bundel: hh
+    nummer: '676'
+  kerkliedwiki: God roept ons
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-677
+  titel: God roept ons allen tot de daad
+  referenties:
+  - bundel: hh
+    nummer: '677'
+  kerkliedwiki: God roept ons allen tot de daad
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-678
+  titel: Handen van God
+  referenties:
+  - bundel: hh
+    nummer: '678'
+  kerkliedwiki: Handen van God
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-680
+  titel: Het koninkrijk is heel dichtbij
+  referenties:
+  - bundel: hh
+    nummer: '680'
+  kerkliedwiki: Het koninkrijk is heel dichtbij
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-681
+  titel: In Jezus' naam
+  referenties:
+  - bundel: hh
+    nummer: '681'
+  kerkliedwiki: In Jezus' naam
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-682
+  titel: Laat heel de wereld het zien
+  referenties:
+  - bundel: hh
+    nummer: '682'
+  kerkliedwiki: Laat heel de wereld het zien
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-683
+  titel: Laat mij zijn een instrument
+  referenties:
+  - bundel: hh
+    nummer: '683'
+  kerkliedwiki: Laat mij zijn een instrument
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-684
+  titel: Laat uw glorie zien
+  referenties:
+  - bundel: hh
+    nummer: '684'
+  kerkliedwiki: Laat uw glorie zien
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-685
+  titel: Laat zo je licht maar schijnen
+  referenties:
+  - bundel: hh
+    nummer: '685'
+  kerkliedwiki: Laat zo je licht maar schijnen
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-686
+  titel: Leid mij, Heer, o machtig Heiland
+  referenties:
+  - bundel: hh
+    nummer: '686'
+  kerkliedwiki: Leid mij, Heer, o machtig Heiland
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-687
+  titel: Maak ons tot een stralend licht
+  referenties:
+  - bundel: hh
+    nummer: '687'
+  kerkliedwiki: Maak ons tot een stralend licht
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-688
+  titel: Met hart en handen
+  referenties:
+  - bundel: hh
+    nummer: '688'
+  kerkliedwiki: Met hart en handen
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-689
+  titel: Toon uw heerlijkheid
+  referenties:
+  - bundel: hh
+    nummer: '689'
+  kerkliedwiki: Toon uw heerlijkheid
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-690
+  titel: Regeer in mij
+  referenties:
+  - bundel: hh
+    nummer: '690'
+  kerkliedwiki: Regeer in mij
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-691
+  titel: Vertel het aan de mensen
+  referenties:
+  - bundel: hh
+    nummer: '691'
+  kerkliedwiki: Vertel het aan de mensen
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-692
+  titel: We houden ons niet langer stil
+  referenties:
+  - bundel: hh
+    nummer: '692'
+  kerkliedwiki: We houden ons niet langer stil
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-693
+  titel: U bewaart het overzicht
+  referenties:
+  - bundel: hh
+    nummer: '693'
+  kerkliedwiki: U bewaart het overzicht
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-694
+  titel: Wij gaan op weg
+  referenties:
+  - bundel: hh
+    nummer: '694'
+  kerkliedwiki: Wij gaan op weg
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-695
+  titel: Wij willen dat Jezus wordt verhoogd
+  referenties:
+  - bundel: hh
+    nummer: '695'
+  kerkliedwiki: Wij willen dat Jezus wordt verhoogd
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-696
+  titel: Zeg het voort
+  referenties:
+  - bundel: hh
+    nummer: '696'
+  kerkliedwiki: Zeg het voort
+  rubriek: Missionaire liederen
+  herkomst: kerkliedwiki
+- id: hh-697
+  titel: Doen wat U vraagt
+  referenties:
+  - bundel: hh
+    nummer: '697'
+  kerkliedwiki: Doen wat U vraagt
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-698
+  titel: Als U het huis niet bouwt
+  referenties:
+  - bundel: hh
+    nummer: '698'
+  kerkliedwiki: Als U het huis niet bouwt
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-699
+  titel: Draag de last, die de ander buigt
+  referenties:
+  - bundel: hh
+    nummer: '699'
+  kerkliedwiki: Draag de last, die de ander buigt
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-700
+  titel: God met ons
+  referenties:
+  - bundel: hh
+    nummer: '700'
+  kerkliedwiki: God met ons
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-701
+  titel: Heel uw koninkrijk
+  referenties:
+  - bundel: hh
+    nummer: '701'
+  kerkliedwiki: Heel uw koninkrijk
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-702
+  titel: Grijp toch de kansen, door God u gegeven
+  referenties:
+  - bundel: hh
+    nummer: '702'
+  kerkliedwiki: Grijp toch de kansen, door God u gegeven
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-703
+  titel: Ik was hongerig
+  referenties:
+  - bundel: hh
+    nummer: '703'
+  kerkliedwiki: Ik was hongerig
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-704
+  titel: Heer die recht wil
+  referenties:
+  - bundel: hh
+    nummer: '704'
+  kerkliedwiki: Heer die recht wil
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-705
+  titel: Kinderen van de Vader
+  referenties:
+  - bundel: hh
+    nummer: '705'
+  kerkliedwiki: Kinderen van de Vader
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-706
+  titel: Licht aan
+  referenties:
+  - bundel: hh
+    nummer: '706'
+  kerkliedwiki: Licht aan
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-707
+  titel: Met open armen
+  referenties:
+  - bundel: hh
+    nummer: '707'
+  kerkliedwiki: Met open armen
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-708
+  titel: Toen ik naar mijn naaste zocht
+  referenties:
+  - bundel: hh
+    nummer: '708'
+  kerkliedwiki: Toen ik naar mijn naaste zocht
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-709
+  titel: Wat een wonder dat ik meewerken mag
+  referenties:
+  - bundel: hh
+    nummer: '709'
+  kerkliedwiki: Wat een wonder dat ik meewerken mag
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-710
+  titel: Wat doe ik nu ik Christus ken?
+  referenties:
+  - bundel: hh
+    nummer: '710'
+  kerkliedwiki: Wat doe ik nu ik Christus ken?
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-711
+  titel: Wees in uw roeping eensgezind
+  referenties:
+  - bundel: hh
+    nummer: '711'
+  kerkliedwiki: Wees in uw roeping eensgezind
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-712
+  titel: Wij willen gaven delen
+  referenties:
+  - bundel: hh
+    nummer: '712'
+  kerkliedwiki: Wij willen gaven delen
+  rubriek: Diaconale liederen
+  herkomst: kerkliedwiki
+- id: hh-713
+  titel: De aarde is vervuild
+  referenties:
+  - bundel: hh
+    nummer: '713'
+  kerkliedwiki: De aarde is vervuild
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-714
+  titel: De dag van de Heer (Sela)
+  referenties:
+  - bundel: hh
+    nummer: '714'
+  kerkliedwiki: De dag van de Heer (Sela)
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-715
+  titel: De grote dag breekt weldra aan
+  referenties:
+  - bundel: hh
+    nummer: '715'
+  kerkliedwiki: De grote dag breekt weldra aan
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-716
+  titel: De tijd van Elia
+  referenties:
+  - bundel: hh
+    nummer: '716'
+  kerkliedwiki: De tijd van Elia
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-717
+  titel: Eeuwige God
+  referenties:
+  - bundel: hh
+    nummer: '717'
+  kerkliedwiki: Eeuwige God
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-718
+  titel: 'En de Geest en de bruid zeggen: ''Kom!'''
+  referenties:
+  - bundel: hh
+    nummer: '718'
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-719
+  titel: Eens zal op de grote morgen
+  referenties:
+  - bundel: hh
+    nummer: '719'
+  kerkliedwiki: Eens zal op de grote morgen
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-720
+  titel: Elk oog zal hem zien als Hij komt
+  referenties:
+  - bundel: hh
+    nummer: '720'
+  kerkliedwiki: Elk oog zal hem zien als Hij komt
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-721
+  titel: Er is een dag
+  referenties:
+  - bundel: hh
+    nummer: '721'
+  kerkliedwiki: Er is een dag
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-722
+  titel: God woont bij de mensen
+  referenties:
+  - bundel: hh
+    nummer: '722'
+  kerkliedwiki: God woont bij de mensen
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-723
+  titel: Hef je hoofd omhoog
+  referenties:
+  - bundel: hh
+    nummer: '723'
+  kerkliedwiki: Hef je hoofd omhoog
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-724
+  titel: Hij is Koning
+  referenties:
+  - bundel: hh
+    nummer: '724'
+  kerkliedwiki: Hij is Koning
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-725
+  titel: Ik kom met haast
+  referenties:
+  - bundel: hh
+    nummer: '725'
+  kerkliedwiki: Ik kom met haast
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-726
+  titel: Ik zie een poort wijd open staan
+  referenties:
+  - bundel: hh
+    nummer: '726'
+  kerkliedwiki: Ik zie een poort wijd open staan
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-727
+  titel: Kom, o bron van zegeningen
+  referenties:
+  - bundel: hh
+    nummer: '727'
+  kerkliedwiki: Kom, o bron van zegeningen
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-728
+  titel: Jezus leeft in eeuwigheid
+  referenties:
+  - bundel: hh
+    nummer: '728'
+  kerkliedwiki: Jezus leeft in eeuwigheid
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-729
+  titel: Mijn hart wacht stil op U, o Heer
+  referenties:
+  - bundel: hh
+    nummer: '729'
+  kerkliedwiki: Mijn hart wacht stil op U, o Heer
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-730
+  titel: Schatkist vol gebeden
+  referenties:
+  - bundel: hh
+    nummer: '730'
+  kerkliedwiki: Schatkist vol gebeden
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-731
+  titel: Soon and Very Soon
+  referenties:
+  - bundel: hh
+    nummer: '731'
+  kerkliedwiki: Soon and Very Soon
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-732
+  titel: Tot aan die dag
+  referenties:
+  - bundel: hh
+    nummer: '732'
+  kerkliedwiki: Tot aan die dag
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-733
+  titel: Spoedig zal komen de Hemelse Heer
+  referenties:
+  - bundel: hh
+    nummer: '733'
+  kerkliedwiki: Spoedig zal komen de Hemelse Heer
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-734
+  titel: Verborgen rijkdom
+  referenties:
+  - bundel: hh
+    nummer: '734'
+  kerkliedwiki: Verborgen rijkdom
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-735
+  titel: Wanneer?
+  referenties:
+  - bundel: hh
+    nummer: '735'
+  kerkliedwiki: Wanneer?
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-736
+  titel: We Shall Overcome
+  referenties:
+  - bundel: hh
+    nummer: '736'
+  kerkliedwiki: We Shall Overcome
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-737
+  titel: Wij zullen opstaan
+  referenties:
+  - bundel: hh
+    nummer: '737'
+  kerkliedwiki: Wij zullen opstaan
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-738
+  titel: Zijn Gods wegen donker, duister
+  referenties:
+  - bundel: hh
+    nummer: '738'
+  kerkliedwiki: Zijn Gods wegen donker, duister
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki
+- id: hh-739
+  titel: Zo eerlijk als God
+  referenties:
+  - bundel: hh
+    nummer: '739'
+  kerkliedwiki: Zo eerlijk als God
+  rubriek: De toekomst van de Heer
+  herkomst: kerkliedwiki

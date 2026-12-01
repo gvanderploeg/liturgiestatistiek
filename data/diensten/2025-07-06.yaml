@@ -12,9 +12,9 @@ liederen:
 - ruw: Psalm Project, Psalm 103 (Loof de Heer, mijn ziel)
   lied: tpp-103-loof-de-heer-mijn-ziel
   herkenning: automatisch
-- ruw: Zie de zon, zie de maan (Elly en Rikkert)
-  lied: elb-466
-  herkenning: automatisch
+- lied: null
+  herkenning: onbekend
+  wachtrij: bc371ac477ef
 - ruw: The goodness of God (Engelse versie)
   lied: bethel-music-the-goodness-of-god
   herkenning: automatisch

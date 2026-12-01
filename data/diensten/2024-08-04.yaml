@@ -17,9 +17,9 @@ liederen:
 - ruw: Opwekking 355, 2 x (U, die mij geschapen hebt)
   lied: opw-355
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: 06f255a434d2
+- ruw: 'Zingende gezegend 301: 1, 4, 5 (wijs van psalm 24)'
+  lied: hh-729
+  herkenning: handmatig
 - ruw: Liedboek 425 (Vervuld van uw zegen)
   moment: zegenlied
   lied: nlb-425

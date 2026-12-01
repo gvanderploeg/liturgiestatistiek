@@ -20,9 +20,9 @@ liederen:
   moment: kindmoment
   lied: een-lichtje-aan-de-horizon
   herkenning: handmatig
-- lied: null
-  herkenning: onbekend
-  wachtrij: 0a84d523dc92
+- ruw: 'NPB Psalm 43 : 2 en 3 (“Heer, zend uw licht, laat mij ervaren”)'
+  lied: dnp-43
+  herkenning: handmatig
 - ruw: Opw.464 (“Weest stil voor het aangezicht van God”)
   lied: opw-464
   herkenning: automatisch

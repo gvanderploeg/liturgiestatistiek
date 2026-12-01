@@ -11,12 +11,12 @@ liederen:
 - ruw: Lied 477 Geest van hierboven
   lied: geest-van-hierboven
   herkenning: handmatig
-- lied: null
-  herkenning: onbekend
-  wachtrij: 03da08036c69
-- lied: null
-  herkenning: onbekend
-  wachtrij: a22b9f8fb38e
-- lied: null
-  herkenning: onbekend
-  wachtrij: b72f474e96fd
+- ruw: 'Ps 27: 3 Een ding blijf ik steeds van de Heer vragen'
+  lied: gkb-27
+  herkenning: handmatig
+- ruw: 'Psalm 47: God vaart voor het oog….'
+  lied: gkb-47
+  herkenning: handmatig
+- ruw: Lied 234 Al heeft Hij ons verlaten, Hij laat ons niet alleen
+  lied: nlb-663
+  herkenning: handmatig

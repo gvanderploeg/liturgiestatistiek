@@ -21,10 +21,10 @@ liederen:
 - ruw: Opwekking 331 (Breng dank aan de eeuwige)
   lied: opw-331
   herkenning: automatisch
-- ruw: Hij leeft – Elly en Rikkert (Maria kwam bij het graf)
-  moment: kindmoment
-  lied: elb-466
-  herkenning: automatisch
+- moment: kindmoment
+  lied: null
+  herkenning: onbekend
+  wachtrij: e0e59447017a
 - ruw: Juicht/Hij is verheerlijkt, Sela
   lied: sela-juicht-hij-is-verheerlijkt
   herkenning: automatisch

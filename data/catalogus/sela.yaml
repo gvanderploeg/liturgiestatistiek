@@ -4,36 +4,59 @@
   - bundel: er
     nummer: '423'
   artiest: Sela
+  kerkliedwiki: Heer, U bent mijn leven
+  aliassen:
+  - Heer, U bent mijn leven
 - id: sela-o-kom-o-kom-immanuel
   titel: O kom, o kom, Immanuël
   referenties:
   - bundel: hh
     nummer: '145'
   artiest: Sela
+  kerkliedwiki: O kom, o kom, Immanuël
+  rubriek: Rondom Kerst
 - id: sela-doop
   titel: Doop
   referenties:
   - bundel: hh
     nummer: '502'
   artiest: Sela
+  kerkliedwiki: Doop (lied)
+  rubriek: Doop en belijdenis
+  aliassen:
+  - Doop (lied)
 - id: sela-kom-tot-ons-de-wereld-wacht
   titel: Kom tot ons, de wereld wacht
   referenties:
   - bundel: nlb
     nummer: '433'
   artiest: Sela
+  kerkliedwiki: Kom tot ons, de wereld wacht
+  rubriek: Adventstijd
 - id: sela-ubi-caritas
   titel: Ubi caritas
   referenties:
   - bundel: nlb
     nummer: 568a
   artiest: Sela
+  kerkliedwiki: Ubi caritas (Berthier)
+  rubriek: Drie dagen van Pasen
+  aliassen:
+  - Ubi caritas (Berthier)
 - id: sela-als-alles-duister-is
   titel: Als alles duister is
   referenties:
   - bundel: nlb
     nummer: '598'
   artiest: Sela
+  kerkliedwiki: Dans nos obscurités
+  rubriek: Drie dagen van Pasen
+  aliassen:
+  - Dans nos obscurités
+- id: sela-aan-de-koning-van-de-eeuwen
+  titel: Aan de koning van de eeuwen
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-aan-mijn-zij
   titel: Aan mijn zij
   artiest: Sela
@@ -52,6 +75,10 @@
 - id: sela-alleen-met-god
   titel: Alleen met God
   artiest: Sela
+- id: sela-alles-is-voor-u
+  titel: Alles is voor U
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-alles-voor-hem
   titel: Alles voor Hem
   artiest: Sela
@@ -64,6 +91,10 @@
 - id: sela-als-een-vuur-van-binnen
   titel: Als een vuur van binnen
   artiest: Sela
+- id: sela-als-het-stil-blijft
+  titel: Als het stil blijft
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-als-ik-naar-de-bergen-kijk
   titel: Als ik naar de bergen kijk
   artiest: Sela
@@ -91,12 +122,20 @@
 - id: sela-bij-u-is-de-bron-psalm-36
   titel: Bij U is de bron (Psalm 36)
   artiest: Sela
+- id: sela-blaas-in-ons
+  titel: Blaas in ons
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-blijf-in-mij
   titel: Blijf in mij
   artiest: Sela
 - id: sela-breng-ons-samen
   titel: Breng ons samen
   artiest: Sela
+- id: sela-crucifixus
+  titel: Crucifixus
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-daar-juicht-een-toon
   titel: Daar juicht een toon
   artiest: Sela
@@ -115,6 +154,10 @@
 - id: sela-de-gastheer-nodigt
   titel: De Gastheer nodigt
   artiest: Sela
+- id: sela-de-hemelkoning-valt-getsemane
+  titel: De hemelkoning valt (Getsemane)
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-de-mensen-die-we-missen
   titel: De mensen die we missen
   artiest: Sela
@@ -127,6 +170,10 @@
 - id: sela-de-wind-steekt-op
   titel: De wind steekt op
   artiest: Sela
+- id: sela-die-allermooiste-dag
+  titel: Die allermooiste dag
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-die-menschen-die-wir-vermissen
   titel: Die Menschen, die wir vermissen
   artiest: Sela
@@ -139,6 +186,10 @@
 - id: sela-doxology
   titel: Doxology
   artiest: Sela
+- id: sela-drie-jaar-lang
+  titel: Drie jaar lang
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-een-kind-is-ons-geboren
   titel: Een kind is ons geboren
   artiest: Sela
@@ -187,6 +238,10 @@
 - id: sela-geef-ons-vrede
   titel: Geef ons vrede
   artiest: Sela
+- id: sela-geef-ons-vrede-dona-nobis-pacem
+  titel: Geef ons vrede (Dona nobis pacem)
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-geef-ons-vrede-dona-nobis
   titel: Geef ons vrede (dona nobis)
   artiest: Sela
@@ -283,6 +338,10 @@
 - id: sela-heer-we-kijken-omhoog
   titel: Heer, we kijken omhoog
   artiest: Sela
+- id: sela-heer-we-kijken-omhoog-hemelvaart
+  titel: Heer, we kijken omhoog (Hemelvaart)
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-heilige-grond
   titel: Heilige grond
   artiest: Sela
@@ -292,6 +351,10 @@
 - id: sela-het-mooiste-lied
   titel: Het mooiste lied
   artiest: Sela
+- id: sela-het-nieuwe-leven
+  titel: Het nieuwe leven
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-het-woord-van-god
   titel: Het Woord van God
   artiest: Sela
@@ -307,6 +370,8 @@
 - id: sela-hoe-machtig-is-uw-naam
   titel: Hoe machtig is uw naam
   artiest: Sela
+  aliassen:
+  - Heer, onze Heer, hoe machtig is uw naam op heel de aarde
 - id: sela-hoor-de-engelen-zingen-d-eer
   titel: Hoor de engelen zingen d'eer
   artiest: Sela
@@ -370,6 +435,10 @@
 - id: sela-jezus-liefde-voor-mij
   titel: Jezus liefde voor mij
   artiest: Sela
+- id: sela-jezus-blijf-heel-dicht-bij-mij
+  titel: Jezus, blijf heel dicht bij mij
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-jezus-u-bent-bij-ons
   titel: Jezus, U bent bij ons
   artiest: Sela
@@ -424,6 +493,10 @@
 - id: sela-leer-mij-o-heer-uw-lijden
   titel: Leer mij, o Heer, uw lijden
   artiest: Sela
+- id: sela-leve-de-koning
+  titel: Leve de koning
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-liefste-jezus
   titel: Liefste Jezus
   artiest: Sela
@@ -451,6 +524,10 @@
 - id: sela-maria-had-je-door
   titel: Maria, had je door
   artiest: Sela
+- id: sela-met-christus-opgestaan
+  titel: Met Christus opgestaan
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-met-een-hart-en-stem
   titel: Met een hart en stem
   artiest: Sela
@@ -619,6 +696,10 @@
 - id: sela-wat-een-grote-liefde
   titel: Wat een grote liefde
   artiest: Sela
+- id: sela-we-gedenken
+  titel: We gedenken
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-wees-bij-ons
   titel: Wees bij ons
   artiest: Sela
@@ -661,6 +742,10 @@
 - id: sela-wijs-mij-de-weg-naar-bethlehem
   titel: Wijs mij de weg naar Bethlehem
   artiest: Sela
+- id: sela-wit-als-de-sneeuw
+  titel: Wit als de sneeuw
+  artiest: Sela
+  herkomst: sela.nl
 - id: sela-wonderlijk
   titel: Wonderlijk
   artiest: Sela

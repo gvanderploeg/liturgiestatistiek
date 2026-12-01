@@ -18,7 +18,8 @@ from .ontleding import bepaal_moment, is_kandidaatrij, is_liedrij, ontleed
 from .opslag import ALIASSEN_BESTAND, Aliassen, OngeldigeYaml
 from .publicatie import publiceer
 from .scipio import CONFIG_BESTAND, VOORBEELD_CONFIG, ScipioConfig, ScipioFout, haal_op
-from .verwerking import Omgeving, verwerk
+from .aanvullen import vul_aan
+from .verwerking import Omgeving, gezongen_liederen, verwerk
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -40,6 +41,8 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("publiceer", help="bouw site/data/dataset.json en de CSV uit data/")
 
+    sub.add_parser("vul-catalogus", help="vul de catalogus aan uit import/kerkliedwiki (herhaalbaar; bestaande liederen blijven staan)")
+
     p_kw = sub.add_parser("importeer-kerkliedwiki", help="haal de inhoudsopgaven van de bundels op van kerkliedwiki.nl (en sela.nl) naar import/kerkliedwiki/")
     p_kw.add_argument("bundels", nargs="*", help="alleen deze bundelcodes (standaard: alle)")
     p_kw.add_argument("--vers", action="store_true", help="haal de pagina's opnieuw op in plaats van de bewaarde HTML in .tmp/kerkliedwiki-ruw/ te hergebruiken")
@@ -59,6 +62,13 @@ def main(argv: list[str] | None = None) -> int:
 
 
 def _voer_uit(args, omgeving: Omgeving) -> int:
+    if args.commando == "vul-catalogus":
+        catalogus = Catalogus.laad(omgeving.data)
+        verslag = vul_aan(catalogus, omgeving.project / "import" / "kerkliedwiki")
+        catalogus.schrijf()
+        print(verslag.tekst())
+        return 0
+
     if args.commando == "importeer-kerkliedwiki":
         logging.basicConfig(level=logging.INFO, format="%(message)s", stream=sys.stderr)
         ruw = omgeving.project / ".tmp" / "kerkliedwiki-ruw"
@@ -117,7 +127,7 @@ def _haal_op(omgeving: Omgeving, vanaf, dagen: int | None = None) -> int:
 def _toon(pdf: Path, omgeving: Omgeving, alles: bool) -> int:
     catalogus = Catalogus.laad(omgeving.data)
     aliassen = Aliassen.laad(omgeving.data / ALIASSEN_BESTAND)
-    index = Zoekindex(catalogus)
+    index = Zoekindex(catalogus, gezongen_liederen(omgeving.data / "diensten"))
     liturgie = lees_liturgie(pdf)
     print(f"bestand:        {liturgie.bestand}")
     print(f"datum:          {liturgie.datum_tekst}")

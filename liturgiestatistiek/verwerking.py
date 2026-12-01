@@ -43,6 +43,7 @@ from .opslag import (
     laad_kenmerken,
     laad_wachtrij,
     lees_dienst,
+    lees_yaml,
     schrijf_aanvullingen,
     schrijf_dienst,
     schrijf_dienst_dict,
@@ -130,7 +131,7 @@ def verwerk(omgeving: Omgeving, accepteer_referenties: bool = False, opnieuw: se
         aliassen.schrijf(omgeving.data / ALIASSEN_BESTAND)
         schrijf_aanvullingen(omgeving.data / AANVULLINGEN_BESTAND, aanvullingen)
 
-    index = Zoekindex(catalogus)
+    index = Zoekindex(catalogus, gezongen_liederen(diensten_map))
     open_items = [i for i in oude_wachtrij if id(i) not in toegepast]
     open_items = _herbeoordeel(open_items, catalogus, aliassen, aanvullingen, index, diensten_map, verslag)
 
@@ -165,6 +166,16 @@ def verwerk(omgeving: Omgeving, accepteer_referenties: bool = False, opnieuw: se
     schrijf_wachtrij(omgeving.wachtrij, wachtrij)
     verslag.wachtrij = len(wachtrij)
     return verslag
+
+
+def gezongen_liederen(diensten_map: Path) -> set[str]:
+    """Alle lied-id's die in minstens een dienst-bestand voorkomen."""
+    ids: set[str] = set()
+    for pad in diensten_map.glob("*.yaml"):
+        for v in (lees_yaml(pad) or {}).get("liederen") or []:
+            if v.get("lied"):
+                ids.add(v["lied"])
+    return ids
 
 
 def vingerafdruk_van(paden: list[Path]) -> str:
@@ -284,7 +295,7 @@ def _ander_lied(ontl, gekoppeld: str | None, index: Zoekindex) -> str | None:
     """Een ander catalogus-lied waarvan de titel vrijwel letterlijk in dezelfde cel staat,
     terwijl die titel niet ook bij het gekoppelde lied past."""
     for titel in ontl.titels:
-        kandidaten = index.zoek(titel, None, limiet=3)
+        kandidaten = [k for k in index.zoek(titel, None, limiet=3) if k.lied == gekoppeld or index.mag_automatisch(k.lied)]
         if any(k.lied == gekoppeld and k.score >= DREMPEL_AUTOMATISCH for k in kandidaten):
             continue
         if kandidaten and kandidaten[0].score >= DREMPEL_ZEKER and kandidaten[0].lied != gekoppeld:
@@ -347,7 +358,8 @@ def _pas_besluiten_toe(wachtrij: list[WachtrijItem], catalogus: Catalogus, alias
 def _herbeoordeel(items: list[WachtrijItem], catalogus: Catalogus, aliassen: Aliassen, aanvullingen: list[Aanvulling], index: Zoekindex, diensten_map: Path, verslag: Verslag) -> list[WachtrijItem]:
     """Bekijkt open wachtrij-items opnieuw tegen de huidige aliassen en catalogus. Wat nu
     wel herkend wordt, komt in de dienst te staan en verdwijnt uit de wachtrij. Zo krijgt
-    een besluit over een regel ook effect op oudere diensten met dezelfde regel."""
+    een besluit over een regel ook effect op oudere diensten met dezelfde regel. Een
+    liedregel die open blijft, krijgt de reden, kandidaten en het voorstel van nu."""
     blijvend = []
     for item in items:
         if item.heeft_besluit:
@@ -362,6 +374,8 @@ def _herbeoordeel(items: list[WachtrijItem], catalogus: Catalogus, aliassen: Ali
                 _vul_plek(diensten_map, item.dienst, item.sleutel, item.ruw, k.lied, k.herkenning)
                 verslag.open_ingevuld += 1
                 continue
+            item.reden, item.kandidaten = k.reden, k.kandidaten
+            item.voorstel = _ververs_voorstel(item.voorstel, k.voorstel)
         elif item.soort == "bijzonderheden":
             if item.sleutel in aliassen.bijzonderheden:
                 _zet_kenmerken(diensten_map, item.dienst, aliassen.bijzonderheden[item.sleutel])
@@ -527,6 +541,10 @@ def _lied_uit_besluit(item: WachtrijItem, catalogus: Catalogus) -> str:
         if item.lied not in catalogus.liederen:
             raise ValueError(f"lied {item.lied} bestaat niet in de catalogus")
         return item.lied
+    if item.accepteer and item.voorstel.get("lied") and "nieuw" not in item.voorstel:
+        if item.voorstel["lied"] not in catalogus.liederen:
+            raise ValueError(f"voorgesteld lied {item.voorstel['lied']} bestaat niet")
+        return item.voorstel["lied"]
     nieuw = item.voorstel.get("nieuw")
     if not (item.accepteer and nieuw):
         raise ValueError("geen lied en geen te accepteren voorstel")
@@ -559,4 +577,13 @@ def _behoud_bewerkingen(oud: list[WachtrijItem], nieuw: list[WachtrijItem]) -> N
     for item in nieuw:
         vorige = per_sleutel.get((item.dienst, item.soort, normaliseer(item.ruw)))
         if vorige and vorige.voorstel:
-            item.voorstel = vorige.voorstel
+            item.voorstel = _ververs_voorstel(vorige.voorstel, item.voorstel)
+
+
+def _ververs_voorstel(oud: dict, nieuw: dict) -> dict:
+    """Een voorstel voor een nieuw lied kan door de beheerder zijn aangepast (id, titel,
+    artiest) en blijft dan staan zolang er opnieuw een nieuw lied wordt voorgesteld.
+    Wijst de catalogus inmiddels een bestaand lied aan, dan wint dat voorstel."""
+    if "nieuw" in oud and "nieuw" in nieuw:
+        return oud
+    return nieuw

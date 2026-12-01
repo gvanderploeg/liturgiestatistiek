@@ -3,56 +3,67 @@
   referenties:
   - bundel: opw
     nummer: '1'
+  kerkliedwiki: Hij's de Koning van mijn hart
 - id: opw-2
   titel: O, hoe wonderbaar is Jezus' bloed
   referenties:
   - bundel: opw
     nummer: '2'
+  kerkliedwiki: O, hoe wonderbaar is Jezus' bloed
 - id: opw-3
   titel: Wees blij in de Heer en zing verheugd
   referenties:
   - bundel: opw
     nummer: '3'
+  kerkliedwiki: Wees blij in de Heer en zing verheugd
 - id: opw-4
   titel: Zijn naam is wonderbaar
   referenties:
   - bundel: opw
     nummer: '4'
+  kerkliedwiki: Zijn naam is wonderbaar
 - id: opw-5
   titel: Halleluja (Jerry Sinclair)
   referenties:
   - bundel: opw
     nummer: '5'
+  kerkliedwiki: Halleluja (Jerry Sinclair)
 - id: opw-6
   titel: Hij is Heer, Hij is Heer
   referenties:
   - bundel: opw
     nummer: '6'
+  kerkliedwiki: Hij is Heer, Hij is Heer
 - id: opw-7
   titel: Heer, God, U loven wij
   referenties:
   - bundel: opw
     nummer: '7'
+  kerkliedwiki: Heer, God, U loven wij
 - id: opw-8
   titel: Door de heilige Geest zijn wij één
   referenties:
   - bundel: opw
     nummer: '8'
+  kerkliedwiki: Door de heilige Geest zijn wij één
 - id: opw-9
   titel: Wat ik nodig heb
   referenties:
   - bundel: opw
     nummer: '9'
+  kerkliedwiki: Wat ik nodig heb
 - id: opw-10
   titel: Laat mijn leven zijn
   referenties:
   - bundel: opw
     nummer: '10'
+  kerkliedwiki: Laat mijn leven zijn
 - id: opw-11
   titel: Er is een Heer
   referenties:
   - bundel: opw
     nummer: '11'
+  kerkliedwiki: Er is een Heer
   aliassen:
   - Jezus sprak hier op aard
 - id: opw-12
@@ -60,546 +71,655 @@
   referenties:
   - bundel: opw
     nummer: '12'
+  kerkliedwiki: All over the world
 - id: opw-13
   titel: Jezus, Hij is Koning
   referenties:
   - bundel: opw
     nummer: '13'
+  kerkliedwiki: Jezus, Hij is Koning
 - id: opw-14
   titel: De vreugde des Heren is mijn kracht
   referenties:
   - bundel: opw
     nummer: '14'
+  kerkliedwiki: De vreugde des Heren is mijn kracht
 - id: opw-15
   titel: Jesus' love is very wonderful
   referenties:
   - bundel: opw
     nummer: '15'
+  kerkliedwiki: Jesus' love is very wonderful
 - id: opw-16
   titel: Hij is getrouw en nimmer falend
   referenties:
   - bundel: opw
     nummer: '16'
+  kerkliedwiki: Hij is getrouw en nimmer falend
 - id: opw-17
   titel: Ja, God is goed
   referenties:
   - bundel: opw
     nummer: '17'
+  kerkliedwiki: Ja, God is goed
 - id: opw-18
   titel: Zijn goedheid en genade
   referenties:
   - bundel: opw
     nummer: '18'
+  kerkliedwiki: Zijn goedheid en genade
 - id: opw-19
   titel: He brought me to His banqueting table
   referenties:
   - bundel: opw
     nummer: '19'
+  kerkliedwiki: He brought me to His banqueting table
 - id: opw-20
   titel: Niemand anders dan Jezus
   referenties:
   - bundel: opw
     nummer: '20'
+  kerkliedwiki: Niemand anders dan Jezus
 - id: opw-21
   titel: Ik dank U, dank U Jezus
   referenties:
   - bundel: opw
     nummer: '21'
+  kerkliedwiki: Ik dank U, dank U Jezus
 - id: opw-22
   titel: In de naam van Jezus, in de naam van Jezus
   referenties:
   - bundel: opw
     nummer: '22'
+  kerkliedwiki: In de naam van Jezus, in de naam van Jezus
 - id: opw-23
   titel: Ik weet, dat God de weg mij banen zal
   referenties:
   - bundel: opw
     nummer: '23'
+  kerkliedwiki: Ik weet, dat God de weg mij banen zal
 - id: opw-24
   titel: Zingt, zingt en jubelt
   referenties:
   - bundel: opw
     nummer: '24'
+  kerkliedwiki: Zingt, zingt en jubelt
 - id: opw-25
   titel: Laat ons met elkander
   referenties:
   - bundel: opw
     nummer: '25'
+  kerkliedwiki: Laat ons met elkander
 - id: opw-26
   titel: Gods weg is de beste
   referenties:
   - bundel: opw
     nummer: '26'
+  kerkliedwiki: Gods weg is de beste
 - id: opw-27
   titel: Leid mij, Heer, o machtig Heiland
   referenties:
   - bundel: opw
     nummer: '27'
+  kerkliedwiki: Leid mij, Heer, o machtig Heiland
 - id: opw-28
   titel: Als Gods Geest waarlijk in ons woont
   referenties:
   - bundel: opw
     nummer: '28'
+  kerkliedwiki: Als Gods Geest waarlijk in ons woont
 - id: opw-29
   titel: Praise the Lord
   referenties:
   - bundel: opw
     nummer: '29'
+  kerkliedwiki: Praise the Lord
 - id: opw-30
   titel: Ik heb een loflied in mijn hart
   referenties:
   - bundel: opw
     nummer: '30'
+  kerkliedwiki: Ik heb een loflied in mijn hart
 - id: opw-31
   titel: O, how I love Jesus
   referenties:
   - bundel: opw
     nummer: '31'
+  kerkliedwiki: O, how I love Jesus
 - id: opw-32
   titel: Dit is de dag die de Heer ons geeft
   referenties:
   - bundel: opw
     nummer: '32'
+  kerkliedwiki: Dit is de dag die de Heer ons geeft
 - id: opw-33
   titel: Prijst God
   referenties:
   - bundel: opw
     nummer: '33'
+  kerkliedwiki: Prijst God
 - id: opw-34
   titel: Hiney ma tov ooma nayim
   referenties:
   - bundel: opw
     nummer: '34'
+  kerkliedwiki: Hinnee matov oema najiem
 - id: opw-35
   titel: Klapt in de handen
   referenties:
   - bundel: opw
     nummer: '35'
+  kerkliedwiki: Klapt in de handen
 - id: opw-36
   titel: Roep Mij toch aan
   referenties:
   - bundel: opw
     nummer: '36'
+  kerkliedwiki: Roep Mij toch aan
 - id: opw-37
   titel: Halleluja. Hij stierf voor mij
   referenties:
   - bundel: opw
     nummer: '37'
+  kerkliedwiki: Halleluja. Hij stierf voor mij
 - id: opw-38
   titel: Halleluja (Garratt)
   referenties:
   - bundel: opw
     nummer: '38'
+  kerkliedwiki: Halleluja (Garratt)
 - id: opw-39
   titel: Heilig, heilig, Heer God almachtig
   referenties:
   - bundel: opw
     nummer: '39'
+  kerkliedwiki: Heilig, heilig, Heer God almachtig
 - id: opw-40
   titel: Zoekt eerst het koninkrijk van God
   referenties:
   - bundel: opw
     nummer: '40'
+  kerkliedwiki: Zoekt eerst het koninkrijk van God
 - id: opw-41
   titel: Love is the flag
   referenties:
   - bundel: opw
     nummer: '41'
+  kerkliedwiki: Love is the flag
 - id: opw-42
   titel: k Stel mijn vertrouwen
   referenties:
   - bundel: opw
     nummer: '42'
+  kerkliedwiki: '''k Stel mijn vertrouwen'
 - id: opw-43
   titel: In Gods overwinning
   referenties:
   - bundel: opw
     nummer: '43'
+  kerkliedwiki: In Gods overwinning
 - id: opw-44
   titel: Geprezen zij de Heer die eeuwig leeft
   referenties:
   - bundel: opw
     nummer: '44'
+  kerkliedwiki: Geprezen zij de Heer die eeuwig leeft
 - id: opw-45
   titel: Heer, 'k wil U danken, U loven en prijzen
   referenties:
   - bundel: opw
     nummer: '45'
+  kerkliedwiki: Heer, 'k wil U danken, U loven en prijzen
 - id: opw-46
   titel: Vader, ik aanbid U
   referenties:
   - bundel: opw
     nummer: '46'
+  kerkliedwiki: Vader, ik aanbid U
 - id: opw-47
   titel: Omdat Hij leeft
   referenties:
   - bundel: opw
     nummer: '47'
+  kerkliedwiki: Omdat Hij leeft
 - id: opw-48
   titel: Dank U Jezus
   referenties:
   - bundel: opw
     nummer: '48'
+  kerkliedwiki: Dank U Jezus
 - id: opw-49
   titel: Halleluja, want de Heer onze God
   referenties:
   - bundel: opw
     nummer: '49'
+  kerkliedwiki: Halleluja, want de Heer onze God
 - id: opw-50
   titel: k Wil U prijzen, o Heer
   referenties:
   - bundel: opw
     nummer: '50'
+  kerkliedwiki: '''k Wil U prijzen, o Heer'
 - id: opw-51
   titel: Dit is mijn gebod
   referenties:
   - bundel: opw
     nummer: '51'
+  kerkliedwiki: Dit is mijn gebod
 - id: opw-52
   titel: Gij zijt waardig
   referenties:
   - bundel: opw
     nummer: '52'
+  kerkliedwiki: Gij zijt waardig
 - id: opw-53
   titel: Zingt de Here een nieuw lied
   referenties:
   - bundel: opw
     nummer: '53'
+  kerkliedwiki: Zingt de Here een nieuw lied
 - id: opw-54
   titel: Looft de Here, alle gij volken
   referenties:
   - bundel: opw
     nummer: '54'
+  kerkliedwiki: Looft de HERE, alle gij volken
 - id: opw-55
   titel: Groot is de Heer en hoog te loven
   referenties:
   - bundel: opw
     nummer: '55'
+  kerkliedwiki: Groot is de Heer en hoog te loven
 - id: opw-56
   titel: Zijn naam is hoger
   referenties:
   - bundel: opw
     nummer: '56'
+  kerkliedwiki: Zijn naam is hoger
 - id: opw-57
   titel: Prijst de naam van Jezus
   referenties:
   - bundel: opw
     nummer: '57'
+  kerkliedwiki: Prijst de naam van Jezus
 - id: opw-58
   titel: Vrede zij u
   referenties:
   - bundel: opw
     nummer: '58'
+  kerkliedwiki: Vrede zij u, vrede zij u
 - id: opw-59
   titel: Mogen de woorden van mijn mond
   referenties:
   - bundel: opw
     nummer: '59'
+  kerkliedwiki: Mogen de woorden van mijn mond
 - id: opw-60
   titel: Voor uw liefde, Heer Jezus
   referenties:
   - bundel: opw
     nummer: '60'
+  kerkliedwiki: Voor uw liefde, Heer Jezus
 - id: opw-61
   titel: Prijst met ons de Heer
   referenties:
   - bundel: opw
     nummer: '61'
+  kerkliedwiki: Prijst met ons de Heer
 - id: opw-62
   titel: Gods lof wil 'k zingen
   referenties:
   - bundel: opw
     nummer: '62'
+  kerkliedwiki: Gods lof wil 'k zingen
 - id: opw-63
   titel: Prijst de Here met elkander
   referenties:
   - bundel: opw
     nummer: '63'
+  kerkliedwiki: Prijst de Here met elkander
 - id: opw-64
   titel: Beter dan 't leven
   referenties:
   - bundel: opw
     nummer: '64'
+  kerkliedwiki: Beter dan 't leven
 - id: opw-65
   titel: Loof de Here, mijn ziel
   referenties:
   - bundel: opw
     nummer: '65'
+  kerkliedwiki: Loof de Here, mijn ziel
 - id: opw-66
   titel: Komt, prijst de Heer
   referenties:
   - bundel: opw
     nummer: '66'
+  kerkliedwiki: Komt, prijst de Heer
 - id: opw-67
   titel: Het is goed, ja 't is goed
   referenties:
   - bundel: opw
     nummer: '67'
+  kerkliedwiki: Het is goed, ja 't is goed
 - id: opw-68
   titel: Zing halleluja voor de Heer
   referenties:
   - bundel: opw
     nummer: '68'
+  kerkliedwiki: Zing halleluja voor de Heer
 - id: opw-69
   titel: k Heb je lief met de liefde van de Heer
   referenties:
   - bundel: opw
     nummer: '69'
+  kerkliedwiki: '''k Heb je lief met de liefde van de Heer'
 - id: opw-70
   titel: Heer, onze God, hoe heerlijk is uw naam
   referenties:
   - bundel: opw
     nummer: '70'
+  kerkliedwiki: Heer, onze God, hoe heerlijk is uw naam
 - id: opw-71
   titel: Jezus leeft in eeuwigheid
   referenties:
   - bundel: opw
     nummer: '71'
+  kerkliedwiki: Jezus leeft in eeuwigheid
 - id: opw-72
   titel: Vanwaar de zon opgaat
   referenties:
   - bundel: opw
     nummer: '72'
+  kerkliedwiki: Vanwaar de zon opgaat
 - id: opw-73
   titel: Wat een plezier heeft het meisje
   referenties:
   - bundel: opw
     nummer: '73'
+  kerkliedwiki: Wat een plezier heeft het meisje
 - id: opw-74
   titel: Heer, we zijn hier saamgekomen
   referenties:
   - bundel: opw
     nummer: '74'
+  kerkliedwiki: Heer, we zijn hier saamgekomen
 - id: opw-75
   titel: Wie lof offert, eert Mij
   referenties:
   - bundel: opw
     nummer: '75'
+  kerkliedwiki: Wie lof offert, eert Mij
 - id: opw-76
   titel: Maar Gij, Heer, zijt een schild dat mij dekt
   referenties:
   - bundel: opw
     nummer: '76'
+  kerkliedwiki: Maar Gij, Heer, zijt een schild dat mij dekt
 - id: opw-77
   titel: Wij zijn allen hier bijeen in Jezus' naam
   referenties:
   - bundel: opw
     nummer: '77'
+  kerkliedwiki: Wij zijn allen hier bijeen in Jezus' naam
 - id: opw-78
   titel: Halleluja, looft God in zijn heiligdom
   referenties:
   - bundel: opw
     nummer: '78'
+  kerkliedwiki: Halleluja, looft God in zijn heiligdom
 - id: opw-79
   titel: Tot U, o Heer, hef ik op mijn ziele
   referenties:
   - bundel: opw
     nummer: '79'
+  kerkliedwiki: Tot U, o Heer, hef ik op mijn ziele
 - id: opw-80
   titel: Ik zal opgaan naar Gods huis
   referenties:
   - bundel: opw
     nummer: '80'
+  kerkliedwiki: Ik zal opgaan naar Gods huis
 - id: opw-81
   titel: Waardig, waardig, waardig
   referenties:
   - bundel: opw
     nummer: '81'
+  kerkliedwiki: Waardig, waardig, waardig
 - id: opw-82
   titel: Komt, laat ons zingen vandaag
   referenties:
   - bundel: opw
     nummer: '82'
+  kerkliedwiki: Komt, laat ons zingen vandaag
 - id: opw-83
   titel: Hij, die gelooft
   referenties:
   - bundel: opw
     nummer: '83'
+  kerkliedwiki: Hij, die gelooft
 - id: opw-84
   titel: Hij wordt mij liever ied're dag
   referenties:
   - bundel: opw
     nummer: '84'
+  kerkliedwiki: Hij wordt mij liever ied're dag
 - id: opw-85
   titel: Eenmaal zullen wij de Koning zien
   referenties:
   - bundel: opw
     nummer: '85'
+  kerkliedwiki: Eenmaal zullen wij de Koning zien
 - id: opw-86
   titel: Zing en speel tot eer van Hem
   referenties:
   - bundel: opw
     nummer: '86'
+  kerkliedwiki: Zing en speel tot eer van Hem
 - id: opw-87
   titel: Alle kind'ren mogen komen
   referenties:
   - bundel: opw
     nummer: '87'
+  kerkliedwiki: Alle kind'ren mogen komen
 - id: opw-88
   titel: Een rivier vol van vrede
   referenties:
   - bundel: opw
     nummer: '88'
+  kerkliedwiki: Een rivier vol van vrede
 - id: opw-89
   titel: Als ik mij herinner wat Hij deed voor mij
   referenties:
   - bundel: opw
     nummer: '89'
+  kerkliedwiki: Als ik mij herinner wat Hij deed voor mij
 - id: opw-90
   titel: Daarginds ver in de hemel
   referenties:
   - bundel: opw
     nummer: '90'
+  kerkliedwiki: Daarginds ver in de hemel
 - id: opw-91
   titel: Jezus houdt van alle kleine kinderen
   referenties:
   - bundel: opw
     nummer: '91'
+  kerkliedwiki: Jezus houdt van alle kleine kinderen
 - id: opw-92
   titel: Geef mij olie in mijn lamp
   referenties:
   - bundel: opw
     nummer: '92'
+  kerkliedwiki: Geef mij olie in mijn lamp
 - id: opw-93
   titel: Jezus overwon de dood
   referenties:
   - bundel: opw
     nummer: '93'
+  kerkliedwiki: Jezus overwon de dood
 - id: opw-94
   titel: Heel mijn leven wil ik wijden
   referenties:
   - bundel: opw
     nummer: '94'
+  kerkliedwiki: Heel mijn leven wil ik wijden
 - id: opw-95
   titel: Als j' een echte christen bent
   referenties:
   - bundel: opw
     nummer: '95'
+  kerkliedwiki: Als j' een echte christen bent
 - id: opw-96
   titel: Ik vouw mijn handen, Heer
   referenties:
   - bundel: opw
     nummer: '96'
+  kerkliedwiki: Ik vouw mijn handen, Heer
 - id: opw-97
   titel: De vensters des hemels zijn open
   referenties:
   - bundel: opw
     nummer: '97'
+  kerkliedwiki: De vensters des hemels zijn open
 - id: opw-98
   titel: Eens was ik onverschillig
   referenties:
   - bundel: opw
     nummer: '98'
+  kerkliedwiki: Eens was ik onverschillig
 - id: opw-99
   titel: Volgen wil ik U, o trouwe Heer
   referenties:
   - bundel: opw
     nummer: '99'
+  kerkliedwiki: Volgen wil ik U, o trouwe Heer
 - id: opw-100
   titel: Hohohohosanna
   referenties:
   - bundel: opw
     nummer: '100'
+  kerkliedwiki: Hohohohosanna
 - id: opw-101
   titel: Ik ben zo blij, dat 'k een kind
   referenties:
   - bundel: opw
     nummer: '101'
+  kerkliedwiki: Ik ben zo blij, dat 'k een kind
 - id: opw-102
   titel: Amen, prijs de Heer
   referenties:
   - bundel: opw
     nummer: '102'
+  kerkliedwiki: Amen, prijs de Heer
 - id: opw-103
   titel: David met zijn slinger
   referenties:
   - bundel: opw
     nummer: '103'
+  kerkliedwiki: David met zijn slinger
 - id: opw-104
   titel: Weet je wel, o christen
   referenties:
   - bundel: opw
     nummer: '104'
+  kerkliedwiki: Weet je wel, o christen
 - id: opw-105
   titel: Alles wat ik heb
   referenties:
   - bundel: opw
     nummer: '105'
+  kerkliedwiki: Alles wat ik heb
 - id: opw-106
   titel: Gezegend Hij, die komt
   referenties:
   - bundel: opw
     nummer: '106'
+  kerkliedwiki: Gezegend Hij, die komt
 - id: opw-107
   titel: Kind'ren van Jezus
   referenties:
   - bundel: opw
     nummer: '107'
+  kerkliedwiki: Kind'ren van Jezus
 - id: opw-108
   titel: Prijst Hem, prijst Hem. Prijst Hem in de morgen
   referenties:
   - bundel: opw
     nummer: '108'
+  kerkliedwiki: Prijst Hem, prijst Hem. Prijst Hem in de morgen
 - id: opw-109
   titel: Wij zingen van Jezus
   referenties:
   - bundel: opw
     nummer: '109'
+  kerkliedwiki: Wij zingen van Jezus
 - id: opw-110
   titel: Jezus roept mij, ik zal volgen
   referenties:
   - bundel: opw
     nummer: '110'
+  kerkliedwiki: Jezus roept mij, ik zal volgen
 - id: opw-111
   titel: U houdt uw hand, grote God op deez' aard
   referenties:
   - bundel: opw
     nummer: '111'
+  kerkliedwiki: U houdt uw hand, grote God op deez' aard
 - id: opw-112
   titel: k Ben zo gelukkig
   referenties:
   - bundel: opw
     nummer: '112'
+  kerkliedwiki: '''k Ben zo gelukkig'
 - id: opw-113
   titel: Al moet ik door het druk verkeer
   referenties:
   - bundel: opw
     nummer: '113'
+  kerkliedwiki: Al moet ik door het druk verkeer
 - id: opw-114
   titel: Looft de Heer, want Hij is goed, trouw
   referenties:
   - bundel: opw
     nummer: '114'
+  kerkliedwiki: Looft de Heer, want Hij is goed, trouw
 - id: opw-115
   titel: Heilig, heilig, heilig is de Heer onze God
   referenties:
   - bundel: opw
     nummer: '115'
+  kerkliedwiki: Heilig, heilig, heilig is de Heer onze God
 - id: opw-116
   titel: Jezus, naam boven alle naam
   referenties:
   - bundel: opw
     nummer: '116'
+  kerkliedwiki: Jezus, naam boven alle naam
 - id: opw-117
   titel: In het midden der gemeente
   referenties:
   - bundel: opw
     nummer: '117'
+  kerkliedwiki: In het midden der gemeente
 - id: opw-118
   titel: Vader, maak ons één
   referenties:
   - bundel: opw
     nummer: '118'
+  kerkliedwiki: Vader, maak ons één
 - id: opw-119
   titel: Ik zal U loven, Here
   referenties:
   - bundel: opw
     nummer: '119'
+  kerkliedwiki: Ik zal U loven, Here
 - id: opw-120
   titel: Ik verhoog U
   referenties:
   - bundel: opw
     nummer: '120'
+  kerkliedwiki: Ik verhoog U
   aliassen:
   - Want U, o Heer, bent God, de Allerhoogste
 - id: opw-121
@@ -607,21 +727,25 @@
   referenties:
   - bundel: opw
     nummer: '121'
+  kerkliedwiki: De Here is mijn herder
 - id: opw-122
   titel: Ik vermag alle dingen
   referenties:
   - bundel: opw
     nummer: '122'
+  kerkliedwiki: Ik vermag alle dingen
 - id: opw-123
   titel: Groot is uw trouw
   referenties:
   - bundel: opw
     nummer: '123'
+  kerkliedwiki: Groot is uw trouw
 - id: opw-124
   titel: Ik bouw op U
   referenties:
   - bundel: opw
     nummer: '124'
+  kerkliedwiki: Ik bouw op U
 - id: opw-125
   titel: Heer, ik kom tot U, hoor naar mijn gebed
   referenties:
@@ -629,56 +753,68 @@
     nummer: '125'
   - bundel: elb
     nummer: '302'
+  kerkliedwiki: Heer, ik kom tot U, hoor naar mijn gebed
+  rubriek: Verootmoediging
 - id: opw-126
   titel: Jezus vol liefde
   referenties:
   - bundel: opw
     nummer: '126'
+  kerkliedwiki: Jezus vol liefde
 - id: opw-127
   titel: Wij eren en aanbidden U
   referenties:
   - bundel: opw
     nummer: '127'
+  kerkliedwiki: Wij eren en aanbidden U
 - id: opw-128
   titel: In my life
   referenties:
   - bundel: opw
     nummer: '128'
+  kerkliedwiki: In my life
 - id: opw-129
   titel: Ruach
   referenties:
   - bundel: opw
     nummer: '129'
+  kerkliedwiki: Ruach
 - id: opw-130
   titel: Wij prijzen U als Here
   referenties:
   - bundel: opw
     nummer: '130'
+  kerkliedwiki: Wij prijzen U als Here
 - id: opw-131
   titel: U komt de eer en glorie toe
   referenties:
   - bundel: opw
     nummer: '131'
+  kerkliedwiki: U komt de eer en glorie toe
 - id: opw-132
   titel: Verhoogt de Here, onze God
   referenties:
   - bundel: opw
     nummer: '132'
+  kerkliedwiki: Verhoogt de Here, onze God
 - id: opw-133
   titel: Hoe lieflijk is uw woning
   referenties:
   - bundel: opw
     nummer: '133'
+  kerkliedwiki: Hoe lieflijk is uw woning
 - id: opw-134
   titel: De Heer is mijn licht, mijn burcht en mijn redder
   referenties:
   - bundel: opw
     nummer: '134'
+  kerkliedwiki: De Heer is mijn licht, mijn burcht en mijn redder
 - id: opw-135
   titel: Halleluja, halleluja, Hij regeert
   referenties:
   - bundel: opw
     nummer: '135'
+  kerkliedwiki: Halleluja, halleluja, Hij regeert
 - id: opw-136
   titel: Abba, Vader, U alleen
   referenties:
@@ -686,361 +822,434 @@
     nummer: '136'
   - bundel: nlb
     nummer: '886'
+  kerkliedwiki: Abba, Vader, U alleen
+  rubriek: Bidden
 - id: opw-137
   titel: King of kings and Lord of lords
   referenties:
   - bundel: opw
     nummer: '137'
+  kerkliedwiki: King of kings and Lord of lords
 - id: opw-138
   titel: Kom maar, wees blij en verheugd
   referenties:
   - bundel: opw
     nummer: '138'
+  kerkliedwiki: Kom maar, wees blij en verheugd
 - id: opw-139
   titel: In moments like these
   referenties:
   - bundel: opw
     nummer: '139'
+  kerkliedwiki: In moments like these
 - id: opw-140
   titel: Hemelse Vader, wat een liefde bent U
   referenties:
   - bundel: opw
     nummer: '140'
+  kerkliedwiki: Hemelse Vader, wat een liefde bent U
 - id: opw-141
   titel: Hij is de Zoon van God
   referenties:
   - bundel: opw
     nummer: '141'
+  kerkliedwiki: Hij is de Zoon van God
 - id: opw-142
   titel: k Vertrouw op U
   referenties:
   - bundel: opw
     nummer: '142'
+  kerkliedwiki: '''k Vertrouw op U'
 - id: opw-143
   titel: De Heer, uw God, in uw midden
   referenties:
   - bundel: opw
     nummer: '143'
+  kerkliedwiki: De Heer, uw God, in uw midden
 - id: opw-144
   titel: Want uit Hem en door Hem
   referenties:
   - bundel: opw
     nummer: '144'
+  kerkliedwiki: Want uit Hem en door Hem
 - id: opw-145
   titel: U zal ik loven, Heer
   referenties:
   - bundel: opw
     nummer: '145'
+  kerkliedwiki: U zal ik loven, Heer
 - id: opw-146
   titel: Immanuël, Immanuël
   referenties:
   - bundel: opw
     nummer: '146'
+  kerkliedwiki: Immanuël, Immanuël
 - id: opw-147
   titel: Father, we love You
   referenties:
   - bundel: opw
     nummer: '147'
+  kerkliedwiki: Father, we love You
 - id: opw-148
   titel: Gods volk wordt uitgeleid
   referenties:
   - bundel: opw
     nummer: '148'
+  kerkliedwiki: Gods volk wordt uitgeleid
 - id: opw-149
   titel: Heer, U riep mij
   referenties:
   - bundel: opw
     nummer: '149'
+  kerkliedwiki: Heer, U riep mij
 - id: opw-150
   titel: Ik hou van U
   referenties:
   - bundel: opw
     nummer: '150'
+  kerkliedwiki: Ik hou van U
 - id: opw-151
   titel: Laat ons juichen
   referenties:
   - bundel: opw
     nummer: '151'
+  kerkliedwiki: Laat ons juichen
 - id: opw-152
   titel: O komt, prijst de Heer
   referenties:
   - bundel: opw
     nummer: '152'
+  kerkliedwiki: O komt, prijst de Heer
 - id: opw-153
   titel: Prijst de Heer, want de Heer is goed
   referenties:
   - bundel: opw
     nummer: '153'
+  kerkliedwiki: Prijst de Heer, want de Heer is goed
 - id: opw-154
   titel: Weest stil en weet
   referenties:
   - bundel: opw
     nummer: '154'
+  kerkliedwiki: Weest stil en weet
 - id: opw-155
   titel: Hij is de Almachtige
   referenties:
   - bundel: opw
     nummer: '155'
+  kerkliedwiki: Hij is de Almachtige
 - id: opw-156
   titel: Ik wil zingen van mijn Heer
   referenties:
   - bundel: opw
     nummer: '156'
+  kerkliedwiki: Ik wil zingen van mijn Heer
 - id: opw-157
   titel: Ik verblijd mij zeer in de Heer
   referenties:
   - bundel: opw
     nummer: '157'
+  kerkliedwiki: Ik verblijd mij zeer in de Heer
 - id: opw-158
   titel: Gij zijt mijn God
   referenties:
   - bundel: opw
     nummer: '158'
+  kerkliedwiki: Gij zijt mijn God
 - id: opw-159
   titel: Here der heren
   referenties:
   - bundel: opw
     nummer: '159'
+  kerkliedwiki: Here der heren
 - id: opw-160
   titel: Don't build your house
   referenties:
   - bundel: opw
     nummer: '160'
+  kerkliedwiki: Don't build your house
 - id: opw-161
   titel: Heer, geef mij ook uw waterbronnen
   referenties:
   - bundel: opw
     nummer: '161'
+  kerkliedwiki: Heer, geef mij ook uw waterbronnen
 - id: opw-162
   titel: k Zal U loven, o Heer
   referenties:
   - bundel: opw
     nummer: '162'
+  kerkliedwiki: '''k Zal U loven, o Heer'
 - id: opw-163
   titel: O, Heer, U bent groot en almachtig
   referenties:
   - bundel: opw
     nummer: '163'
+  kerkliedwiki: O, Heer, U bent groot en almachtig
 - id: opw-164
   titel: O, komt, aanbidt
   referenties:
   - bundel: opw
     nummer: '164'
+  kerkliedwiki: O, komt, aanbidt
 - id: opw-165
   titel: Omdat we in U geloven
   referenties:
   - bundel: opw
     nummer: '165'
+  kerkliedwiki: Omdat we in U geloven
 - id: opw-166
   titel: U bent de grote Koning
   referenties:
   - bundel: opw
     nummer: '166'
+  kerkliedwiki: U bent de grote Koning
 - id: opw-167
   titel: Samen in de naam van Jezus
   referenties:
   - bundel: opw
     nummer: '167'
+  kerkliedwiki: Samen in de naam van Jezus
 - id: opw-168
   titel: Wij zien Jezus nu gekroond
   referenties:
   - bundel: opw
     nummer: '168'
+  kerkliedwiki: Wij zien Jezus nu gekroond
 - id: opw-169
   titel: Ik leef omdat mijn Heer is verrezen
   referenties:
   - bundel: opw
     nummer: '169'
+  kerkliedwiki: Ik leef omdat mijn Heer is verrezen
 - id: opw-170
   titel: Jezus, Jezus, uw liefde raakte mij aan
   referenties:
   - bundel: opw
     nummer: '170'
+  kerkliedwiki: Jezus, Jezus, uw liefde raakte mij aan
 - id: opw-171
   titel: Door mijn God zal 'k strijdend
   referenties:
   - bundel: opw
     nummer: '171'
+  kerkliedwiki: Door mijn God zal 'k strijdend
 - id: opw-172
   titel: Heer, ik verheug m'in U en ik juich
   referenties:
   - bundel: opw
     nummer: '172'
+  kerkliedwiki: Heer, ik verheug m'in U en ik juich
 - id: opw-173
   titel: Heilig is de Heer
   referenties:
   - bundel: opw
     nummer: '173'
+  kerkliedwiki: Heilig is de Heer
 - id: opw-174
   titel: Juicht, want Jezus is Heer
   referenties:
   - bundel: opw
     nummer: '174'
+  kerkliedwiki: Juicht, want Jezus is Heer
 - id: opw-175
   titel: In de stilte van mijn hart
   referenties:
   - bundel: opw
     nummer: '175'
+  kerkliedwiki: In de stilte van mijn hart
 - id: opw-176
   titel: U bent mijn schuilplaats Heer
   referenties:
   - bundel: opw
     nummer: '176'
+  kerkliedwiki: U bent mijn schuilplaats Heer
 - id: opw-177
   titel: Bedenk al wat waar is
   referenties:
   - bundel: opw
     nummer: '177'
+  kerkliedwiki: Bedenk al wat waar is
 - id: opw-178
   titel: Waardig, o waardig bent U, Heer
   referenties:
   - bundel: opw
     nummer: '178'
+  kerkliedwiki: Waardig, o waardig bent U, Heer
 - id: opw-179
   titel: k Hef mijn roep tot U, o Heer
   referenties:
   - bundel: opw
     nummer: '179'
+  kerkliedwiki: '''k Hef mijn roep tot U, o Heer'
 - id: opw-180
   titel: Bron van licht en leven
   referenties:
   - bundel: opw
     nummer: '180'
+  kerkliedwiki: Bron van licht en leven
 - id: opw-181
   titel: Majesteit
   referenties:
   - bundel: opw
     nummer: '181'
+  kerkliedwiki: Majesteit
 - id: opw-182
   titel: O, Heer, U bent mijn God
   referenties:
   - bundel: opw
     nummer: '182'
+  kerkliedwiki: O, Heer, U bent mijn God
 - id: opw-183
   titel: U mag ik kennen o Heer
   referenties:
   - bundel: opw
     nummer: '183'
+  kerkliedwiki: U mag ik kennen o Heer
 - id: opw-184
   titel: Wie op de Heer vertrouwen
   referenties:
   - bundel: opw
     nummer: '184'
+  kerkliedwiki: Wie op de Heer vertrouwen
 - id: opw-185
   titel: Jezus is de Heer, Koning voor altijd
   referenties:
   - bundel: opw
     nummer: '185'
+  kerkliedwiki: Jezus is de Heer, Koning voor altijd
 - id: opw-186
   titel: Hoe lieflijk op de bergen
   referenties:
   - bundel: opw
     nummer: '186'
+  kerkliedwiki: Hoe lieflijk op de bergen
 - id: opw-187
   titel: Open mijn ogen, 'k wil Jezus, mijn Heer zien
   referenties:
   - bundel: opw
     nummer: '187'
+  kerkliedwiki: Open mijn ogen, 'k wil Jezus, mijn Heer zien
 - id: opw-188
   titel: Laat de heerlijkheid des Heren
   referenties:
   - bundel: opw
     nummer: '188'
+  kerkliedwiki: Laat de heerlijkheid des Heren
 - id: opw-189
   titel: Zegen ons Heer
   referenties:
   - bundel: opw
     nummer: '189'
+  kerkliedwiki: Zegen ons Heer
 - id: opw-190
   titel: Waarlijk, mijn ziel
   referenties:
   - bundel: opw
     nummer: '190'
+  kerkliedwiki: Waarlijk, mijn ziel
 - id: opw-191
   titel: Kom en prijs de Here, onze God
   referenties:
   - bundel: opw
     nummer: '191'
+  kerkliedwiki: Kom en prijs de Here, onze God
 - id: opw-192
   titel: Ik kom in uw heiligdom binnen
   referenties:
   - bundel: opw
     nummer: '192'
+  kerkliedwiki: Ik kom in uw heiligdom binnen
 - id: opw-193
   titel: Toon ons uw macht, o God
   referenties:
   - bundel: opw
     nummer: '193'
+  kerkliedwiki: Toon ons uw macht, o God
 - id: opw-194
   titel: U maakt ons één
   referenties:
   - bundel: opw
     nummer: '194'
+  kerkliedwiki: U maakt ons één
 - id: opw-195
   titel: U, o Heer, bent een schild
   referenties:
   - bundel: opw
     nummer: '195'
+  kerkliedwiki: U, o Heer, bent een schild
 - id: opw-196
   titel: Zing een lied tot de Heer
   referenties:
   - bundel: opw
     nummer: '196'
+  kerkliedwiki: Zing een lied tot de Heer
 - id: opw-197
   titel: Heer, U bent wonderschoon
   referenties:
   - bundel: opw
     nummer: '197'
+  kerkliedwiki: Heer, U bent wonderschoon
 - id: opw-198
   titel: Laat ons loflied voor U zijn als reukwerk
   referenties:
   - bundel: opw
     nummer: '198'
+  kerkliedwiki: Laat ons loflied voor U zijn als reukwerk
 - id: opw-199
   titel: Eer aan het Lam
   referenties:
   - bundel: opw
     nummer: '199'
+  kerkliedwiki: Eer aan het Lam
 - id: opw-200
   titel: Geloofd zijt Gij, o Heer
   referenties:
   - bundel: opw
     nummer: '200'
+  kerkliedwiki: Geloofd zijt Gij, o Heer
 - id: opw-201
   titel: Wij danken U, Heer God almachtig
   referenties:
   - bundel: opw
     nummer: '201'
+  kerkliedwiki: Wij danken U, Heer God almachtig
 - id: opw-202
   titel: De Heer leert hoe ik strijden moet
   referenties:
   - bundel: opw
     nummer: '202'
+  kerkliedwiki: De Heer leert hoe ik strijden moet
 - id: opw-203
   titel: Ik wil U prijzen Heer
   referenties:
   - bundel: opw
     nummer: '203'
+  kerkliedwiki: Ik wil U prijzen Heer
 - id: opw-204
   titel: Maak mij zoals U, Heer
   referenties:
   - bundel: opw
     nummer: '204'
+  kerkliedwiki: Maak mij zoals U, Heer
 - id: opw-205
   titel: U Heer, bent wonderschoon
   referenties:
   - bundel: opw
     nummer: '205'
+  kerkliedwiki: U Heer, bent wonderschoon
 - id: opw-206
   titel: Dank U Jezus, dank U Jezus
   referenties:
   - bundel: opw
     nummer: '206'
+  kerkliedwiki: Dank U Jezus, dank U Jezus
 - id: opw-207
   titel: Welzalig Hij, wiens God de Here is
   referenties:
   - bundel: opw
     nummer: '207'
+  kerkliedwiki: Welzalig Hij, wiens God de Here is
   aliassen:
   - Mijn God, ik zal U verhogen
 - id: opw-208
@@ -1048,66 +1257,79 @@
   referenties:
   - bundel: opw
     nummer: '208'
+  kerkliedwiki: En ik zag en hoorde een stem
 - id: opw-209
   titel: Zing halleluja en hef in geloof
   referenties:
   - bundel: opw
     nummer: '209'
+  kerkliedwiki: Zing halleluja en hef in geloof
 - id: opw-210
   titel: Wie is aan U gelijk
   referenties:
   - bundel: opw
     nummer: '210'
+  kerkliedwiki: Wie is aan U gelijk
 - id: opw-211
   titel: O, die zaal'ge vreugd
   referenties:
   - bundel: opw
     nummer: '211'
+  kerkliedwiki: O, die zaal'ge vreugd
 - id: opw-212
   titel: Ziet de dag is daar
   referenties:
   - bundel: opw
     nummer: '212'
+  kerkliedwiki: Ziet de dag is daar
 - id: opw-213
   titel: U zij de glorie opgestane Heer
   referenties:
   - bundel: opw
     nummer: '213'
+  kerkliedwiki: U zij de glorie opgestane Heer
 - id: opw-214
   titel: Ik wandel in het licht met Jezus
   referenties:
   - bundel: opw
     nummer: '214'
+  kerkliedwiki: Ik wandel in het licht met Jezus
 - id: opw-215
   titel: De Heer is mijn herder en geen ding
   referenties:
   - bundel: opw
     nummer: '215'
+  kerkliedwiki: De Heer is mijn herder en geen ding
 - id: opw-216
   titel: Staand' op de beloften
   referenties:
   - bundel: opw
     nummer: '216'
+  kerkliedwiki: Staand' op de beloften
 - id: opw-217
   titel: O, welk een wond're Verlosser
   referenties:
   - bundel: opw
     nummer: '217'
+  kerkliedwiki: O, welk een wond're Verlosser
 - id: opw-218
   titel: Is hier een hart, door vrees benard
   referenties:
   - bundel: opw
     nummer: '218'
+  kerkliedwiki: Is hier een hart, door vrees benard
 - id: opw-219
   titel: Juicht, aarde! Juicht alom de Heer
   referenties:
   - bundel: opw
     nummer: '219'
+  kerkliedwiki: Juicht aarde, juicht alom de HEER
 - id: opw-220
   titel: Volle verzeek'ring, Jezus is mijn!
   referenties:
   - bundel: opw
     nummer: '220'
+  kerkliedwiki: Volle verzeek'ring, Jezus is mijn!
 - id: opw-221
   titel: Prijst de Heer met blijde galmen
   referenties:
@@ -1115,146 +1337,178 @@
     nummer: '221'
   - bundel: elb
     nummer: '37'
+  kerkliedwiki: Prijs de Heer met blijde galmen
+  rubriek: Psalmen
+  aliassen:
+  - Prijs de HEER met blijde galmen
 - id: opw-222
   titel: Doorgrond mijn hart
   referenties:
   - bundel: opw
     nummer: '222'
+  kerkliedwiki: Doorgrond mijn hart
 - id: opw-223
   titel: Jezus, uw naam zij d'hoogste eer
   referenties:
   - bundel: opw
     nummer: '223'
+  kerkliedwiki: Jezus, uw naam zij d'hoogste eer
 - id: opw-224
   titel: Komt, laat ons zingen al te zaam
   referenties:
   - bundel: opw
     nummer: '224'
+  kerkliedwiki: Komt, laat ons zingen al te zaam
 - id: opw-225
   titel: Verblijdt u in Jezus, uw Heer
   referenties:
   - bundel: opw
     nummer: '225'
+  kerkliedwiki: Verblijdt u in Jezus, uw Heer
 - id: opw-226
   titel: Ik wil zingen van mijn Heiland
   referenties:
   - bundel: opw
     nummer: '226'
+  kerkliedwiki: Ik wil zingen van mijn Heiland
 - id: opw-227
   titel: O heilig Lam van God
   referenties:
   - bundel: opw
     nummer: '227'
+  kerkliedwiki: O heilig Lam van God
 - id: opw-228
   titel: Wij zijn hier bijeen in Jezus' naam
   referenties:
   - bundel: opw
     nummer: '228'
+  kerkliedwiki: Wij zijn hier bijeen in Jezus' naam
 - id: opw-229
   titel: O, geeft aan de Heer
   referenties:
   - bundel: opw
     nummer: '229'
+  kerkliedwiki: O, geeft aan de Heer
 - id: opw-230
   titel: Want Ik maak Mij een geest'lijke tempel
   referenties:
   - bundel: opw
     nummer: '230'
+  kerkliedwiki: Want Ik maak Mij een geest'lijke tempel
 - id: opw-231
   titel: Als wij zingend komen voor zijn majesteit
   referenties:
   - bundel: opw
     nummer: '231'
+  kerkliedwiki: Als wij zingend komen voor zijn majesteit
 - id: opw-232
   titel: Lof, eer, aanbidding voor U, Heer Jezus
   referenties:
   - bundel: opw
     nummer: '232'
+  kerkliedwiki: Lof, eer, aanbidding voor U, Heer Jezus
 - id: opw-233
   titel: Koning Jezus, heers
   referenties:
   - bundel: opw
     nummer: '233'
+  kerkliedwiki: Koning Jezus, heers
 - id: opw-234
   titel: Komt nu zijn poorten met dankzegging binnen
   referenties:
   - bundel: opw
     nummer: '234'
+  kerkliedwiki: Komt nu zijn poorten met dankzegging binnen
 - id: opw-235
   titel: t Is nu het uur
   referenties:
   - bundel: opw
     nummer: '235'
+  kerkliedwiki: '''t Is nu het uur'
 - id: opw-236
   titel: Heilig, heilig, heilig, Here God almachtig
   referenties:
   - bundel: opw
     nummer: '236'
+  kerkliedwiki: Heilig, heilig, heilig, Here God almachtig
 - id: opw-237
   titel: Jezus, wij verhogen U
   referenties:
   - bundel: opw
     nummer: '237'
+  kerkliedwiki: Jezus, wij verhogen U
 - id: opw-238
   titel: U bent waardig, dat wij U prijzen
   referenties:
   - bundel: opw
     nummer: '238'
+  kerkliedwiki: U bent waardig, dat wij U prijzen
 - id: opw-239
   titel: Kom, Leeuw van Juda en Gods Zoon
   referenties:
   - bundel: opw
     nummer: '239'
+  kerkliedwiki: Kom, Leeuw van Juda en Gods Zoon
 - id: opw-240
   titel: Hosanna, hosanna, de Koning komt
   referenties:
   - bundel: opw
     nummer: '240'
+  kerkliedwiki: Hosanna, hosanna, de Koning komt
 - id: opw-241
   titel: Zing tot de glorie van God
   referenties:
   - bundel: opw
     nummer: '241'
+  kerkliedwiki: Zing tot de glorie van God
 - id: opw-242
   titel: Met vreugde zal ik tot U zingen Heer
   referenties:
   - bundel: opw
     nummer: '242'
+  kerkliedwiki: Met vreugde zal ik tot U zingen Heer
 - id: opw-243
   titel: Jezus is Heer, je ziet het om je heen
   referenties:
   - bundel: opw
     nummer: '243'
+  kerkliedwiki: Jezus is Heer, je ziet het om je heen
 - id: opw-244
   titel: Welzalig de man, die niet wandelt
   referenties:
   - bundel: opw
     nummer: '244'
+  kerkliedwiki: Welzalig de man, die niet wandelt
 - id: opw-245
   titel: Hier in uw heiligdom
   referenties:
   - bundel: opw
     nummer: '245'
+  kerkliedwiki: Hier in uw heiligdom
 - id: opw-246
   titel: Koning Jezus, prijst Koning Jezus
   referenties:
   - bundel: opw
     nummer: '246'
+  kerkliedwiki: Koning Jezus, prijst Koning Jezus
 - id: opw-247
   titel: Shalom, shalom, shalom
   referenties:
   - bundel: opw
     nummer: '247'
+  kerkliedwiki: Shalom, shalom, shalom
 - id: opw-248
   titel: God is getrouw, zijn plannen falen niet
   referenties:
   - bundel: opw
     nummer: '248'
+  kerkliedwiki: God is getrouw, zijn plannen falen niet
 - id: opw-249
   titel: Heer, wat een voorrecht
   referenties:
   - bundel: opw
     nummer: '249'
+  kerkliedwiki: Heer, wat een voorrecht
   aliassen:
   - Samen werken
 - id: opw-250
@@ -1262,6 +1516,7 @@
   referenties:
   - bundel: opw
     nummer: '250'
+  kerkliedwiki: Hosanna, Zoon van David
   aliassen:
   - Zingt Gode, psalmzingt zijn naam
 - id: opw-251
@@ -1269,251 +1524,301 @@
   referenties:
   - bundel: opw
     nummer: '251'
+  kerkliedwiki: Zing een vrolijk liedje voor Immanuël
 - id: opw-252
   titel: Heer, doorgrond mijn hart
   referenties:
   - bundel: opw
     nummer: '252'
+  kerkliedwiki: Heer, doorgrond mijn hart
 - id: opw-253
   titel: Heilig, heilig, heilig Heer
   referenties:
   - bundel: opw
     nummer: '253'
+  kerkliedwiki: Heilig, heilig, heilig Heer
 - id: opw-254
   titel: Prijs nu de Heer
   referenties:
   - bundel: opw
     nummer: '254'
+  kerkliedwiki: Prijs nu de Heer
 - id: opw-255
   titel: k Wil U prijzen Heer
   referenties:
   - bundel: opw
     nummer: '255'
+  kerkliedwiki: '''k Wil U prijzen Heer'
 - id: opw-256
   titel: Jezus Christus, ik aanbid U
   referenties:
   - bundel: opw
     nummer: '256'
+  kerkliedwiki: Jezus Christus, ik aanbid U
 - id: opw-257
   titel: Uw lieflijk aangezicht
   referenties:
   - bundel: opw
     nummer: '257'
+  kerkliedwiki: Uw lieflijk aangezicht
 - id: opw-258
   titel: Blijdschap vervult mijn hart vandaag
   referenties:
   - bundel: opw
     nummer: '258'
+  kerkliedwiki: Blijdschap vervult mijn hart vandaag
 - id: opw-259
   titel: Want zijn naam is verheven
   referenties:
   - bundel: opw
     nummer: '259'
+  kerkliedwiki: Want zijn naam is verheven
 - id: opw-260
   titel: Het is volbracht
   referenties:
   - bundel: opw
     nummer: '260'
+  kerkliedwiki: Het is volbracht
 - id: opw-261
   titel: Abba Vader
   referenties:
   - bundel: opw
     nummer: '261'
+  kerkliedwiki: Abba Vader
 - id: opw-262
   titel: Sta op, o kind'ren van Israël
   referenties:
   - bundel: opw
     nummer: '262'
+  kerkliedwiki: Sta op, o kind'ren van Israël
 - id: opw-263
   titel: Er is een Verlosser
   referenties:
   - bundel: opw
     nummer: '263'
+  kerkliedwiki: Er is een Verlosser
 - id: opw-264
   titel: Waardig is het Lam, alle lof
   referenties:
   - bundel: opw
     nummer: '264'
+  kerkliedwiki: Waardig is het Lam, alle lof
 - id: opw-265
   titel: Groot is de Heer en machtig
   referenties:
   - bundel: opw
     nummer: '265'
+  kerkliedwiki: Groot is de Heer en machtig
 - id: opw-266
   titel: Heer, U leidde mij in de wildernis
   referenties:
   - bundel: opw
     nummer: '266'
+  kerkliedwiki: Heer, U leidde mij in de wildernis
 - id: opw-267
   titel: Groot is de Heer, Hij is heilig en goed
   referenties:
   - bundel: opw
     nummer: '267'
+  kerkliedwiki: Groot is de Heer, Hij is heilig en goed
 - id: opw-268
   titel: Hij kwam bij ons, heel gewoon
   referenties:
   - bundel: opw
     nummer: '268'
+  kerkliedwiki: Hij kwam bij ons, heel gewoon
 - id: opw-269
   titel: Baruch ha-Shem Adonai
   referenties:
   - bundel: opw
     nummer: '269'
+  kerkliedwiki: Baruch ha-Shem Adonai
 - id: opw-270
   titel: Wie is God behalve onze Heer?
   referenties:
   - bundel: opw
     nummer: '270'
+  kerkliedwiki: Wie is God behalve onze Heer?
 - id: opw-271
   titel: Want U bent machtig
   referenties:
   - bundel: opw
     nummer: '271'
+  kerkliedwiki: Want U bent machtig
 - id: opw-272
   titel: Ik dank U wel, mijn Vader
   referenties:
   - bundel: opw
     nummer: '272'
+  kerkliedwiki: Ik dank U wel, mijn Vader
 - id: opw-273
   titel: Lofoffers brengen wij aan U
   referenties:
   - bundel: opw
     nummer: '273'
+  kerkliedwiki: Lofoffers brengen wij aan U
 - id: opw-274
   titel: God is goed, komt, zingt en jubelt
   referenties:
   - bundel: opw
     nummer: '274'
+  kerkliedwiki: God is goed, komt, zingt en jubelt
 - id: opw-275
   titel: Wij zijn hier gekomen
   referenties:
   - bundel: opw
     nummer: '275'
+  kerkliedwiki: Wij zijn hier gekomen
 - id: opw-276
   titel: Laat heel de wereld het zien
   referenties:
   - bundel: opw
     nummer: '276'
+  kerkliedwiki: Laat heel de wereld het zien
 - id: opw-277
   titel: Machtig God, sterke Rots
   referenties:
   - bundel: opw
     nummer: '277'
+  kerkliedwiki: Machtig God, sterke Rots
 - id: opw-278
   titel: Juicht de Here, gij ganse aarde
   referenties:
   - bundel: opw
     nummer: '278'
+  kerkliedwiki: Juicht de Here, gij ganse aarde
 - id: opw-279
   titel: Ik wil zingen halleluja
   referenties:
   - bundel: opw
     nummer: '279'
+  kerkliedwiki: Ik wil zingen halleluja
 - id: opw-280
   titel: Majesteit, wij eren U, Majesteit
   referenties:
   - bundel: opw
     nummer: '280'
+  kerkliedwiki: Majesteit, wij eren U, Majesteit
 - id: opw-281
   titel: Als een hert dat verlangt naar water
   referenties:
   - bundel: opw
     nummer: '281'
+  kerkliedwiki: Als een hert dat verlangt naar water
 - id: opw-282
   titel: k Zegen U, Heer
   referenties:
   - bundel: opw
     nummer: '282'
+  kerkliedwiki: '''k Zegen U, Heer'
 - id: opw-283
   titel: Eer aan de Vader
   referenties:
   - bundel: opw
     nummer: '283'
+  kerkliedwiki: Eer aan de Vader
 - id: opw-284
   titel: Maak groot de Here
   referenties:
   - bundel: opw
     nummer: '284'
+  kerkliedwiki: Maak groot de Here
 - id: opw-285
   titel: Ik hou van U, o Heer
   referenties:
   - bundel: opw
     nummer: '285'
+  kerkliedwiki: Ik hou van U, o Heer
 - id: opw-286
   titel: Zing een vreugdelied
   referenties:
   - bundel: opw
     nummer: '286'
+  kerkliedwiki: Zing een vreugdelied
 - id: opw-287
   titel: Prijs Hem, prijs Hem, geef Hem dank en eer
   referenties:
   - bundel: opw
     nummer: '287'
+  kerkliedwiki: Prijs Hem, prijs Hem, geef Hem dank en eer
 - id: opw-288
   titel: Hef je hoofd omhoog
   referenties:
   - bundel: opw
     nummer: '288'
+  kerkliedwiki: Hef je hoofd omhoog
 - id: opw-289
   titel: U hebt de overwinning behaald
   referenties:
   - bundel: opw
     nummer: '289'
+  kerkliedwiki: U hebt de overwinning behaald
 - id: opw-290
   titel: Hemelse Vader, hoor, wij eren U
   referenties:
   - bundel: opw
     nummer: '290'
+  kerkliedwiki: Hemelse Vader, hoor, wij eren U
 - id: opw-291
   titel: Vader God, ik ben vol lof
   referenties:
   - bundel: opw
     nummer: '291'
+  kerkliedwiki: Vader God, ik ben vol lof
 - id: opw-292
   titel: Laat mijn leven tot eer zijn van uw naam
   referenties:
   - bundel: opw
     nummer: '292'
+  kerkliedwiki: Laat mijn leven tot eer zijn van uw naam
 - id: opw-293
   titel: Bereidt de weg van de Heer
   referenties:
   - bundel: opw
     nummer: '293'
+  kerkliedwiki: Bereidt de weg van de Heer
 - id: opw-294
   titel: Glorie, glorie, glorie aan het Lam
   referenties:
   - bundel: opw
     nummer: '294'
+  kerkliedwiki: Glorie, glorie, glorie aan het Lam
 - id: opw-295
   titel: Geef eer aan God in de hoge
   referenties:
   - bundel: opw
     nummer: '295'
+  kerkliedwiki: Geef eer aan God in de hoge
 - id: opw-296
   titel: U bent waardig, Heer Jehova
   referenties:
   - bundel: opw
     nummer: '296'
+  kerkliedwiki: U bent waardig, Heer Jehova
 - id: opw-297
   titel: Wat geen oog heeft gezien (van Engelenhoven)
   referenties:
   - bundel: opw
     nummer: '297'
+  kerkliedwiki: Wat geen oog heeft gezien (van Engelenhoven)
 - id: opw-298
   titel: Hosanna, hosanna, hosanna in de hoge
   referenties:
   - bundel: opw
     nummer: '298'
+  kerkliedwiki: Hosanna, hosanna, hosanna in de hoge
 - id: opw-299
   titel: Wees blij, want Hij, Koning Jezus
   referenties:
   - bundel: opw
     nummer: '299'
+  kerkliedwiki: Wees blij, want Hij, Koning Jezus
 - id: opw-300
   titel: De aard' is van God en al wat daarin is
   referenties:
   - bundel: opw
     nummer: '300'
+  kerkliedwiki: De aard' is van God en al wat daarin is
 - id: opw-301
   titel: 'Wij verklaren: Gods Koninkrijk is hier'
   referenties:
@@ -1524,133 +1829,157 @@
   referenties:
   - bundel: opw
     nummer: '302'
+  kerkliedwiki: Uw naam is als balsem voor 't hart
 - id: opw-303
   titel: Jezus, ik houd van U
   referenties:
   - bundel: opw
     nummer: '303'
+  kerkliedwiki: Jezus, ik houd van U
 - id: opw-304
   titel: Halleluja, Adonai
   referenties:
   - bundel: opw
     nummer: '304'
+  kerkliedwiki: Halleluja, Adonai
 - id: opw-305
   titel: Wees stil en weet, dat Hij is uw God
   referenties:
   - bundel: opw
     nummer: '305'
+  kerkliedwiki: Wees stil en weet, dat Hij is uw God
 - id: opw-306
   titel: Ons leven is uit God
   referenties:
   - bundel: opw
     nummer: '306'
+  kerkliedwiki: Ons leven is uit God
 - id: opw-307
   titel: Verblijdt u, zonen Gods
   referenties:
   - bundel: opw
     nummer: '307'
+  kerkliedwiki: Verblijdt u, zonen Gods
 - id: opw-308
   titel: O laat Gods Zoon je thans omhullen
   referenties:
   - bundel: opw
     nummer: '308'
+  kerkliedwiki: O laat Gods Zoon je thans omhullen
 - id: opw-309
   titel: Geef Hem nu glorie en lofprijs en ere
   referenties:
   - bundel: opw
     nummer: '309'
+  kerkliedwiki: Geef Hem nu glorie en lofprijs en ere
 - id: opw-310
   titel: U bent het lied van mijn hart
   referenties:
   - bundel: opw
     nummer: '310'
+  kerkliedwiki: U bent het lied van mijn hart
 - id: opw-311
   titel: k Heb geloofd en daarom zing ik
   referenties:
   - bundel: opw
     nummer: '311'
+  kerkliedwiki: '''k Heb geloofd en daarom zing ik'
 - id: opw-312
   titel: Mildheid en majesteit
   referenties:
   - bundel: opw
     nummer: '312'
+  kerkliedwiki: Mildheid en majesteit
 - id: opw-313
   titel: In een donker graf gevangen
   referenties:
   - bundel: opw
     nummer: '313'
+  kerkliedwiki: In een donker graf gevangen
 - id: opw-314
   titel: Geprezen zij de Heer voor zijn liefde en kracht
   referenties:
   - bundel: opw
     nummer: '314'
+  kerkliedwiki: Geprezen zij de Heer voor zijn liefde en kracht
 - id: opw-315
   titel: Heer, uw bloed dat reinigt mij
   referenties:
   - bundel: opw
     nummer: '315'
+  kerkliedwiki: Heer, uw bloed dat reinigt mij
 - id: opw-316
   titel: Bij uw rivier wil ik komen, o Heer
   referenties:
   - bundel: opw
     nummer: '316'
+  kerkliedwiki: Bij uw rivier wil ik komen, o Heer
 - id: opw-317
   titel: Ik zal mijn water gieten
   referenties:
   - bundel: opw
     nummer: '317'
+  kerkliedwiki: Ik zal mijn water gieten
 - id: opw-318
   titel: Eet het brood met Mij
   referenties:
   - bundel: opw
     nummer: '318'
+  kerkliedwiki: Eet het brood met Mij
 - id: opw-319
   titel: Veni Creator Spiritus (van Setten)
   referenties:
   - bundel: opw
     nummer: '319'
+  kerkliedwiki: Veni Creator Spiritus (van Setten)
 - id: opw-320
   titel: Ere zij aan God, de Vader
   referenties:
   - bundel: opw
     nummer: '320'
-  - bundel: nlb
-    nummer: '705'
+  kerkliedwiki: Ere zij aan God, de Vader
 - id: opw-321
   titel: Jubel, jubel dochter Sions
   referenties:
   - bundel: opw
     nummer: '321'
+  kerkliedwiki: Jubel, jubel dochter Sions
 - id: opw-322
   titel: De Heer is mijn kracht en mijn lied
   referenties:
   - bundel: opw
     nummer: '322'
+  kerkliedwiki: De Heer is mijn kracht en mijn lied
 - id: opw-323
   titel: Aan Hem die zit op de troon
   referenties:
   - bundel: opw
     nummer: '323'
+  kerkliedwiki: Aan Hem die zit op de troon
 - id: opw-324
   titel: Ik wil komen en knielen aan uw voeten
   referenties:
   - bundel: opw
     nummer: '324'
+  kerkliedwiki: Ik wil komen en knielen aan uw voeten
 - id: opw-325
   titel: O, de glorie van uw wezen
   referenties:
   - bundel: opw
     nummer: '325'
+  kerkliedwiki: O, de glorie van uw wezen
 - id: opw-326
   titel: Ik verhoog uw naam
   referenties:
   - bundel: opw
     nummer: '326'
+  kerkliedwiki: Ik verhoog uw naam
 - id: opw-327
   titel: Jezus, ik hou van U (Del Hierro)
   referenties:
   - bundel: opw
     nummer: '327'
+  kerkliedwiki: Jezus, ik hou van U (Del Hierro)
 - id: opw-328
   titel: Heer, ontferm U over ons
   referenties:
@@ -1658,31 +1987,38 @@
     nummer: '328'
   - bundel: hh
     nummer: '276'
+  kerkliedwiki: Heer, ontferm U over ons
+  rubriek: Verootmoediging
 - id: opw-329
   titel: U bent Heer van de schepping
   referenties:
   - bundel: opw
     nummer: '329'
+  kerkliedwiki: U bent Heer van de schepping
 - id: opw-330
   titel: Gods bazuinen klinken luid
   referenties:
   - bundel: opw
     nummer: '330'
+  kerkliedwiki: Gods bazuinen klinken luid
 - id: opw-331
   titel: Breng dank aan de Eeuwige
   referenties:
   - bundel: opw
     nummer: '331'
+  kerkliedwiki: Breng dank aan de Eeuwige
 - id: opw-332
   titel: U, o Heer, bent de Allerhoogste
   referenties:
   - bundel: opw
     nummer: '332'
+  kerkliedwiki: U, o Heer, bent de Allerhoogste
 - id: opw-333
   titel: Heer, U bent El Elohim
   referenties:
   - bundel: opw
     nummer: '333'
+  kerkliedwiki: Heer, U bent El Elohim
 - id: opw-334
   titel: Heer, uw licht en uw liefde schijnen
   referenties:
@@ -1690,246 +2026,296 @@
     nummer: '334'
   - bundel: hh
     nummer: '679'
+  kerkliedwiki: Heer, uw licht en uw liefde schijnen
+  rubriek: Missionaire liederen
 - id: opw-335
   titel: U bent waardig te ontvangen
   referenties:
   - bundel: opw
     nummer: '335'
+  kerkliedwiki: U bent waardig te ontvangen
 - id: opw-336
   titel: Heilig, heilig, heilig is de Heer
   referenties:
   - bundel: opw
     nummer: '336'
+  kerkliedwiki: Heilig, heilig, heilig is de Heer
 - id: opw-337
   titel: Mijn hoop is op U Heer
   referenties:
   - bundel: opw
     nummer: '337'
+  kerkliedwiki: Mijn hoop is op U Heer
 - id: opw-338
   titel: U bent mij zo kostbaar o Heer
   referenties:
   - bundel: opw
     nummer: '338'
+  kerkliedwiki: U bent mij zo kostbaar o Heer
 - id: opw-339
   titel: O, kom nu en jubel
   referenties:
   - bundel: opw
     nummer: '339'
+  kerkliedwiki: O, kom nu en jubel
 - id: opw-340
   titel: Vader, U bent mijn erfdeel voor altijd
   referenties:
   - bundel: opw
     nummer: '340'
+  kerkliedwiki: Vader, U bent mijn erfdeel voor altijd
 - id: opw-341
   titel: Open je hart
   referenties:
   - bundel: opw
     nummer: '341'
+  kerkliedwiki: Open je hart
 - id: opw-342
   titel: Meer liefde, meer kracht
   referenties:
   - bundel: opw
     nummer: '342'
+  kerkliedwiki: Meer liefde, meer kracht
 - id: opw-343
   titel: Heilige Geest van God, vul opnieuw mijn hart
   referenties:
   - bundel: opw
     nummer: '343'
+  kerkliedwiki: Heilige Geest van God, vul opnieuw mijn hart
 - id: opw-344
   titel: De Here bouwt aan Jeruzalem
   referenties:
   - bundel: opw
     nummer: '344'
+  kerkliedwiki: De Here bouwt aan Jeruzalem
 - id: opw-345
   titel: Jezus het Lam, Jezus het Lam
   referenties:
   - bundel: opw
     nummer: '345'
+  kerkliedwiki: Jezus het Lam, Jezus het Lam
 - id: opw-346
   titel: Maak ons tot een stralend licht
   referenties:
   - bundel: opw
     nummer: '346'
+  kerkliedwiki: Maak ons tot een stralend licht
 - id: opw-347
   titel: Ik geloof in God de Vader, Schepper, die de schepping draagt
   referenties:
   - bundel: opw
     nummer: '347'
+  kerkliedwiki: Ik geloof in God de Vader, Schepper, die de schepping draagt
 - id: opw-348
   titel: Heer van mijn hart
   referenties:
   - bundel: opw
     nummer: '348'
+  kerkliedwiki: Heer van mijn hart
 - id: opw-349
   titel: Hij is verheerlijkt
   referenties:
   - bundel: opw
     nummer: '349'
+  kerkliedwiki: Hij is verheerlijkt
 - id: opw-350
   titel: Vader, vol van vrees en schaamte
   referenties:
   - bundel: opw
     nummer: '350'
+  kerkliedwiki: Vader, vol van vrees en schaamte
 - id: opw-351
   titel: Jezus geeft een loflied in ons hart
   referenties:
   - bundel: opw
     nummer: '351'
+  kerkliedwiki: Jezus geeft een loflied in ons hart
 - id: opw-352
   titel: Christus, onze Heer, verrees
   referenties:
   - bundel: opw
     nummer: '352'
+  kerkliedwiki: Christus, onze Heer, verrees
 - id: opw-353
   titel: Kom met uw genade, Heer
   referenties:
   - bundel: opw
     nummer: '353'
+  kerkliedwiki: Kom met uw genade, Heer
 - id: opw-354
   titel: Glorie aan God
   referenties:
   - bundel: opw
     nummer: '354'
+  kerkliedwiki: Glorie aan God
 - id: opw-355
   titel: U die mij geschapen hebt
   referenties:
   - bundel: opw
     nummer: '355'
+  kerkliedwiki: U die mij geschapen hebt
 - id: opw-356
   titel: Heer, ik wil U prijzen
   referenties:
   - bundel: opw
     nummer: '356'
+  kerkliedwiki: Heer, ik wil U prijzen
 - id: opw-357
   titel: Lof zij de Heer, die ons doet triomferen
   referenties:
   - bundel: opw
     nummer: '357'
+  kerkliedwiki: Lof zij de Heer, die ons doet triomferen
 - id: opw-358
   titel: Uw tederheid genas
   referenties:
   - bundel: opw
     nummer: '358'
+  kerkliedwiki: Uw tederheid genas
 - id: opw-359
   titel: De hemel juicht
   referenties:
   - bundel: opw
     nummer: '359'
+  kerkliedwiki: De hemel juicht
 - id: opw-360
   titel: Dit is heil'ge grond
   referenties:
   - bundel: opw
     nummer: '360'
+  kerkliedwiki: Dit is heil'ge grond
 - id: opw-361
   titel: Als David dans ik uit alle macht
   referenties:
   - bundel: opw
     nummer: '361'
+  kerkliedwiki: Als David dans ik uit alle macht
 - id: opw-362
   titel: Baruch Ha Ba B'Shem Adonai
   referenties:
   - bundel: opw
     nummer: '362'
+  kerkliedwiki: Baruch Ha Ba B'Shem Adonai
 - id: opw-363
   titel: Kom laat ons buigen voor de Heer
   referenties:
   - bundel: opw
     nummer: '363'
+  kerkliedwiki: Kom laat ons buigen voor de Heer
 - id: opw-364
   titel: Prijs onze Heer
   referenties:
   - bundel: opw
     nummer: '364'
+  kerkliedwiki: Prijs onze Heer
 - id: opw-365
   titel: k Aanbid U, Heer, almachtig God
   referenties:
   - bundel: opw
     nummer: '365'
+  kerkliedwiki: '''k Aanbid U, Heer, almachtig God'
 - id: opw-366
   titel: Kroon Hem met gouden kroon
   referenties:
   - bundel: opw
     nummer: '366'
+  kerkliedwiki: Kroon Hem met gouden kroon
 - id: opw-367
   titel: Als God zijn stem doet horen in Israël
   referenties:
   - bundel: opw
     nummer: '367'
+  kerkliedwiki: Als God zijn stem doet horen in Israël
 - id: opw-368
   titel: Hoor, o Israël
   referenties:
   - bundel: opw
     nummer: '368'
+  kerkliedwiki: Hoor, o Israël
 - id: opw-369
   titel: Door uw genade, Vader
   referenties:
   - bundel: opw
     nummer: '369'
+  kerkliedwiki: Door uw genade, Vader
 - id: opw-370
   titel: Een vaste burcht is onze God
   referenties:
   - bundel: opw
     nummer: '370'
+  kerkliedwiki: Een vaste burcht is onze God
 - id: opw-371
   titel: Heer, U gaf aan mij uw vreugdeolie
   referenties:
   - bundel: opw
     nummer: '371'
+  kerkliedwiki: Heer, U gaf aan mij uw vreugdeolie
 - id: opw-372
   titel: U verzadigt mij met uw liefde, Heer
   referenties:
   - bundel: opw
     nummer: '372'
+  kerkliedwiki: U verzadigt mij met uw liefde, Heer
 - id: opw-373
   titel: Voor de allerhoogste Heer
   referenties:
   - bundel: opw
     nummer: '373'
+  kerkliedwiki: Voor de allerhoogste Heer
 - id: opw-374
   titel: Met hemelse wapens
   referenties:
   - bundel: opw
     nummer: '374'
+  kerkliedwiki: Met hemelse wapens
 - id: opw-375
   titel: De Heer regeert
   referenties:
   - bundel: opw
     nummer: '375'
+  kerkliedwiki: De HEER regeert
 - id: opw-376
   titel: Maak ons een leger, o Heer
   referenties:
   - bundel: opw
     nummer: '376'
+  kerkliedwiki: Maak ons een leger, o Heer
 - id: opw-377
   titel: Wat de toekomst brengen moge
   referenties:
   - bundel: opw
     nummer: '377'
+  kerkliedwiki: Wat de toekomst brengen moge
 - id: opw-378
   titel: Ik wil jou van harte dienen
   referenties:
   - bundel: opw
     nummer: '378'
+  kerkliedwiki: Ik wil jou van harte dienen
 - id: opw-379
   titel: Heerlijk is uw naam
   referenties:
   - bundel: opw
     nummer: '379'
+  kerkliedwiki: Heerlijk is uw naam
 - id: opw-380
   titel: Koning van Sjaloom
   referenties:
   - bundel: opw
     nummer: '380'
+  kerkliedwiki: Koning van Sjaloom
 - id: opw-381
   titel: De zaligheid is van God
   referenties:
   - bundel: opw
     nummer: '381'
+  kerkliedwiki: De zaligheid is van God
 - id: opw-382
   titel: O Heer, de nacht komt over ons
   referenties:
   - bundel: opw
     nummer: '382'
+  kerkliedwiki: O Heer, de nacht komt over ons
 - id: opw-383
   titel: Geest van hierboven, leer ons geloven
   referenties:
@@ -1937,16 +2323,22 @@
     nummer: '383'
   - bundel: nlb
     nummer: '675'
+  kerkliedwiki: Geest van hierboven, leer ons geloven
+  rubriek: Pinksteren
+  aliassen:
+  - Geest van hierboven
 - id: opw-384
   titel: De dag, door uwe gunst ontvangen
   referenties:
   - bundel: opw
     nummer: '384'
+  kerkliedwiki: De dag, door uwe gunst ontvangen
 - id: opw-385
   titel: Mijn vrede laat Ik u
   referenties:
   - bundel: opw
     nummer: '385'
+  kerkliedwiki: Mijn vrede laat Ik u
 - id: opw-386
   titel: Lof zij de Heer, de almachtige Koning der ere
   referenties:
@@ -1954,16 +2346,20 @@
     nummer: '386'
   - bundel: nlb
     nummer: '868'
+  kerkliedwiki: Lof zij de Heer, de almachtige Koning der ere
+  rubriek: Bidden
 - id: opw-387
   titel: Groot en machtig is Hij
   referenties:
   - bundel: opw
     nummer: '387'
+  kerkliedwiki: Groot en machtig is Hij
 - id: opw-388
   titel: De woestijn zal bloeien als een roos
   referenties:
   - bundel: opw
     nummer: '388'
+  kerkliedwiki: De woestijn zal bloeien als een roos
 - id: opw-389
   titel: Create in me a clean heart
   referenties:
@@ -1971,6 +2367,7 @@
     nummer: '389'
   - bundel: nlb
     nummer: 51b
+  kerkliedwiki: Create in me a clean heart
 - id: opw-390
   titel: 'Ik belijd: ons land heeft gezondigd'
   referenties:
@@ -1981,31 +2378,37 @@
   referenties:
   - bundel: opw
     nummer: '391'
+  kerkliedwiki: Welkom, Heil'ge Geest van God
 - id: opw-392
   titel: Mijn Jezus, ik hou van U
   referenties:
   - bundel: opw
     nummer: '392'
+  kerkliedwiki: Mijn Jezus, ik hou van U
 - id: opw-393
   titel: Lam van God, Heilige
   referenties:
   - bundel: opw
     nummer: '393'
+  kerkliedwiki: Lam van God, Heilige
 - id: opw-394
   titel: Genade en vrede zij u van de Vader
   referenties:
   - bundel: opw
     nummer: '394'
+  kerkliedwiki: Genade en vrede zij u van de Vader
 - id: opw-395
   titel: Zing met luid gejubel
   referenties:
   - bundel: opw
     nummer: '395'
+  kerkliedwiki: Zing met luid gejubel
 - id: opw-396
   titel: Het Feest
   referenties:
   - bundel: opw
     nummer: '396'
+  kerkliedwiki: Het Feest
   aliassen:
   - Hoor de bazuin, de hemel zingt!
 - id: opw-397
@@ -2013,86 +2416,103 @@
   referenties:
   - bundel: opw
     nummer: '397'
+  kerkliedwiki: Jezus woont in mijn hart
 - id: opw-398
   titel: Leid mij naar uw heiligdom
   referenties:
   - bundel: opw
     nummer: '398'
+  kerkliedwiki: Leid mij naar uw heiligdom
 - id: opw-399
   titel: Vader God, ik vraag me af
   referenties:
   - bundel: opw
     nummer: '399'
+  kerkliedwiki: Vader God, ik vraag me af
 - id: opw-400
   titel: Liefde was het
   referenties:
   - bundel: opw
     nummer: '400'
+  kerkliedwiki: Liefde was het
 - id: opw-401
   titel: Koning Jezus, wij verhogen U
   referenties:
   - bundel: opw
     nummer: '401'
+  kerkliedwiki: Koning Jezus, wij verhogen U
 - id: opw-402
   titel: Vader, Zoon en Geest
   referenties:
   - bundel: opw
     nummer: '402'
+  kerkliedwiki: Vader, Zoon en Geest
 - id: opw-403
   titel: Kom en help ons oogsten
   referenties:
   - bundel: opw
     nummer: '403'
+  kerkliedwiki: Kom en help ons oogsten
 - id: opw-404
   titel: Wij gaan op weg
   referenties:
   - bundel: opw
     nummer: '404'
+  kerkliedwiki: Wij gaan op weg
 - id: opw-405
   titel: Er is maar één God
   referenties:
   - bundel: opw
     nummer: '405'
+  kerkliedwiki: Er is maar één God
 - id: opw-406
   titel: In uw naam komen wij
   referenties:
   - bundel: opw
     nummer: '406'
+  kerkliedwiki: In uw naam komen wij
 - id: opw-407
   titel: O, Heer mijn God, wanneer ik in verwond'ring
   referenties:
   - bundel: opw
     nummer: '407'
+  kerkliedwiki: O, Heer mijn God, wanneer ik in verwond'ring
 - id: opw-408
   titel: Israël, verheug u in uw maker
   referenties:
   - bundel: opw
     nummer: '408'
+  kerkliedwiki: Israël, verheug u in uw maker
 - id: opw-409
   titel: Heel mijn hart jubelt voor de Heer
   referenties:
   - bundel: opw
     nummer: '409'
+  kerkliedwiki: Heel mijn hart jubelt voor de Heer
 - id: opw-410
   titel: O, maak de Heer nu groot met mij
   referenties:
   - bundel: opw
     nummer: '410'
+  kerkliedwiki: O, maak de Heer nu groot met mij
 - id: opw-411
   titel: Geprezen zij de Here
   referenties:
   - bundel: opw
     nummer: '411'
+  kerkliedwiki: Geprezen zij de Here
 - id: opw-412
   titel: Komt tot Mij
   referenties:
   - bundel: opw
     nummer: '412'
+  kerkliedwiki: Komt tot Mij
 - id: opw-413
   titel: Hoe kom ik van zonde vrij?
   referenties:
   - bundel: opw
     nummer: '413'
+  kerkliedwiki: Hoe kom ik van zonde vrij?
   aliassen:
   - Leid mij naar het kruis van Jezus
 - id: opw-414
@@ -2100,71 +2520,85 @@
   referenties:
   - bundel: opw
     nummer: '414'
+  kerkliedwiki: U zond uw Zoon, onschuldig, rein
 - id: opw-415
   titel: Toon je dank aan de Heer
   referenties:
   - bundel: opw
     nummer: '415'
+  kerkliedwiki: Toon je dank aan de Heer
 - id: opw-416
   titel: Jezus is Koning over de aarde
   referenties:
   - bundel: opw
     nummer: '416'
+  kerkliedwiki: Jezus is Koning over de aarde
 - id: opw-417
   titel: Heer, U draagt de hoogste kroon
   referenties:
   - bundel: opw
     nummer: '417'
+  kerkliedwiki: Heer, U draagt de hoogste kroon
 - id: opw-418
   titel: Als ik opzie naar uw heiligheid
   referenties:
   - bundel: opw
     nummer: '418'
+  kerkliedwiki: Als ik opzie naar uw heiligheid
 - id: opw-419
   titel: U bent God en wij prijzen U
   referenties:
   - bundel: opw
     nummer: '419'
+  kerkliedwiki: U bent God en wij prijzen U
 - id: opw-420
   titel: Geen andere naam
   referenties:
   - bundel: opw
     nummer: '420'
+  kerkliedwiki: Geen andere naam
 - id: opw-421
   titel: Ja, ik wil U volgen
   referenties:
   - bundel: opw
     nummer: '421'
+  kerkliedwiki: Ja, ik wil U volgen
 - id: opw-422
   titel: U wil ik kennen
   referenties:
   - bundel: opw
     nummer: '422'
+  kerkliedwiki: U wil ik kennen
 - id: opw-423
   titel: Ik zing en juich voor mijn verlosser
   referenties:
   - bundel: opw
     nummer: '423'
+  kerkliedwiki: Ik zing en juich voor mijn verlosser
 - id: opw-424
   titel: Ik wil zingen voor de Koning
   referenties:
   - bundel: opw
     nummer: '424'
+  kerkliedwiki: Ik wil zingen voor de Koning
 - id: opw-425
   titel: Er is geen grens
   referenties:
   - bundel: opw
     nummer: '425'
+  kerkliedwiki: Er is geen grens
 - id: opw-426
   titel: Ja, ik geloof in Jezus
   referenties:
   - bundel: opw
     nummer: '426'
+  kerkliedwiki: Ja, ik geloof in Jezus
 - id: opw-427
   titel: Dwars door het vuur
   referenties:
   - bundel: opw
     nummer: '427'
+  kerkliedwiki: Dwars door het vuur
   aliassen:
   - Maak mij rein voor U
 - id: opw-428
@@ -2172,81 +2606,97 @@
   referenties:
   - bundel: opw
     nummer: '428'
+  kerkliedwiki: Genade, zo oneindig groot
 - id: opw-429
   titel: God wijst mij een weg
   referenties:
   - bundel: opw
     nummer: '429'
+  kerkliedwiki: God wijst mij een weg
 - id: opw-430
   titel: Heer, ik prijs uw grote naam
   referenties:
   - bundel: opw
     nummer: '430'
+  kerkliedwiki: Heer, ik prijs uw grote naam
 - id: opw-431
   titel: Laat een loflied op je lippen zijn
   referenties:
   - bundel: opw
     nummer: '431'
+  kerkliedwiki: Laat een loflied op je lippen zijn
 - id: opw-432
   titel: Kom en prijs
   referenties:
   - bundel: opw
     nummer: '432'
+  kerkliedwiki: Kom en prijs
 - id: opw-433
   titel: Groter is Hij die in mij is
   referenties:
   - bundel: opw
     nummer: '433'
+  kerkliedwiki: Groter is Hij die in mij is
 - id: opw-434
   titel: Tot zijn eer en heerlijkheid
   referenties:
   - bundel: opw
     nummer: '434'
+  kerkliedwiki: Tot zijn eer en heerlijkheid
 - id: opw-435
   titel: Heer, uw koninkrijk breekt baan
   referenties:
   - bundel: opw
     nummer: '435'
+  kerkliedwiki: Heer, uw koninkrijk breekt baan
 - id: opw-436
   titel: Onze Vader (Marcel Zimmer)
   referenties:
   - bundel: opw
     nummer: '436'
+  kerkliedwiki: Onze Vader (Marcel Zimmer)
 - id: opw-437
   titel: Verhoog de Here God
   referenties:
   - bundel: opw
     nummer: '437'
+  kerkliedwiki: Verhoog de Here God
 - id: opw-438
   titel: Ik buig neer
   referenties:
   - bundel: opw
     nummer: '438'
+  kerkliedwiki: Ik buig neer
 - id: opw-439
   titel: Machtig is de naam van de Heer
   referenties:
   - bundel: opw
     nummer: '439'
+  kerkliedwiki: Machtig is de naam van de Heer
 - id: opw-440
   titel: Machtig zijn al uw daden, Heer
   referenties:
   - bundel: opw
     nummer: '440'
+  kerkliedwiki: Machtig zijn al uw daden, Heer
 - id: opw-441
   titel: De kracht van Jezus
   referenties:
   - bundel: opw
     nummer: '441'
+  kerkliedwiki: De kracht van Jezus
 - id: opw-442
   titel: Prijst Hem, prijst Hem
   referenties:
   - bundel: opw
     nummer: '442'
+  kerkliedwiki: Prijst Hem, prijst Hem
 - id: opw-443
   titel: Voor eeuwig dankbaar
   referenties:
   - bundel: opw
     nummer: '443'
+  kerkliedwiki: Voor eeuwig dankbaar
   aliassen:
   - U wachtte niet op mij, want ik dwaalde af
 - id: opw-444
@@ -2254,16 +2704,19 @@
   referenties:
   - bundel: opw
     nummer: '444'
+  kerkliedwiki: Heel mijn ziel roept naar U
 - id: opw-445
   titel: Bron van levend water
   referenties:
   - bundel: opw
     nummer: '445'
+  kerkliedwiki: Bron van levend water
 - id: opw-446
   titel: Daar is kracht
   referenties:
   - bundel: opw
     nummer: '446'
+  kerkliedwiki: Daar is kracht
   aliassen:
   - Wilt u van zonde en schuld zijn verlost
 - id: opw-447
@@ -2271,21 +2724,25 @@
   referenties:
   - bundel: opw
     nummer: '447'
+  kerkliedwiki: Ik ben vrijgekocht
 - id: opw-448
   titel: Hij, die de Zoon bevrijdt
   referenties:
   - bundel: opw
     nummer: '448'
+  kerkliedwiki: Hij, die de Zoon bevrijdt
 - id: opw-449
   titel: k Ben zo blij
   referenties:
   - bundel: opw
     nummer: '449'
+  kerkliedwiki: '''k Ben zo blij'
 - id: opw-450
   titel: Laat uw kracht zien
   referenties:
   - bundel: opw
     nummer: '450'
+  kerkliedwiki: Laat uw kracht zien
   aliassen:
   - Jezus regeert op zijn eeuwige troon
 - id: opw-451
@@ -2293,21 +2750,25 @@
   referenties:
   - bundel: opw
     nummer: '451'
+  kerkliedwiki: Ik hef mijn ogen op naar de bergen (Doerksen)
 - id: opw-452
   titel: Kom, o Heil'ge Geest van God
   referenties:
   - bundel: opw
     nummer: '452'
+  kerkliedwiki: Kom, o Heil'ge Geest van God
 - id: opw-453
   titel: Jezus, Jezus, heilige gezalfde Heer
   referenties:
   - bundel: opw
     nummer: '453'
+  kerkliedwiki: Jezus, Jezus, heilige gezalfde Heer
 - id: opw-454
   titel: Eeuwige God
   referenties:
   - bundel: opw
     nummer: '454'
+  kerkliedwiki: Eeuwige God
   aliassen:
   - Zegen, aanbidding
 - id: opw-455
@@ -2315,26 +2776,31 @@
   referenties:
   - bundel: opw
     nummer: '455'
+  kerkliedwiki: Wij gaan door over grenzen
 - id: opw-456
   titel: Niet de macht van wapenen
   referenties:
   - bundel: opw
     nummer: '456'
+  kerkliedwiki: Niet de macht van wapenen
 - id: opw-457
   titel: Kom prijs de Heer
   referenties:
   - bundel: opw
     nummer: '457'
+  kerkliedwiki: Kom prijs de Heer
 - id: opw-458
   titel: De Heer is hier in glorie en luister
   referenties:
   - bundel: opw
     nummer: '458'
+  kerkliedwiki: De Heer is hier in glorie en luister
 - id: opw-459
   titel: Daar bij de rivier
   referenties:
   - bundel: opw
     nummer: '459'
+  kerkliedwiki: Daar bij de rivier
   aliassen:
   - Levend water, verfrissend, vrij;
 - id: opw-460
@@ -2342,11 +2808,13 @@
   referenties:
   - bundel: opw
     nummer: '460'
+  kerkliedwiki: Wat mij dierbaar was
 - id: opw-461
   titel: Juich voor de Heer
   referenties:
   - bundel: opw
     nummer: '461'
+  kerkliedwiki: Juich voor de Heer
   aliassen:
   - Mijn Jezus, mijn redder
 - id: opw-462
@@ -2354,31 +2822,37 @@
   referenties:
   - bundel: opw
     nummer: '462'
+  kerkliedwiki: Aan uw voeten Heer
 - id: opw-463
   titel: Vader, daal nu met uw Geest neer
   referenties:
   - bundel: opw
     nummer: '463'
+  kerkliedwiki: Vader, daal nu met uw Geest neer
 - id: opw-464
   titel: Wees stil voor het aangezicht van God
   referenties:
   - bundel: opw
     nummer: '464'
+  kerkliedwiki: Wees stil voor het aangezicht van God
 - id: opw-465
   titel: Ik prijs U Heer, God van 't heelal
   referenties:
   - bundel: opw
     nummer: '465'
+  kerkliedwiki: Ik prijs U Heer, God van 't heelal
 - id: opw-466
   titel: Wandel in het licht
   referenties:
   - bundel: opw
     nummer: '466'
+  kerkliedwiki: Wandel in het licht
 - id: opw-467
   titel: Zend uw vuur
   referenties:
   - bundel: opw
     nummer: '467'
+  kerkliedwiki: Zend uw vuur
   aliassen:
   - Wij zijn zout en wij zijn licht
 - id: opw-468
@@ -2386,16 +2860,19 @@
   referenties:
   - bundel: opw
     nummer: '468'
+  kerkliedwiki: Wij willen dat Jezus wordt verhoogd
 - id: opw-469
   titel: Halleluja, Jezus Christus leeft!
   referenties:
   - bundel: opw
     nummer: '469'
+  kerkliedwiki: Halleluja, Jezus Christus leeft!
 - id: opw-470
   titel: Omdat U zoveel van mij hield
   referenties:
   - bundel: opw
     nummer: '470'
+  kerkliedwiki: Omdat U zoveel van mij hield
   aliassen:
   - Heer, als ik denk aan wat U voor mij deed
 - id: opw-471
@@ -2403,11 +2880,13 @@
   referenties:
   - bundel: opw
     nummer: '471'
+  kerkliedwiki: Heer, raak mijn hart aan
 - id: opw-472
   titel: Geloof, hoop en liefde
   referenties:
   - bundel: opw
     nummer: '472'
+  kerkliedwiki: Geloof, hoop en liefde
   aliassen:
   - Blaas met de adem van uw Geest op ons
 - id: opw-473
@@ -2415,6 +2894,7 @@
   referenties:
   - bundel: opw
     nummer: '473'
+  kerkliedwiki: Dansend over de gouden straten
   aliassen:
   - Zing een heerlijk lied van vreugde
 - id: opw-474
@@ -2422,41 +2902,49 @@
   referenties:
   - bundel: opw
     nummer: '474'
+  kerkliedwiki: Niemand is als U
 - id: opw-475
   titel: Majesteit, Koning in eeuwigheid
   referenties:
   - bundel: opw
     nummer: '475'
+  kerkliedwiki: Majesteit, Koning in eeuwigheid
 - id: opw-476
   titel: O, wat een machtige God
   referenties:
   - bundel: opw
     nummer: '476'
+  kerkliedwiki: O, wat een machtige God
 - id: opw-477
   titel: Jezus, wij vieren dat U overwon
   referenties:
   - bundel: opw
     nummer: '477'
+  kerkliedwiki: Jezus, wij vieren dat U overwon
 - id: opw-478
   titel: Speel nu luid op de trompet
   referenties:
   - bundel: opw
     nummer: '478'
+  kerkliedwiki: Speel nu luid op de trompet
 - id: opw-479
   titel: Wij zijn meer dan overwinnaars
   referenties:
   - bundel: opw
     nummer: '479'
+  kerkliedwiki: Wij zijn meer dan overwinnaars
 - id: opw-480
   titel: U stierf voor mij, mijn Jezus
   referenties:
   - bundel: opw
     nummer: '480'
+  kerkliedwiki: U stierf voor mij, mijn Jezus
 - id: opw-481
   titel: Ik aanbid U
   referenties:
   - bundel: opw
     nummer: '481'
+  kerkliedwiki: Ik aanbid U
 - id: opw-482
   titel: 'De Heer onze God: Hij is Koning'
   referenties:
@@ -2467,16 +2955,19 @@
   referenties:
   - bundel: opw
     nummer: '483'
+  kerkliedwiki: O zie, de Heer zit op zijn troon
 - id: opw-484
   titel: Ik wil altijd zijn waar U bent
   referenties:
   - bundel: opw
     nummer: '484'
+  kerkliedwiki: Ik wil altijd zijn waar U bent
 - id: opw-485
   titel: Wij doorbreken elke muur
   referenties:
   - bundel: opw
     nummer: '485'
+  kerkliedwiki: Wij doorbreken elke muur
   aliassen:
   - Er is een plaats waar de Heer ons zegent
 - id: opw-486
@@ -2484,6 +2975,7 @@
   referenties:
   - bundel: opw
     nummer: '486'
+  kerkliedwiki: Ga dan in zijn naam
   aliassen:
   - Wij zijn Gods kind'ren
 - id: opw-487
@@ -2491,16 +2983,19 @@
   referenties:
   - bundel: opw
     nummer: '487'
+  kerkliedwiki: O Heer, giet een stroom
 - id: opw-488
   titel: Heer, ik kom tot U, neem mijn hart
   referenties:
   - bundel: opw
     nummer: '488'
+  kerkliedwiki: Heer, ik kom tot U, neem mijn hart
 - id: opw-489
   titel: U bent Vader van de schepping
   referenties:
   - bundel: opw
     nummer: '489'
+  kerkliedwiki: U bent Vader van de schepping
   aliassen:
   - Wij willen U ontmoeten
 - id: opw-490
@@ -2508,16 +3003,19 @@
   referenties:
   - bundel: opw
     nummer: '490'
+  kerkliedwiki: Luid gejuich en jubellied vervullen het huis
 - id: opw-491
   titel: Kom, wees blij in de Heer
   referenties:
   - bundel: opw
     nummer: '491'
+  kerkliedwiki: Kom, wees blij in de Heer
 - id: opw-492
   titel: Groot is de luister van Jezus
   referenties:
   - bundel: opw
     nummer: '492'
+  kerkliedwiki: Groot is de luister van Jezus
   aliassen:
   - Wie kleurt de zon als de dag openbloeit
 - id: opw-493
@@ -2525,11 +3023,13 @@
   referenties:
   - bundel: opw
     nummer: '493'
+  kerkliedwiki: Jezus, wat een heerlijke naam
 - id: opw-494
   titel: Uw liefde heb ik lief
   referenties:
   - bundel: opw
     nummer: '494'
+  kerkliedwiki: Uw liefde heb ik lief
   aliassen:
   - Soms als ik uw liefde voel
 - id: opw-495
@@ -2537,11 +3037,13 @@
   referenties:
   - bundel: opw
     nummer: '495'
+  kerkliedwiki: Hemelse Vader, door uw genade
 - id: opw-496
   titel: Kadosh
   referenties:
   - bundel: opw
     nummer: '496'
+  kerkliedwiki: Kadosh
   aliassen:
   - Heilig
 - id: opw-497
@@ -2549,11 +3051,13 @@
   referenties:
   - bundel: opw
     nummer: '497'
+  kerkliedwiki: Ik wil leven door uw Geest
 - id: opw-498
   titel: Alleen door U
   referenties:
   - bundel: opw
     nummer: '498'
+  kerkliedwiki: Alleen door U
   aliassen:
   - Er is een stad met gouden straten
 - id: opw-499
@@ -2561,6 +3065,7 @@
   referenties:
   - bundel: opw
     nummer: '499'
+  kerkliedwiki: Hij komt in majesteit
   aliassen:
   - 'Zie het Lam van God: Hij nadert'
 - id: opw-500
@@ -2568,11 +3073,13 @@
   referenties:
   - bundel: opw
     nummer: '500'
+  kerkliedwiki: Heer, ik prijs uw naam
 - id: opw-501
   titel: Laat uw vrede heersen
   referenties:
   - bundel: opw
     nummer: '501'
+  kerkliedwiki: Laat uw vrede heersen
   aliassen:
   - Vader, mijn God, ik aanbid U
 - id: opw-502
@@ -2580,11 +3087,13 @@
   referenties:
   - bundel: opw
     nummer: '502'
+  kerkliedwiki: Jezus, ik wil heel dicht bij U komen
 - id: opw-503
   titel: Overvloedig geef Ik u
   referenties:
   - bundel: opw
     nummer: '503'
+  kerkliedwiki: Overvloedig geef Ik u
   aliassen:
   - Vrede zij u(overvloedig)
 - id: opw-504
@@ -2592,6 +3101,7 @@
   referenties:
   - bundel: opw
     nummer: '504'
+  kerkliedwiki: Roep het luid
   aliassen:
   - Hoor, een roep klinkt wereldwijd
 - id: opw-505
@@ -2599,6 +3109,7 @@
   referenties:
   - bundel: opw
     nummer: '505'
+  kerkliedwiki: Toon uw heerlijkheid
   aliassen:
   - Vader van de schepping
 - id: opw-506
@@ -2606,6 +3117,7 @@
   referenties:
   - bundel: opw
     nummer: '506'
+  kerkliedwiki: Zing het lied van het Lam
   aliassen:
   - Ik zing van het Lam
 - id: opw-507
@@ -2613,21 +3125,25 @@
   referenties:
   - bundel: opw
     nummer: '507'
+  kerkliedwiki: '''t Is goed om U te ontmoeten'
 - id: opw-508
   titel: God is zo groot
   referenties:
   - bundel: opw
     nummer: '508'
+  kerkliedwiki: God is zo groot
 - id: opw-509
   titel: Zo lief had God de Vader ons
   referenties:
   - bundel: opw
     nummer: '509'
+  kerkliedwiki: Zo lief had God de Vader ons
 - id: opw-510
   titel: Dit is mijn verlangen
   referenties:
   - bundel: opw
     nummer: '510'
+  kerkliedwiki: Dit is mijn verlangen
   aliassen:
   - Ik geef U mijn hart
 - id: opw-511
@@ -2635,6 +3151,7 @@
   referenties:
   - bundel: opw
     nummer: '511'
+  kerkliedwiki: Heer van genade
   aliassen:
   - Maak mijn hart vol van uw heerlijkheid
 - id: opw-512
@@ -2642,11 +3159,13 @@
   referenties:
   - bundel: opw
     nummer: '512'
+  kerkliedwiki: Wij verhogen U
 - id: opw-513
   titel: Halleluja, halleluja, halleluja
   referenties:
   - bundel: opw
     nummer: '513'
+  kerkliedwiki: Halleluja, halleluja, halleluja
   aliassen:
   - De almachtige God
 - id: opw-514
@@ -2654,26 +3173,31 @@
   referenties:
   - bundel: opw
     nummer: '514'
+  kerkliedwiki: I went to the enemy’s camp
 - id: opw-515
   titel: Can you believe
   referenties:
   - bundel: opw
     nummer: '515'
+  kerkliedwiki: Can you believe
 - id: opw-516
   titel: Look what the Lord has done
   referenties:
   - bundel: opw
     nummer: '516'
+  kerkliedwiki: Look what the Lord has done
 - id: opw-517
   titel: Gezegend zijn zij
   referenties:
   - bundel: opw
     nummer: '517'
+  kerkliedwiki: Gezegend zijn zij
 - id: opw-518
   titel: Heer, U bent altijd bij mij
   referenties:
   - bundel: opw
     nummer: '518'
+  kerkliedwiki: Heer, U bent altijd bij mij
   aliassen:
   - Heer, U doorgrondt en kent mij
 - id: opw-519
@@ -2681,16 +3205,19 @@
   referenties:
   - bundel: opw
     nummer: '519'
+  kerkliedwiki: Ik vertrouw op U
 - id: opw-520
   titel: Wees mijn verlangen
   referenties:
   - bundel: opw
     nummer: '520'
+  kerkliedwiki: Wees mijn verlangen
 - id: opw-521
   titel: Ik ren naar U toe
   referenties:
   - bundel: opw
     nummer: '521'
+  kerkliedwiki: Ik ren naar U toe
   aliassen:
   - U zorgt voor heel de schepping
 - id: opw-522
@@ -2698,6 +3225,7 @@
   referenties:
   - bundel: opw
     nummer: '522'
+  kerkliedwiki: Er komt een tijd van grote opwekking
   aliassen:
   - Vader, stort uw Geest uit
 - id: opw-523
@@ -2705,6 +3233,7 @@
   referenties:
   - bundel: opw
     nummer: '523'
+  kerkliedwiki: De sterre gaat stralen
   aliassen:
   - Laat ieder het horen
 - id: opw-524
@@ -2712,6 +3241,7 @@
   referenties:
   - bundel: opw
     nummer: '524'
+  kerkliedwiki: Het licht verschijnt
   aliassen:
   - Als 's morgens de zon opgaat
 - id: opw-525
@@ -2719,61 +3249,73 @@
   referenties:
   - bundel: opw
     nummer: '525'
+  kerkliedwiki: Jubel het uit
 - id: opw-526
   titel: Goed nieuws, goed nieuws
   referenties:
   - bundel: opw
     nummer: '526'
+  kerkliedwiki: Goed nieuws, goed nieuws
 - id: opw-527
   titel: Licht in de nacht
   referenties:
   - bundel: opw
     nummer: '527'
+  kerkliedwiki: Licht in de nacht
 - id: opw-528
   titel: Hoor, de engelen zingen de eer
   referenties:
   - bundel: opw
     nummer: '528'
+  kerkliedwiki: Hoor, de engelen zingen de eer
 - id: opw-529
   titel: Komt, laten wij aanbidden
   referenties:
   - bundel: opw
     nummer: '529'
+  kerkliedwiki: Komt, laten wij aanbidden
 - id: opw-530
   titel: Bewijs nu eer aan Jezus’ naam
   referenties:
   - bundel: opw
     nummer: '530'
+  kerkliedwiki: Bewijs nu eer aan Jezus’ naam
 - id: opw-531
   titel: Immanuël, o Immanuël
   referenties:
   - bundel: opw
     nummer: '531'
+  kerkliedwiki: Immanuël, o Immanuël
 - id: opw-532
   titel: Wees gerust
   referenties:
   - bundel: opw
     nummer: '532'
+  kerkliedwiki: Wees gerust
 - id: opw-533
   titel: Eén klein kind
   referenties:
   - bundel: opw
     nummer: '533'
+  kerkliedwiki: Eén klein kind
 - id: opw-534
   titel: Jezus, Gods heerlijkheid verschijnt
   referenties:
   - bundel: opw
     nummer: '534'
+  kerkliedwiki: Jezus, Gods heerlijkheid verschijnt
 - id: opw-535
   titel: In het stro van een geleende kribbe
   referenties:
   - bundel: opw
     nummer: '535'
+  kerkliedwiki: In het stro van een geleende kribbe
 - id: opw-536
   titel: Kind van het licht (Zuiderveld)
   referenties:
   - bundel: opw
     nummer: '536'
+  kerkliedwiki: Kind van het licht (Zuiderveld)
   aliassen:
   - Hoe lang heeft de mensheid gebeden
 - id: opw-537
@@ -2781,11 +3323,13 @@
   referenties:
   - bundel: opw
     nummer: '537'
+  kerkliedwiki: Ere zij God, ere zij God
 - id: opw-538
   titel: De Koning komt, dit is het uur
   referenties:
   - bundel: opw
     nummer: '538'
+  kerkliedwiki: De Koning komt, dit is het uur
 - id: opw-539
   titel: 'Kom, nu is de tijd: aanbid Hem'
   referenties:
@@ -2796,6 +3340,7 @@
   referenties:
   - bundel: opw
     nummer: '540'
+  kerkliedwiki: Kom, laten wij aanbidden
   aliassen:
   - Hij mat de wateren met zijn hand
 - id: opw-541
@@ -2803,6 +3348,7 @@
   referenties:
   - bundel: opw
     nummer: '541'
+  kerkliedwiki: Alles is mogelijk
   aliassen:
   - Almachtig God die mij bevrijdt
 - id: opw-542
@@ -2810,11 +3356,13 @@
   referenties:
   - bundel: opw
     nummer: '542'
+  kerkliedwiki: God van trouw
 - id: opw-543
   titel: U bent de Heer die ik dien
   referenties:
   - bundel: opw
     nummer: '543'
+  kerkliedwiki: U bent de Heer die ik dien
   aliassen:
   - U maakte mij tot een ander mens
 - id: opw-544
@@ -2822,6 +3370,7 @@
   referenties:
   - bundel: opw
     nummer: '544'
+  kerkliedwiki: Meer dan ooit
   aliassen:
   - Meer dan rijkdom, meer dan macht
 - id: opw-545
@@ -2829,6 +3378,7 @@
   referenties:
   - bundel: opw
     nummer: '545'
+  kerkliedwiki: Op dat moment
   aliassen:
   - Jezus, Heer, wanneer ik aan uw offer denk
 - id: opw-546
@@ -2836,11 +3386,13 @@
   referenties:
   - bundel: opw
     nummer: '546'
+  kerkliedwiki: Nabij Gods hoog verheven troon
 - id: opw-547
   titel: Vrolijk lied
   referenties:
   - bundel: opw
     nummer: '547'
+  kerkliedwiki: Vrolijk lied
   aliassen:
   - Ik kan wel blijven zingen
 - id: opw-548
@@ -2848,6 +3400,7 @@
   referenties:
   - bundel: opw
     nummer: '548'
+  kerkliedwiki: Hart van aanbidding
   aliassen:
   - De muziek vervaagt
 - id: opw-549
@@ -2855,21 +3408,25 @@
   referenties:
   - bundel: opw
     nummer: '549'
+  kerkliedwiki: Ik kniel neer en belijd
 - id: opw-550
   titel: Liefdevol trekt U mij dicht aan uw hart
   referenties:
   - bundel: opw
     nummer: '550'
+  kerkliedwiki: Liefdevol trekt U mij dicht aan uw hart
 - id: opw-551
   titel: Ik zie uit naar de dag
   referenties:
   - bundel: opw
     nummer: '551'
+  kerkliedwiki: Ik zie uit naar de dag
 - id: opw-552
   titel: Herstel ons land
   referenties:
   - bundel: opw
     nummer: '552'
+  kerkliedwiki: Herstel ons land
   aliassen:
   - Als mijn volk zich vernedert voor Mij
 - id: opw-553
@@ -2877,13 +3434,16 @@
   referenties:
   - bundel: opw
     nummer: '553'
+  kerkliedwiki: Hoor ons loflied
   aliassen:
   - Laat het feest zijn in de huizen
+  - Hoor ons loflied
 - id: opw-554
   titel: Mijn verlosser leeft
   referenties:
   - bundel: opw
     nummer: '554'
+  kerkliedwiki: Mijn verlosser leeft
   aliassen:
   - 'Ik weet: Hij heeft mij gered'
 - id: opw-555
@@ -2891,21 +3451,25 @@
   referenties:
   - bundel: opw
     nummer: '555'
+  kerkliedwiki: Ik geloof in het bloed van Jezus
 - id: opw-556
   titel: Prijst God die ons het leven geeft
   referenties:
   - bundel: opw
     nummer: '556'
+  kerkliedwiki: Prijst God die ons het leven geeft
 - id: opw-557
   titel: Laat uw glorie zien
   referenties:
   - bundel: opw
     nummer: '557'
+  kerkliedwiki: Laat uw glorie zien
 - id: opw-558
   titel: Voor uw grote naam
   referenties:
   - bundel: opw
     nummer: '558'
+  kerkliedwiki: Voor uw grote naam
   aliassen:
   - Wij zijn als adem, U was er altijd
 - id: opw-559
@@ -2913,16 +3477,19 @@
   referenties:
   - bundel: opw
     nummer: '559'
+  kerkliedwiki: Schijn met uw licht in mijn hart, Heer
 - id: opw-560
   titel: Mijn eerste liefde doet vuur oplaaien
   referenties:
   - bundel: opw
     nummer: '560'
+  kerkliedwiki: Mijn eerste liefde doet vuur oplaaien
 - id: opw-561
   titel: Nederig van hart
   referenties:
   - bundel: opw
     nummer: '561'
+  kerkliedwiki: Nederig van hart
   aliassen:
   - Hier aan uw voeten, Heer
 - id: opw-562
@@ -2930,6 +3497,7 @@
   referenties:
   - bundel: opw
     nummer: '562'
+  kerkliedwiki: Voor altijd mijn vriend
   aliassen:
   - U noemde mijn bij mijn naam
 - id: opw-563
@@ -2937,21 +3505,25 @@
   referenties:
   - bundel: opw
     nummer: '563'
+  kerkliedwiki: I have a light
 - id: opw-564
   titel: Ik loop de wedloop die voor mij ligt
   referenties:
   - bundel: opw
     nummer: '564'
+  kerkliedwiki: Ik loop de wedloop die voor mij ligt
 - id: opw-565
   titel: Geest van God, blaas op mij
   referenties:
   - bundel: opw
     nummer: '565'
+  kerkliedwiki: Geest van God, blaas op mij
 - id: opw-566
   titel: Machtig Heer
   referenties:
   - bundel: opw
     nummer: '566'
+  kerkliedwiki: Machtig Heer
   aliassen:
   - Ik verlang naar uw aanwezigheid
 - id: opw-567
@@ -2959,16 +3531,19 @@
   referenties:
   - bundel: opw
     nummer: '567'
+  kerkliedwiki: Jezus, Jezus, Heiland, Redder
 - id: opw-568
   titel: Vier nu feest, geef Hem eer
   referenties:
   - bundel: opw
     nummer: '568'
+  kerkliedwiki: Vier nu feest, geef Hem eer
 - id: opw-569
   titel: Regeer in mij
   referenties:
   - bundel: opw
     nummer: '569'
+  kerkliedwiki: Regeer in mij
   aliassen:
   - Over al wat leeft, bent U de hoogste Heer
 - id: opw-570
@@ -2976,21 +3551,25 @@
   referenties:
   - bundel: opw
     nummer: '570'
+  kerkliedwiki: Dit is de tijd van Elia
 - id: opw-571
   titel: Dit is de dag die de Heer ons geeft (Fitts)
   referenties:
   - bundel: opw
     nummer: '571'
+  kerkliedwiki: Dit is de dag die de Heer ons geeft (Fitts)
 - id: opw-572
   titel: Als wij samenkomen
   referenties:
   - bundel: opw
     nummer: '572'
+  kerkliedwiki: Als wij samenkomen
 - id: opw-573
   titel: U bent welkom
   referenties:
   - bundel: opw
     nummer: '573'
+  kerkliedwiki: U bent welkom
   aliassen:
   - We zijn hier bij elkaar
 - id: opw-574
@@ -2998,16 +3577,19 @@
   referenties:
   - bundel: opw
     nummer: '574'
+  kerkliedwiki: Groot is Hij
 - id: opw-575
   titel: Jezus alleen, ik bouw op Hem
   referenties:
   - bundel: opw
     nummer: '575'
+  kerkliedwiki: Jezus alleen, ik bouw op Hem
 - id: opw-576
   titel: Immanuël
   referenties:
   - bundel: opw
     nummer: '576'
+  kerkliedwiki: Immanuël
   aliassen:
   - Als wij samen U aanbidden
 - id: opw-577
@@ -3015,21 +3597,25 @@
   referenties:
   - bundel: opw
     nummer: '577'
+  kerkliedwiki: Jezus, allerhoogste naam
 - id: opw-578
   titel: U redde mij en riep mijn naam
   referenties:
   - bundel: opw
     nummer: '578'
+  kerkliedwiki: U redde mij en riep mijn naam
 - id: opw-579
   titel: Dank U, dank U voor uw kostbare bloed
   referenties:
   - bundel: opw
     nummer: '579'
+  kerkliedwiki: Dank U, dank U voor uw kostbare bloed
 - id: opw-580
   titel: Ik ben zo dankbaar
   referenties:
   - bundel: opw
     nummer: '580'
+  kerkliedwiki: Ik ben zo dankbaar
   aliassen:
   - Jezus, Hij kwam om ons leven te geven
 - id: opw-581
@@ -3037,6 +3623,7 @@
   referenties:
   - bundel: opw
     nummer: '581'
+  kerkliedwiki: Til mij op
   aliassen:
   - Ik wil heel dicht bij U zijn
 - id: opw-582
@@ -3044,16 +3631,19 @@
   referenties:
   - bundel: opw
     nummer: '582'
+  kerkliedwiki: Jezus, alles geef ik U
 - id: opw-583
   titel: Machtige Heer en God
   referenties:
   - bundel: opw
     nummer: '583'
+  kerkliedwiki: Machtige Heer en God
 - id: opw-584
   titel: Heilig is de Heer onze God
   referenties:
   - bundel: opw
     nummer: '584'
+  kerkliedwiki: Heilig is de Heer onze God
   aliassen:
   - Zo machtig, zo waardig
 - id: opw-585
@@ -3061,11 +3651,13 @@
   referenties:
   - bundel: opw
     nummer: '585'
+  kerkliedwiki: Er is een dag
 - id: opw-586
   titel: Hij is Heer
   referenties:
   - bundel: opw
     nummer: '586'
+  kerkliedwiki: Hij is Heer
   aliassen:
   - Heel de schepping geeft U eer
 - id: opw-587
@@ -3073,6 +3665,7 @@
   referenties:
   - bundel: opw
     nummer: '587'
+  kerkliedwiki: U geeft een nieuw lied
   aliassen:
   - Ik was verloren, maar U redde mij
 - id: opw-588
@@ -3080,36 +3673,43 @@
   referenties:
   - bundel: opw
     nummer: '588'
+  kerkliedwiki: Er is geen vriend zo trouw als Jezus
 - id: opw-589
   titel: Ik wil juichen voor U, mijn Heer
   referenties:
   - bundel: opw
     nummer: '589'
+  kerkliedwiki: Ik wil juichen voor U, mijn Heer
 - id: opw-590
   titel: O mijn ziel, sta op en prijs je maker
   referenties:
   - bundel: opw
     nummer: '590'
+  kerkliedwiki: O mijn ziel, sta op en prijs je maker
 - id: opw-591
   titel: Ik zie de Heer
   referenties:
   - bundel: opw
     nummer: '591'
+  kerkliedwiki: Ik zie de Heer
 - id: opw-592
   titel: God van licht, schijn in mij
   referenties:
   - bundel: opw
     nummer: '592'
+  kerkliedwiki: God van licht, schijn in mij
 - id: opw-593
   titel: Lam van God, o, heilig Lam van God
   referenties:
   - bundel: opw
     nummer: '593'
+  kerkliedwiki: Lam van God, o, heilig Lam van God
 - id: opw-594
   titel: Uw naam is heilig
   referenties:
   - bundel: opw
     nummer: '594'
+  kerkliedwiki: Uw naam is heilig
   aliassen:
   - U bent 'Ik ben' op de troon
 - id: opw-595
@@ -3117,11 +3717,13 @@
   referenties:
   - bundel: opw
     nummer: '595'
+  kerkliedwiki: Licht van de wereld
 - id: opw-596
   titel: Doordrenk mij, Heer
   referenties:
   - bundel: opw
     nummer: '596'
+  kerkliedwiki: Doordrenk mij, Heer
   aliassen:
   - Uw liefde, stralend als de zon
 - id: opw-597
@@ -3129,11 +3731,13 @@
   referenties:
   - bundel: opw
     nummer: '597'
+  kerkliedwiki: Uw liefde is zo prachtig
 - id: opw-598
   titel: Uw sterke hand
   referenties:
   - bundel: opw
     nummer: '598'
+  kerkliedwiki: Uw sterke hand
   aliassen:
   - Machtige Heer, grote Verlosser
 - id: opw-599
@@ -3141,6 +3745,7 @@
   referenties:
   - bundel: opw
     nummer: '599'
+  kerkliedwiki: Kom tot de Vader
   aliassen:
   - Nog voordat je bestond
 - id: opw-600
@@ -3148,21 +3753,25 @@
   referenties:
   - bundel: opw
     nummer: '600'
+  kerkliedwiki: Open mijn ogen voor de schoonheid van uw schepping
 - id: opw-601
   titel: Deel door ons uw liefde uit
   referenties:
   - bundel: opw
     nummer: '601'
+  kerkliedwiki: Deel door ons uw liefde uit
 - id: opw-602
   titel: Vrede van God
   referenties:
   - bundel: opw
     nummer: '602'
+  kerkliedwiki: Vrede van God
 - id: opw-603
   titel: Vier nu feest, want God is goed
   referenties:
   - bundel: opw
     nummer: '603'
+  kerkliedwiki: Vier nu feest, want God is goed
   aliassen:
   - Ruil nu je rouwkleed in
 - id: opw-604
@@ -3170,21 +3779,25 @@
   referenties:
   - bundel: opw
     nummer: '604'
+  kerkliedwiki: Kom en laat ons prijzen
 - id: opw-605
   titel: Geef ons een lofgewaad, Heer
   referenties:
   - bundel: opw
     nummer: '605'
+  kerkliedwiki: Geef ons een lofgewaad, Heer
 - id: opw-606
   titel: Veilig, veilig, veilig rustend in uw armen, Heer
   referenties:
   - bundel: opw
     nummer: '606'
+  kerkliedwiki: Veilig, veilig, veilig rustend in uw armen, Heer
 - id: opw-607
   titel: Machtige Redder
   referenties:
   - bundel: opw
     nummer: '607'
+  kerkliedwiki: Machtige Redder
   aliassen:
   - Elke dag wil ik zingen van uw liefde
 - id: opw-608
@@ -3192,16 +3805,19 @@
   referenties:
   - bundel: opw
     nummer: '608'
+  kerkliedwiki: Waai met uw Geest, Heer
 - id: opw-609
   titel: U bent heilig
   referenties:
   - bundel: opw
     nummer: '609'
+  kerkliedwiki: U bent heilig
 - id: opw-610
   titel: Als gebed de hemel raakt
   referenties:
   - bundel: opw
     nummer: '610'
+  kerkliedwiki: Als gebed de hemel raakt
   aliassen:
   - Wij staan voor uw troon
 - id: opw-611
@@ -3209,11 +3825,13 @@
   referenties:
   - bundel: opw
     nummer: '611'
+  kerkliedwiki: Niet door kracht
 - id: opw-612
   titel: En ik kom tot U
   referenties:
   - bundel: opw
     nummer: '612'
+  kerkliedwiki: En ik kom tot U
   aliassen:
   - In uw aanwezigheid
 - id: opw-613
@@ -3221,11 +3839,13 @@
   referenties:
   - bundel: opw
     nummer: '613'
+  kerkliedwiki: Geliefde, Gezegende
 - id: opw-614
   titel: Uw genade is mij genoeg
   referenties:
   - bundel: opw
     nummer: '614'
+  kerkliedwiki: Uw genade is mij genoeg
   aliassen:
   - Zie, hoe Jezus daar loopt in Jeruzalem
 - id: opw-615
@@ -3233,6 +3853,7 @@
   referenties:
   - bundel: opw
     nummer: '615'
+  kerkliedwiki: Waardig is het Lam
   aliassen:
   - Dank U voor het kruis Heer
 - id: opw-616
@@ -3240,11 +3861,13 @@
   referenties:
   - bundel: opw
     nummer: '616'
+  kerkliedwiki: Houd me dicht bij U
 - id: opw-617
   titel: Hij kent mijn naam
   referenties:
   - bundel: opw
     nummer: '617'
+  kerkliedwiki: Hij kent mijn naam
   aliassen:
   - Een machtig Maker
 - id: opw-618
@@ -3252,11 +3875,13 @@
   referenties:
   - bundel: opw
     nummer: '618'
+  kerkliedwiki: Jezus, hoop van de volken
 - id: opw-619
   titel: Sta op en prijs Hem!
   referenties:
   - bundel: opw
     nummer: '619'
+  kerkliedwiki: Sta op en prijs Hem!
   aliassen:
   - Kom nu hemel, wees blij
 - id: opw-620
@@ -3264,6 +3889,7 @@
   referenties:
   - bundel: opw
     nummer: '620'
+  kerkliedwiki: Voor eeuwig
   aliassen:
   - Prijs God de Heer die ons leven is
 - id: opw-621
@@ -3271,21 +3897,25 @@
   referenties:
   - bundel: opw
     nummer: '621'
+  kerkliedwiki: U bent mijn anker
 - id: opw-622
   titel: Groot is de Heer God Almachtig
   referenties:
   - bundel: opw
     nummer: '622'
+  kerkliedwiki: Groot is de Heer God Almachtig
 - id: opw-623
   titel: Laat het huis gevuld zijn
   referenties:
   - bundel: opw
     nummer: '623'
+  kerkliedwiki: Laat het huis gevuld zijn
 - id: opw-624
   titel: Wees genadig (Merkel)
   referenties:
   - bundel: opw
     nummer: '624'
+  kerkliedwiki: Wees genadig (Merkel)
   aliassen:
   - De woorden die U sprak, Heer
 - id: opw-625
@@ -3293,6 +3923,7 @@
   referenties:
   - bundel: opw
     nummer: '625'
+  kerkliedwiki: Wat een liefde
   aliassen:
   - Bij U ben ik thuis
 - id: opw-626
@@ -3300,6 +3931,7 @@
   referenties:
   - bundel: opw
     nummer: '626'
+  kerkliedwiki: Prachtige God
   aliassen:
   - Eindeloos, zo eindeloos
 - id: opw-627
@@ -3307,16 +3939,19 @@
   referenties:
   - bundel: opw
     nummer: '627'
+  kerkliedwiki: Jezus, licht in de duisternis
 - id: opw-628
   titel: Een hoop die zeker is
   referenties:
   - bundel: opw
     nummer: '628'
+  kerkliedwiki: Een hoop die zeker is
 - id: opw-629
   titel: Als er vergeving is
   referenties:
   - bundel: opw
     nummer: '629'
+  kerkliedwiki: Als er vergeving is
   aliassen:
   - Hoe kan ik verder leven
 - id: opw-630
@@ -3324,6 +3959,7 @@
   referenties:
   - bundel: opw
     nummer: '630'
+  kerkliedwiki: Vader, U bent goed
   aliassen:
   - Op elk moment van mijn leven
 - id: opw-631
@@ -3336,11 +3972,13 @@
   referenties:
   - bundel: opw
     nummer: '632'
+  kerkliedwiki: Wij zijn het leger van God
 - id: opw-633
   titel: Agnus Dei (Halleluja)
   referenties:
   - bundel: opw
     nummer: '633'
+  kerkliedwiki: Agnus Dei (Halleluja)
   aliassen:
   - Halleluja, halleluja, want de Heer God Almachtig regeert
 - id: opw-634
@@ -3348,16 +3986,19 @@
   referenties:
   - bundel: opw
     nummer: '634'
+  kerkliedwiki: U bent heilig en rechtvaardig
 - id: opw-635
   titel: Wij zijn bij elkaar om U te eren
   referenties:
   - bundel: opw
     nummer: '635'
+  kerkliedwiki: Wij zijn bij elkaar om U te eren
 - id: opw-636
   titel: Alleen een God als U
   referenties:
   - bundel: opw
     nummer: '636'
+  kerkliedwiki: Alleen een God als U
   aliassen:
   - Eer en glorie van de mens
 - id: opw-637
@@ -3365,11 +4006,13 @@
   referenties:
   - bundel: opw
     nummer: '637'
+  kerkliedwiki: Erken nu de Heer
 - id: opw-638
   titel: Prijs Adonai
   referenties:
   - bundel: opw
     nummer: '638'
+  kerkliedwiki: Prijs Adonai
   aliassen:
   - Wie is als Hij
 - id: opw-639
@@ -3377,11 +4020,13 @@
   referenties:
   - bundel: opw
     nummer: '639'
+  kerkliedwiki: Ik heb U lief
 - id: opw-640
   titel: Mijn hulp is van U, Heer
   referenties:
   - bundel: opw
     nummer: '640'
+  kerkliedwiki: Mijn hulp is van U, Heer
   aliassen:
   - Ik hef mijn ogen op naar de bergen
 - id: opw-641
@@ -3389,11 +4034,13 @@
   referenties:
   - bundel: opw
     nummer: '641'
+  kerkliedwiki: U heeft mij voor Uzelf gemaakt
 - id: opw-642
   titel: De Rivier
   referenties:
   - bundel: opw
     nummer: '642'
+  kerkliedwiki: De Rivier
   aliassen:
   - Al mijn zonden, al mijn zorgen
 - id: opw-643
@@ -3401,11 +4048,13 @@
   referenties:
   - bundel: opw
     nummer: '643'
+  kerkliedwiki: Al voor mijn leven is ontstaan
 - id: opw-644
   titel: Ik schaam mij niet
   referenties:
   - bundel: opw
     nummer: '644'
+  kerkliedwiki: Ik schaam mij niet
 - id: opw-645
   titel: 'Ik kies vandaag: ik leef voor U'
   referenties:
@@ -3416,11 +4065,13 @@
   referenties:
   - bundel: opw
     nummer: '646'
+  kerkliedwiki: Heer, zie uw huis (Psalm 74)
 - id: opw-647
   titel: Toen U bad werd brood vermeerderd
   referenties:
   - bundel: opw
     nummer: '647'
+  kerkliedwiki: Toen U bad werd brood vermeerderd
   aliassen:
   - Liefde, tastbaar
 - id: opw-648
@@ -3428,6 +4079,7 @@
   referenties:
   - bundel: opw
     nummer: '648'
+  kerkliedwiki: Levende offers
   aliassen:
   - U roept ons, Vader
 - id: opw-649
@@ -3435,6 +4087,7 @@
   referenties:
   - bundel: opw
     nummer: '649'
+  kerkliedwiki: Bouw uw Kerk
   aliassen:
   - Jezus, onze Schepper God
 - id: opw-650
@@ -3442,6 +4095,7 @@
   referenties:
   - bundel: opw
     nummer: '650'
+  kerkliedwiki: Daarom komt er nooit een eind
   aliassen:
   - Voor uw schoonheid, ons getoond
 - id: opw-651
@@ -3449,6 +4103,7 @@
   referenties:
   - bundel: opw
     nummer: '651'
+  kerkliedwiki: Er is een rots
   aliassen:
   - U bent het licht in deze tijd
 - id: opw-652
@@ -3456,16 +4111,19 @@
   referenties:
   - bundel: opw
     nummer: '652'
+  kerkliedwiki: Zing voor de Koning
 - id: opw-653
   titel: Kom, o bron van zegeningen
   referenties:
   - bundel: opw
     nummer: '653'
+  kerkliedwiki: Kom, o bron van zegeningen
 - id: opw-654
   titel: De vreugde van U is mijn kracht
   referenties:
   - bundel: opw
     nummer: '654'
+  kerkliedwiki: De vreugde van U is mijn kracht
   aliassen:
   - Dank U voor deze nieuwe dag
 - id: opw-655
@@ -3473,6 +4131,7 @@
   referenties:
   - bundel: opw
     nummer: '655'
+  kerkliedwiki: Ik prijs U met mijn dans
   aliassen:
   - Ik wil zingen voor de Heer
 - id: opw-656
@@ -3480,11 +4139,13 @@
   referenties:
   - bundel: opw
     nummer: '656'
+  kerkliedwiki: Ontwaak, verhef je stem
 - id: opw-657
   titel: Zie het kruis
   referenties:
   - bundel: opw
     nummer: '657'
+  kerkliedwiki: Zie het kruis
   aliassen:
   - Zie, de dag breekt aan
 - id: opw-658
@@ -3492,16 +4153,19 @@
   referenties:
   - bundel: opw
     nummer: '658'
+  kerkliedwiki: Jezus, uw naam
 - id: opw-659
   titel: Jezus, stralend licht
   referenties:
   - bundel: opw
     nummer: '659'
+  kerkliedwiki: Jezus, stralend licht
 - id: opw-660
   titel: U bent welkom in dit huis
   referenties:
   - bundel: opw
     nummer: '660'
+  kerkliedwiki: U bent welkom in dit huis
   aliassen:
   - Bron van leven, stroom van zegen
 - id: opw-661
@@ -3509,6 +4173,7 @@
   referenties:
   - bundel: opw
     nummer: '661'
+  kerkliedwiki: De Koning in zijn pracht
   aliassen:
   - Maak groot onze God
 - id: opw-662
@@ -3516,6 +4181,7 @@
   referenties:
   - bundel: opw
     nummer: '662'
+  kerkliedwiki: God regeert
   aliassen:
   - U bent heilig, heilig Heer
 - id: opw-663
@@ -3523,6 +4189,7 @@
   referenties:
   - bundel: opw
     nummer: '663'
+  kerkliedwiki: Het gaat steeds om U
   aliassen:
   - Jezus, redder van mijn ziel
 - id: opw-664
@@ -3530,6 +4197,7 @@
   referenties:
   - bundel: opw
     nummer: '664'
+  kerkliedwiki: Wij buigen neer
   aliassen:
   - Rijken en armen
 - id: opw-665
@@ -3537,6 +4205,7 @@
   referenties:
   - bundel: opw
     nummer: '665'
+  kerkliedwiki: Tot aan die dag
   aliassen:
   - Ooit komt er een dag
 - id: opw-667
@@ -3544,6 +4213,7 @@
   referenties:
   - bundel: opw
     nummer: '667'
+  kerkliedwiki: Spreek tot de volken
   aliassen:
   - Hoor het geluid
 - id: opw-668
@@ -3551,11 +4221,13 @@
   referenties:
   - bundel: opw
     nummer: '668'
+  kerkliedwiki: Heer, U bent goed
 - id: opw-669
   titel: Adonai
   referenties:
   - bundel: opw
     nummer: '669'
+  kerkliedwiki: Adonai
   aliassen:
   - Heer van de eeuwigheid
 - id: opw-670
@@ -3563,11 +4235,13 @@
   referenties:
   - bundel: opw
     nummer: '670'
+  kerkliedwiki: Op Hem rust mijn geloof
 - id: opw-671
   titel: Lof, aanbidding
   referenties:
   - bundel: opw
     nummer: '671'
+  kerkliedwiki: Lof, aanbidding
   aliassen:
   - U schiep zon en maan en sterrenpracht
 - id: opw-672
@@ -3575,21 +4249,25 @@
   referenties:
   - bundel: opw
     nummer: '672'
+  kerkliedwiki: Heerser over alle dingen
 - id: opw-673
   titel: Heer van de hemelse machten
   referenties:
   - bundel: opw
     nummer: '673'
+  kerkliedwiki: Heer van de hemelse machten
 - id: opw-674
   titel: Zie de stroom van Jezus' liefde
   referenties:
   - bundel: opw
     nummer: '674'
+  kerkliedwiki: Zie de stroom van Jezus' liefde
 - id: opw-675
   titel: Al wat leeft
   referenties:
   - bundel: opw
     nummer: '675'
+  kerkliedwiki: Al wat leeft
   aliassen:
   - Vader, ik kom in uw heiligdom binnen
 - id: opw-676
@@ -3597,26 +4275,31 @@
   referenties:
   - bundel: opw
     nummer: '676'
+  kerkliedwiki: Welkom in ons midden, Jezus
 - id: opw-677
   titel: In het diepst van de nacht
   referenties:
   - bundel: opw
     nummer: '677'
+  kerkliedwiki: In het diepst van de nacht
 - id: opw-678
   titel: God van het licht
   referenties:
   - bundel: opw
     nummer: '678'
+  kerkliedwiki: God van het licht
 - id: opw-679
   titel: Hij is hier, Hij is bij ons
   referenties:
   - bundel: opw
     nummer: '679'
+  kerkliedwiki: Hij is hier, Hij is bij ons
 - id: opw-680
   titel: Mijn Redder
   referenties:
   - bundel: opw
     nummer: '680'
+  kerkliedwiki: Mijn Redder
   aliassen:
   - Iedereen zoekt naar liefde
 - id: opw-681
@@ -3624,6 +4307,7 @@
   referenties:
   - bundel: opw
     nummer: '681'
+  kerkliedwiki: Hosanna, Hosanna
   aliassen:
   - Ik zie de grote Koning
 - id: opw-682
@@ -3631,11 +4315,13 @@
   referenties:
   - bundel: opw
     nummer: '682'
+  kerkliedwiki: U, de Leeuw van Juda
 - id: opw-683
   titel: Stap voor stap
   referenties:
   - bundel: opw
     nummer: '683'
+  kerkliedwiki: Stap voor stap / Voor eeuwig zingen wij
   aliassen:
   - Voor eeuwig zingen wij
   - Heer, U bent mijn God
@@ -3644,6 +4330,7 @@
   referenties:
   - bundel: opw
     nummer: '684'
+  kerkliedwiki: Adembenemend
   aliassen:
   - Uw majesteit is onaantastbaar
 - id: opw-685
@@ -3651,6 +4338,7 @@
   referenties:
   - bundel: opw
     nummer: '685'
+  kerkliedwiki: Hosanna
   aliassen:
   - Met ons lied, Heer
 - id: opw-686
@@ -3658,6 +4346,7 @@
   referenties:
   - bundel: opw
     nummer: '686'
+  kerkliedwiki: God is hier
   aliassen:
   - Uw nabijheid vernieuwt en geneest
 - id: opw-687
@@ -3665,21 +4354,25 @@
   referenties:
   - bundel: opw
     nummer: '687'
+  kerkliedwiki: Heer, wijs mij uw weg
 - id: opw-688
   titel: Genade zo groot
   referenties:
   - bundel: opw
     nummer: '688'
+  kerkliedwiki: Genade zo groot
 - id: opw-689
   titel: Spreek, o Heer
   referenties:
   - bundel: opw
     nummer: '689'
+  kerkliedwiki: Spreek, o Heer
 - id: opw-690
   titel: Hij leeft voor eeuwig, amen
   referenties:
   - bundel: opw
     nummer: '690'
+  kerkliedwiki: Hij leeft voor eeuwig, amen
   aliassen:
   - Zing het overal
 - id: opw-691
@@ -3687,11 +4380,13 @@
   referenties:
   - bundel: opw
     nummer: '691'
+  kerkliedwiki: Heb de Heer, je God, lief
 - id: opw-692
   titel: U bent mijn schild
   referenties:
   - bundel: opw
     nummer: '692'
+  kerkliedwiki: U bent mijn schild
   aliassen:
   - Mijn Heer zal ik altijd prijzen
 - id: opw-693
@@ -3699,6 +4394,7 @@
   referenties:
   - bundel: opw
     nummer: '693'
+  kerkliedwiki: Vaste grond
   aliassen:
   - God, voor U is niets onmogelijk
 - id: opw-694
@@ -3706,11 +4402,13 @@
   referenties:
   - bundel: opw
     nummer: '694'
+  kerkliedwiki: Ik bouw op Jezus, anders niet
 - id: opw-695
   titel: Stil
   referenties:
   - bundel: opw
     nummer: '695'
+  kerkliedwiki: Stil
   aliassen:
   - Verberg mij nu
 - id: opw-696
@@ -3718,11 +4416,13 @@
   referenties:
   - bundel: opw
     nummer: '696'
+  kerkliedwiki: Onvoorstelbaar, ontzagwekkend
 - id: opw-697
   titel: Al wat ik ben
   referenties:
   - bundel: opw
     nummer: '697'
+  kerkliedwiki: Al wat ik ben
   aliassen:
   - Jezus, ik geloof in U
 - id: opw-698
@@ -3730,6 +4430,7 @@
   referenties:
   - bundel: opw
     nummer: '698'
+  kerkliedwiki: Nooit meer alleen
   aliassen:
   - Ook al gaat mijn weg
 - id: opw-699
@@ -3737,6 +4438,7 @@
   referenties:
   - bundel: opw
     nummer: '699'
+  kerkliedwiki: Wij hebben hoop die zeker is
   aliassen:
   - Wij hebben hoop die zeker is
 - id: opw-700
@@ -3744,6 +4446,7 @@
   referenties:
   - bundel: opw
     nummer: '700'
+  kerkliedwiki: Een nieuwe dag
   aliassen:
   - Kom zing een nieuw lied
 - id: opw-701
@@ -3751,11 +4454,13 @@
   referenties:
   - bundel: opw
     nummer: '701'
+  kerkliedwiki: Hoor de roep van de Koning
 - id: opw-702
   titel: De God die eeuwig leeft
   referenties:
   - bundel: opw
     nummer: '702'
+  kerkliedwiki: De God die eeuwig leeft
   aliassen:
   - Er is kracht voor wie hopen op de Heer
 - id: opw-703
@@ -3763,16 +4468,19 @@
   referenties:
   - bundel: opw
     nummer: '703'
+  kerkliedwiki: Zoals een hinde smacht
 - id: opw-704
   titel: O kerk, sta op
   referenties:
   - bundel: opw
     nummer: '704'
+  kerkliedwiki: O kerk, sta op
 - id: opw-705
   titel: Toon mijn liefde
   referenties:
   - bundel: opw
     nummer: '705'
+  kerkliedwiki: Toon mijn liefde
   aliassen:
   - Aan de maaltijd wordt het stil
 - id: opw-706
@@ -3780,11 +4488,13 @@
   referenties:
   - bundel: opw
     nummer: '706'
+  kerkliedwiki: Zie hoe Jezus lijdt voor mij
 - id: opw-707
   titel: Met diep ontzag
   referenties:
   - bundel: opw
     nummer: '707'
+  kerkliedwiki: Met diep ontzag
   aliassen:
   - U bent mooier dan ik kan omschrijven
 - id: opw-708
@@ -3792,6 +4502,7 @@
   referenties:
   - bundel: opw
     nummer: '708'
+  kerkliedwiki: Hoe groot is uw trouw, o Heer
   aliassen:
   - Kom, zing voor de Heer
 - id: opw-709
@@ -3799,11 +4510,13 @@
   referenties:
   - bundel: opw
     nummer: '709'
+  kerkliedwiki: De hemel vertelt van Gods heerlijkheid
 - id: opw-710
   titel: Gebed om zegen
   referenties:
   - bundel: opw
     nummer: '710'
+  kerkliedwiki: Gebed om zegen
   aliassen:
   - Zegen mij op de weg die ik moet gaan
 - id: opw-711
@@ -3811,6 +4524,7 @@
   referenties:
   - bundel: opw
     nummer: '711'
+  kerkliedwiki: Zijn trouw kleurt de morgen
   aliassen:
   - Zijn trouw houdt mensen op de been
 - id: opw-712
@@ -3818,11 +4532,13 @@
   referenties:
   - bundel: opw
     nummer: '712'
+  kerkliedwiki: Zing voor de Heer
 - id: opw-713
   titel: Als U het huis niet bouwt
   referenties:
   - bundel: opw
     nummer: '713'
+  kerkliedwiki: Als U het huis niet bouwt
   aliassen:
   - Alles wat ik ben behoort U toe
 - id: opw-714
@@ -3830,6 +4546,7 @@
   referenties:
   - bundel: opw
     nummer: '714'
+  kerkliedwiki: Uw liefde laat nooit los
   aliassen:
   - Al laat de zon zich niet meer zien
 - id: opw-715
@@ -3839,11 +4556,13 @@
     nummer: '715'
   - bundel: nlb
     nummer: 84a
+  kerkliedwiki: Wat hou ik van uw huis
 - id: opw-716
   titel: Wanneer?
   referenties:
   - bundel: opw
     nummer: '716'
+  kerkliedwiki: Wanneer?
   aliassen:
   - Heer, wij kwamen voor U juichen
 - id: opw-717
@@ -3851,16 +4570,19 @@
   referenties:
   - bundel: opw
     nummer: '717'
+  kerkliedwiki: Stil, mijn ziel, wees stil
 - id: opw-718
   titel: Heilig, heilig, heilig bent U, Heer
   referenties:
   - bundel: opw
     nummer: '718'
+  kerkliedwiki: Heilig, heilig, heilig bent U, Heer
 - id: opw-719
   titel: Onbeschrijfelijk
   referenties:
   - bundel: opw
     nummer: '719'
+  kerkliedwiki: Onbeschrijfelijk
   aliassen:
   - Van de machtigste berg tot het diepst van de zee
 - id: opw-720
@@ -3868,6 +4590,7 @@
   referenties:
   - bundel: opw
     nummer: '720'
+  kerkliedwiki: God maakt vrij
   aliassen:
   - In de naam van de Vader
 - id: opw-721
@@ -3875,11 +4598,13 @@
   referenties:
   - bundel: opw
     nummer: '721'
+  kerkliedwiki: Heerser over al wat leeft
 - id: opw-722
   titel: Dat is genade!
   referenties:
   - bundel: opw
     nummer: '722'
+  kerkliedwiki: Dat is genade!
   aliassen:
   - Heer, ik dank U voor wat U heeft gedaan
 - id: opw-723
@@ -3887,11 +4612,13 @@
   referenties:
   - bundel: opw
     nummer: '723'
+  kerkliedwiki: Kom, volk van de verrezen Heer
 - id: opw-724
   titel: Vandaag is de dag
   referenties:
   - bundel: opw
     nummer: '724'
+  kerkliedwiki: Vandaag is de dag
   aliassen:
   - Wat door mijn gedachten gaat
 - id: opw-725
@@ -3899,6 +4626,7 @@
   referenties:
   - bundel: opw
     nummer: '725'
+  kerkliedwiki: Geweldige God
   aliassen:
   - Staar ik in de nacht
 - id: opw-726
@@ -3906,6 +4634,7 @@
   referenties:
   - bundel: opw
     nummer: '726'
+  kerkliedwiki: Anker in de tijd
   aliassen:
   - Er is een onbegrensde liefde
 - id: opw-727
@@ -3913,6 +4642,7 @@
   referenties:
   - bundel: opw
     nummer: '727'
+  kerkliedwiki: Ik val niet uit zijn hand
   aliassen:
   - Mijn God, ik kom naar U, dan ben ik veilig
 - id: opw-728
@@ -3920,11 +4650,13 @@
   referenties:
   - bundel: opw
     nummer: '728'
+  kerkliedwiki: Herstel, o Heer
 - id: opw-729
   titel: Hij is erbij
   referenties:
   - bundel: opw
     nummer: '729'
+  kerkliedwiki: Hij is erbij
   aliassen:
   - Soms brengt God de storm tot stilte
 - id: opw-730
@@ -3932,6 +4664,7 @@
   referenties:
   - bundel: opw
     nummer: '730'
+  kerkliedwiki: Ik herleef
   aliassen:
   - Deze vrede leeft in mij
 - id: opw-731
@@ -3939,6 +4672,7 @@
   referenties:
   - bundel: opw
     nummer: '731'
+  kerkliedwiki: Halleluja Adonai
   aliassen:
   - Jezus, ik hou van U
 - id: opw-732
@@ -3946,11 +4680,13 @@
   referenties:
   - bundel: opw
     nummer: '732'
+  kerkliedwiki: Wat een wonder dat ik meewerken mag
 - id: opw-733
   titel: Tienduizend redenen
   referenties:
   - bundel: opw
     nummer: '733'
+  kerkliedwiki: Tienduizend redenen
   aliassen:
   - De zon komt op, maakt de morgen wakker
 - id: opw-734
@@ -3958,26 +4694,31 @@
   referenties:
   - bundel: opw
     nummer: '734'
+  kerkliedwiki: God, ik adem om van U te zingen
 - id: opw-735
   titel: Wie vertrouwen op de Heer
   referenties:
   - bundel: opw
     nummer: '735'
+  kerkliedwiki: Wie vertrouwen op de Heer
 - id: opw-736
   titel: In deze gemeente, Gods huisgezin
   referenties:
   - bundel: opw
     nummer: '736'
+  kerkliedwiki: In deze gemeente, Gods huisgezin
 - id: opw-737
   titel: U nodigt mij aan tafel
   referenties:
   - bundel: opw
     nummer: '737'
+  kerkliedwiki: U nodigt mij aan tafel
 - id: opw-738
   titel: Als ik huil
   referenties:
   - bundel: opw
     nummer: '738'
+  kerkliedwiki: Als ik huil
   aliassen:
   - Ik kom bij U
 - id: opw-739
@@ -3985,6 +4726,7 @@
   referenties:
   - bundel: opw
     nummer: '739'
+  kerkliedwiki: Sta op -een gebed om ontferming
   aliassen:
   - U Heer, U hoort
 - id: opw-740
@@ -3992,26 +4734,31 @@
   referenties:
   - bundel: opw
     nummer: '740'
+  kerkliedwiki: Ik bid dat God jou zegent
 - id: opw-741
   titel: Als een vuur van binnen
   referenties:
   - bundel: opw
     nummer: '741'
+  kerkliedwiki: Als een vuur van binnen
 - id: opw-742
   titel: Dit is het Lam, dat onze zonden draagt
   referenties:
   - bundel: opw
     nummer: '742'
+  kerkliedwiki: Dit is het Lam, dat onze zonden draagt
 - id: opw-743
   titel: Jezus, ik kom naar U
   referenties:
   - bundel: opw
     nummer: '743'
+  kerkliedwiki: Jezus, ik kom naar U
 - id: opw-744
   titel: Vrede voor Jeruzalem
   referenties:
   - bundel: opw
     nummer: '744'
+  kerkliedwiki: Vrede voor Jeruzalem
   aliassen:
   - Jeruzalem, de stad van trouw
 - id: opw-745
@@ -4019,6 +4766,7 @@
   referenties:
   - bundel: opw
     nummer: '745'
+  kerkliedwiki: Hoe lang
   aliassen:
   - Hoort U boven onze stemmen uit
 - id: opw-746
@@ -4026,16 +4774,19 @@
   referenties:
   - bundel: opw
     nummer: '746'
+  kerkliedwiki: De God van de vrede
 - id: opw-747
   titel: Wij geloven in een keerpunt in de tijd
   referenties:
   - bundel: opw
     nummer: '747'
+  kerkliedwiki: Wij geloven in een keerpunt in de tijd
 - id: opw-748
   titel: God zegent ons
   referenties:
   - bundel: opw
     nummer: '748'
+  kerkliedwiki: God zegent ons
   aliassen:
   - Heer, zegen ons met onverdiende liefde
 - id: opw-749
@@ -4043,6 +4794,7 @@
   referenties:
   - bundel: opw
     nummer: '749'
+  kerkliedwiki: Hoe kan ik anders
   aliassen:
   - Hoor, hoe een eeuwig lied
 - id: opw-750
@@ -4050,6 +4802,7 @@
   referenties:
   - bundel: opw
     nummer: '750'
+  kerkliedwiki: Eer en glorie
   aliassen:
   - Elohim, de Schepper God
 - id: opw-751
@@ -4057,16 +4810,19 @@
   referenties:
   - bundel: opw
     nummer: '751'
+  kerkliedwiki: Ik zie het kruis
 - id: opw-752
   titel: Geef God alle eer
   referenties:
   - bundel: opw
     nummer: '752'
+  kerkliedwiki: Geef God alle eer
 - id: opw-753
   titel: Symfonie
   referenties:
   - bundel: opw
     nummer: '753'
+  kerkliedwiki: Symfonie
   aliassen:
   - Nu ik bij U kom in uw heiligdom
 - id: opw-754
@@ -4074,6 +4830,7 @@
   referenties:
   - bundel: opw
     nummer: '754'
+  kerkliedwiki: Kom o Heilige Geest
   aliassen:
   - Heilige Geest van God, adem in ons midden
 - id: opw-755
@@ -4081,6 +4838,7 @@
   referenties:
   - bundel: opw
     nummer: '755'
+  kerkliedwiki: Laat ons Christus zien
   aliassen:
   - Bewerk ons hart, o God
 - id: opw-756
@@ -4088,6 +4846,7 @@
   referenties:
   - bundel: opw
     nummer: '756'
+  kerkliedwiki: Schuilplaats
   aliassen:
   - Ik wil zijn in de schuilplaats van de Allerhoogste
 - id: opw-757
@@ -4095,6 +4854,7 @@
   referenties:
   - bundel: opw
     nummer: '757'
+  kerkliedwiki: Zo goed
   aliassen:
   - Uw liefde is geweldig!
 - id: opw-758
@@ -4102,11 +4862,13 @@
   referenties:
   - bundel: opw
     nummer: '758'
+  kerkliedwiki: Met heel mijn ziel
 - id: opw-759
   titel: Uw genade is genoeg
   referenties:
   - bundel: opw
     nummer: '759'
+  kerkliedwiki: Uw genade is genoeg
   aliassen:
   - Mijn God, wat is uw trouw toch groot
 - id: opw-760
@@ -4114,6 +4876,7 @@
   referenties:
   - bundel: opw
     nummer: '760'
+  kerkliedwiki: Wie vrees ik nog?
   aliassen:
   - U hoort mij als ik bid
 - id: opw-761
@@ -4121,6 +4884,7 @@
   referenties:
   - bundel: opw
     nummer: '761'
+  kerkliedwiki: De Heer is ons huis
   aliassen:
   - Zijn grootheid torent uit
 - id: opw-762
@@ -4128,6 +4892,7 @@
   referenties:
   - bundel: opw
     nummer: '762'
+  kerkliedwiki: Heilig bent U, God
   aliassen:
   - Zing voor zijn naam
 - id: opw-763
@@ -4135,6 +4900,7 @@
   referenties:
   - bundel: opw
     nummer: '763'
+  kerkliedwiki: Ik heb U nodig
   aliassen:
   - Heer, ik kom en beken
 - id: opw-764
@@ -4142,6 +4908,7 @@
   referenties:
   - bundel: opw
     nummer: '764'
+  kerkliedwiki: Zegekroon
   aliassen:
   - U zult altijd voor ons strijden
 - id: opw-765
@@ -4149,11 +4916,13 @@
   referenties:
   - bundel: opw
     nummer: '765'
+  kerkliedwiki: Uw vrede vult dit huis
 - id: opw-766
   titel: De wind steekt op
   referenties:
   - bundel: opw
     nummer: '766'
+  kerkliedwiki: De wind steekt op
   aliassen:
   - Als de hemel openbreekt
 - id: opw-767
@@ -4161,6 +4930,7 @@
   referenties:
   - bundel: opw
     nummer: '767'
+  kerkliedwiki: Familie
   aliassen:
   - Hoe mooi en hoe heerlijk
 - id: opw-768
@@ -4168,6 +4938,7 @@
   referenties:
   - bundel: opw
     nummer: '768'
+  kerkliedwiki: Zing een nieuw lied(PvN)
   aliassen:
   - Zing, zing, zing een nieuw lied voor de Heer
 - id: opw-769
@@ -4175,6 +4946,7 @@
   referenties:
   - bundel: opw
     nummer: '769'
+  kerkliedwiki: Bouw uw koninkrijk
   aliassen:
   - Kom, vestig uw gezag
 - id: opw-770
@@ -4182,6 +4954,7 @@
   referenties:
   - bundel: opw
     nummer: '770'
+  kerkliedwiki: Ik zal er zijn
   aliassen:
   - Hoe wonderlijk mooi is uw eeuwige naam
 - id: opw-771
@@ -4189,6 +4962,7 @@
   referenties:
   - bundel: opw
     nummer: '771'
+  kerkliedwiki: Eén doel
   aliassen:
   - Wij zijn gekomen voor een ontmoeting met U
 - id: opw-772
@@ -4196,6 +4970,7 @@
   referenties:
   - bundel: opw
     nummer: '772'
+  kerkliedwiki: Overwinnaar
   aliassen:
   - Ik wil zingen voor de Here
 - id: opw-773
@@ -4203,6 +4978,7 @@
   referenties:
   - bundel: opw
     nummer: '773'
+  kerkliedwiki: De enige die redt
   aliassen:
   - Uit liefde gaf God zijn eigen Zoon
 - id: opw-774
@@ -4210,11 +4986,13 @@
   referenties:
   - bundel: opw
     nummer: '774'
+  kerkliedwiki: Ik verlang naar Jezus
 - id: opw-775
   titel: Bij het kruis
   referenties:
   - bundel: opw
     nummer: '775'
+  kerkliedwiki: Bij het kruis
   aliassen:
   - Er is een plek waar liefde heerst
 - id: opw-776
@@ -4222,11 +5000,13 @@
   referenties:
   - bundel: opw
     nummer: '776'
+  kerkliedwiki: Wij, de verlosten van de Heer
 - id: opw-777
   titel: Ik geef U alle eer
   referenties:
   - bundel: opw
     nummer: '777'
+  kerkliedwiki: Ik geef U alle eer
   aliassen:
   - U bent de Koning op de troon
 - id: opw-778
@@ -4234,11 +5014,13 @@
   referenties:
   - bundel: opw
     nummer: '778'
+  kerkliedwiki: Hoe lang, o Heer?
 - id: opw-779
   titel: Zoals je bent
   referenties:
   - bundel: opw
     nummer: '779'
+  kerkliedwiki: Zoals je bent
   aliassen:
   - Kom hier met je tranen
 - id: opw-780
@@ -4246,6 +5028,7 @@
   referenties:
   - bundel: opw
     nummer: '780'
+  kerkliedwiki: Verwachten
   aliassen:
   - Ik zie uit naar de Heer
 - id: opw-781
@@ -4253,6 +5036,7 @@
   referenties:
   - bundel: opw
     nummer: '781'
+  kerkliedwiki: Jezus redt
   aliassen:
   - Hoor de hartslag van de hemel
 - id: opw-782
@@ -4260,6 +5044,7 @@
   referenties:
   - bundel: opw
     nummer: '782'
+  kerkliedwiki: Geloofd zij de Heer
   aliassen:
   - Ik heb U lief, Heer, mijn sterkte
 - id: opw-783
@@ -4267,6 +5052,7 @@
   referenties:
   - bundel: opw
     nummer: '783'
+  kerkliedwiki: Wij houden ons niet langer stil
   aliassen:
   - Jezus, U bent hier bij ons
 - id: opw-784
@@ -4274,6 +5060,7 @@
   referenties:
   - bundel: opw
     nummer: '784'
+  kerkliedwiki: Laat alles in dit huis
   aliassen:
   - Wij zijn gekomen om U te aanbidden, Jezus
 - id: opw-785
@@ -4281,6 +5068,7 @@
   referenties:
   - bundel: opw
     nummer: '785'
+  kerkliedwiki: Fundament
   aliassen:
   - Ik bouw op Jezus, anders niet (Myrin)
 - id: opw-786
@@ -4288,6 +5076,7 @@
   referenties:
   - bundel: opw
     nummer: '786'
+  kerkliedwiki: Met hart en handen
   aliassen:
   - Schepper God, U die alles adem geeft
 - id: opw-787
@@ -4295,16 +5084,19 @@
   referenties:
   - bundel: opw
     nummer: '787'
+  kerkliedwiki: Man van smarten, Lam van God
 - id: opw-788
   titel: Wees welkom, Geest van God
   referenties:
   - bundel: opw
     nummer: '788'
+  kerkliedwiki: Wees welkom, Geest van God
 - id: opw-789
   titel: Lopen op het water
   referenties:
   - bundel: opw
     nummer: '789'
+  kerkliedwiki: Lopen op het water
   aliassen:
   - U leert me lopen op het water
 - id: opw-790
@@ -4312,11 +5104,13 @@
   referenties:
   - bundel: opw
     nummer: '790'
+  kerkliedwiki: God is mijn Herder, die mij weidt
 - id: opw-791
   titel: Almachtige
   referenties:
   - bundel: opw
     nummer: '791'
+  kerkliedwiki: Almachtige
   aliassen:
   - U bent de koning, U draagt de kroon
 - id: opw-792
@@ -4324,6 +5118,7 @@
   referenties:
   - bundel: opw
     nummer: '792'
+  kerkliedwiki: Eeuwig Halleluja
   aliassen:
   - Als ik voor uw troon verschijn
 - id: opw-793
@@ -4331,6 +5126,7 @@
   referenties:
   - bundel: opw
     nummer: '793'
+  kerkliedwiki: Een fonkelnieuw begin
   aliassen:
   - Er breekt een lang beloofde toekomst aan
 - id: opw-794
@@ -4338,6 +5134,7 @@
   referenties:
   - bundel: opw
     nummer: '794'
+  kerkliedwiki: No longer slaves
   aliassen:
   - You unravel me with a melody
 - id: opw-795
@@ -4345,6 +5142,7 @@
   referenties:
   - bundel: opw
     nummer: '795'
+  kerkliedwiki: Amen(Opw.)
   aliassen:
   - Ik geloof in de Zoon
 - id: opw-796
@@ -4352,6 +5150,7 @@
   referenties:
   - bundel: opw
     nummer: '796'
+  kerkliedwiki: De Leeuw en het Lam
   aliassen:
   - De wereld zal het zien
 - id: opw-797
@@ -4359,6 +5158,7 @@
   referenties:
   - bundel: opw
     nummer: '797'
+  kerkliedwiki: Breng ons samen
   aliassen:
   - U roept ons samen als kerk van de Heer
 - id: opw-798
@@ -4366,6 +5166,7 @@
   referenties:
   - bundel: opw
     nummer: '798'
+  kerkliedwiki: Houd vol
   aliassen:
   - Wij zijn het volk van God
 - id: opw-799
@@ -4373,6 +5174,7 @@
   referenties:
   - bundel: opw
     nummer: '799'
+  kerkliedwiki: In eeuwigheid
   aliassen:
   - De middag kleurde zwart
 - id: opw-800
@@ -4380,6 +5182,7 @@
   referenties:
   - bundel: opw
     nummer: '800'
+  kerkliedwiki: Koning met eer gekroond
   aliassen:
   - Glorie aan de hoogste Heer
 - id: opw-801
@@ -4387,6 +5190,7 @@
   referenties:
   - bundel: opw
     nummer: '801'
+  kerkliedwiki: Het leven in mij
   aliassen:
   - Mijn hart gelooft, mijn mond belijdt
 - id: opw-802
@@ -4394,11 +5198,13 @@
   referenties:
   - bundel: opw
     nummer: '802'
+  kerkliedwiki: Hier is mijn hart, Heer
 - id: opw-803
   titel: Vol ontzag
   referenties:
   - bundel: opw
     nummer: '803'
+  kerkliedwiki: Vol ontzag
   aliassen:
   - Ontzagwekkend is uw heiligheid
 - id: opw-804
@@ -4406,6 +5212,7 @@
   referenties:
   - bundel: opw
     nummer: '804'
+  kerkliedwiki: Good good father
   aliassen:
   - I've heard a thousand stories
 - id: opw-805
@@ -4413,11 +5220,13 @@
   referenties:
   - bundel: opw
     nummer: '805'
+  kerkliedwiki: Maak ons hart onrustig, God
 - id: opw-806
   titel: Soeverein
   referenties:
   - bundel: opw
     nummer: '806'
+  kerkliedwiki: Soeverein
   aliassen:
   - Er ligt hoop in onze tranen
 - id: opw-807
@@ -4425,6 +5234,7 @@
   referenties:
   - bundel: opw
     nummer: '807'
+  kerkliedwiki: God van licht
   aliassen:
   - In mijn twijfels, mijn verdriet
 - id: opw-808
@@ -4432,6 +5242,7 @@
   referenties:
   - bundel: opw
     nummer: '808'
+  kerkliedwiki: Ik leef in U
   aliassen:
   - In de holte van uw hand
 - id: opw-809
@@ -4439,6 +5250,7 @@
   referenties:
   - bundel: opw
     nummer: '809'
+  kerkliedwiki: Dit is Jezus
   aliassen:
   - Vanaf het begin was het Woord bij God
 - id: opw-810
@@ -4446,6 +5258,7 @@
   referenties:
   - bundel: opw
     nummer: '810'
+  kerkliedwiki: Smaak van redding
   aliassen:
   - Onze God roept ons aan tafel
 - id: opw-811
@@ -4453,6 +5266,7 @@
   referenties:
   - bundel: opw
     nummer: '811'
+  kerkliedwiki: Witter dan sneeuw (Psalm 51)
   aliassen:
   - Was mij witter dan sneeuw
 - id: opw-812
@@ -4460,6 +5274,7 @@
   referenties:
   - bundel: opw
     nummer: '812'
+  kerkliedwiki: What a beautiful name
   aliassen:
   - You were the Word at the beginning
 - id: opw-813
@@ -4467,6 +5282,7 @@
   referenties:
   - bundel: opw
     nummer: '813'
+  kerkliedwiki: Uw liefde wint elke strijd
   aliassen:
   - Heer, U leidt mij door uw hand
 - id: opw-814
@@ -4474,6 +5290,7 @@
   referenties:
   - bundel: opw
     nummer: '814'
+  kerkliedwiki: Glorieus
   aliassen:
   - De hemel verhaalt van zijn majesteit
 - id: opw-815
@@ -4481,11 +5298,13 @@
   referenties:
   - bundel: opw
     nummer: '815'
+  kerkliedwiki: Vul dit huis met Uw glorie
 - id: opw-816
   titel: Hoogste God
   referenties:
   - bundel: opw
     nummer: '816'
+  kerkliedwiki: Hoogste God
   aliassen:
   - Kom kijken wat de Heer gaat doen
 - id: opw-817
@@ -4493,6 +5312,7 @@
   referenties:
   - bundel: opw
     nummer: '817'
+  kerkliedwiki: Wij hebben U lief
   aliassen:
   - Heer Jezus, hier zijn wij
 - id: opw-818
@@ -4500,6 +5320,7 @@
   referenties:
   - bundel: opw
     nummer: '818'
+  kerkliedwiki: Op die dag
   aliassen:
   - Eenmaal maakt U alles weer nieuw, Jezus
 - id: opw-819
@@ -4507,6 +5328,7 @@
   referenties:
   - bundel: opw
     nummer: '819'
+  kerkliedwiki: Niemand anders
   aliassen:
   - Wie deed de eerste zon opgaan
 - id: opw-820
@@ -4514,6 +5336,7 @@
   referenties:
   - bundel: opw
     nummer: '820'
+  kerkliedwiki: Feest van genade
   aliassen:
   - Alzo lief had God de wereld (Opw)
 - id: opw-821
@@ -4521,6 +5344,7 @@
   referenties:
   - bundel: opw
     nummer: '821'
+  kerkliedwiki: U verdient de eer
   aliassen:
   - Kom en zing een vreugdelied
 - id: opw-822
@@ -4528,6 +5352,7 @@
   referenties:
   - bundel: opw
     nummer: '822'
+  kerkliedwiki: Mijn anker
   aliassen:
   - Hoe diep de zee ook is
 - id: opw-823
@@ -4535,6 +5360,7 @@
   referenties:
   - bundel: opw
     nummer: '823'
+  kerkliedwiki: Hij laat ons niet vallen
   aliassen:
   - Op God is onze hoop
 - id: opw-824
@@ -4542,6 +5368,7 @@
   referenties:
   - bundel: opw
     nummer: '824'
+  kerkliedwiki: Morgen dans je weer
   aliassen:
   - Prijs Hem, in je dag vol zorgen
 - id: opw-825
@@ -4549,6 +5376,7 @@
   referenties:
   - bundel: opw
     nummer: '825'
+  kerkliedwiki: Reckless Love
   aliassen:
   - Before I spoke a word
 - id: opw-826
@@ -4556,6 +5384,7 @@
   referenties:
   - bundel: opw
     nummer: '826'
+  kerkliedwiki: De Heer is mijn Bevrijder
   aliassen:
   - God keek genadig naar mij om
 - id: opw-827
@@ -4563,6 +5392,7 @@
   referenties:
   - bundel: opw
     nummer: '827'
+  kerkliedwiki: Zie onze God
   aliassen:
   - Wie omvat de zeeën met zijn hand
 - id: opw-828
@@ -4570,6 +5400,7 @@
   referenties:
   - bundel: opw
     nummer: '828'
+  kerkliedwiki: Waardig is uw naam
   aliassen:
   - Lam van God, U die alle zonden
 - id: opw-829
@@ -4577,6 +5408,7 @@
   referenties:
   - bundel: opw
     nummer: '829'
+  kerkliedwiki: Wij zoeken U
   aliassen:
   - O Heer, verlos ons van het kwaad
 - id: opw-830
@@ -4584,6 +5416,7 @@
   referenties:
   - bundel: opw
     nummer: '830'
+  kerkliedwiki: Vragen
   aliassen:
   - Hoe we ook zwerven, zoekend en vragend
 - id: opw-831
@@ -4591,6 +5424,7 @@
   referenties:
   - bundel: opw
     nummer: '831'
+  kerkliedwiki: Hemelhoog (lied)
   aliassen:
   - U gaat uw eigen wegen
 - id: opw-832
@@ -4598,6 +5432,7 @@
   referenties:
   - bundel: opw
     nummer: '832'
+  kerkliedwiki: Jezus Overwinnaar
   aliassen:
   - Waar U verschijnt, wordt alles nieuw
 - id: opw-833
@@ -4605,6 +5440,7 @@
   referenties:
   - bundel: opw
     nummer: '833'
+  kerkliedwiki: Kom, verras ons
   aliassen:
   - U ontmoet ons, soms zo onverwachts
 - id: opw-834
@@ -4612,6 +5448,7 @@
   referenties:
   - bundel: opw
     nummer: '834'
+  kerkliedwiki: Door Gebed
   aliassen:
   - Door gebed wordt duisternis verlicht
 - id: opw-835
@@ -4619,6 +5456,7 @@
   referenties:
   - bundel: opw
     nummer: '835'
+  kerkliedwiki: Blijf voor Hem zingen
   aliassen:
   - Zing voor Hem, hemellichten
 - id: opw-836
@@ -4626,6 +5464,7 @@
   referenties:
   - bundel: opw
     nummer: '836'
+  kerkliedwiki: Door en door goed
   aliassen:
   - Geen pen kan ooit beschrijven
 - id: opw-837
@@ -4633,6 +5472,7 @@
   referenties:
   - bundel: opw
     nummer: '837'
+  kerkliedwiki: Toon ons uw glorie
   aliassen:
   - U roept ons, wij komen
 - id: opw-838
@@ -4640,6 +5480,7 @@
   referenties:
   - bundel: opw
     nummer: '838'
+  kerkliedwiki: Proef en zie
   aliassen:
   - Ik zoek de Heer
 - id: opw-839
@@ -4647,6 +5488,7 @@
   referenties:
   - bundel: opw
     nummer: '839'
+  kerkliedwiki: Aanbid Hem
   aliassen:
   - Hij die was voor licht werd verspreid
 - id: opw-840
@@ -4654,6 +5496,7 @@
   referenties:
   - bundel: opw
     nummer: '840'
+  kerkliedwiki: Heer, ik wacht op U
   aliassen:
   - Vanuit de diepte roep ik U
 - id: opw-841
@@ -4661,6 +5504,7 @@
   referenties:
   - bundel: opw
     nummer: '841'
+  kerkliedwiki: U mijn Heer
   aliassen:
   - In U is alles vervuld
 - id: opw-842
@@ -4668,6 +5512,7 @@
   referenties:
   - bundel: opw
     nummer: '842'
+  kerkliedwiki: Moedig kom ik voor uw troon
   aliassen:
   - Waar engelen vol eerbied staan
 - id: opw-843
@@ -4675,6 +5520,7 @@
   referenties:
   - bundel: opw
     nummer: '843'
+  kerkliedwiki: Vaste hoop
   aliassen:
   - Diep was de kloof die mij van U scheidde
 - id: opw-844
@@ -4682,6 +5528,7 @@
   referenties:
   - bundel: opw
     nummer: '844'
+  kerkliedwiki: Zegen
   aliassen:
   - De God van Abraham, Isaak en Jakob
 - id: opw-845
@@ -4689,6 +5536,7 @@
   referenties:
   - bundel: opw
     nummer: '845'
+  kerkliedwiki: De zegen
   aliassen:
   - De Heer zegent en beschermt jou
 - id: opw-846
@@ -4696,6 +5544,7 @@
   referenties:
   - bundel: opw
     nummer: '846'
+  kerkliedwiki: Abba
   aliassen:
   - U bent een Vader die zingt en juicht over ons
 - id: opw-847
@@ -4703,6 +5552,7 @@
   referenties:
   - bundel: opw
     nummer: '847'
+  kerkliedwiki: Onze schuilplaats is God
   aliassen:
   - Er is hoop die groter dan de dood is
 - id: opw-848
@@ -4710,6 +5560,7 @@
   referenties:
   - bundel: opw
     nummer: '848'
+  kerkliedwiki: Alzo lief
   aliassen:
   - Kom als je moe bent
 - id: opw-849
@@ -4717,6 +5568,7 @@
   referenties:
   - bundel: opw
     nummer: '849'
+  kerkliedwiki: Goedheid van God
   aliassen:
   - Ik hou van U. Uw genade blijft me dragen
 - id: opw-850
@@ -4724,6 +5576,7 @@
   referenties:
   - bundel: opw
     nummer: '850'
+  kerkliedwiki: Het komt door ZIJN naam
   aliassen:
   - Ons getuigenis is rijk
 - id: opw-851
@@ -4731,6 +5584,7 @@
   referenties:
   - bundel: opw
     nummer: '851'
+  kerkliedwiki: Prijs de Koning
   aliassen:
   - Heer, wij dwaalden in het donker
 - id: opw-852
@@ -4738,11 +5592,13 @@
   referenties:
   - bundel: opw
     nummer: '852'
+  kerkliedwiki: Zie het Lam van God
 - id: opw-853
   titel: Zing zijn lied opnieuw
   referenties:
   - bundel: opw
     nummer: '853'
+  kerkliedwiki: Zing zijn lied opnieuw
   aliassen:
   - Zijn genade een wonder, zijn glorie zo groot
 - id: opw-854
@@ -4750,6 +5606,7 @@
   referenties:
   - bundel: opw
     nummer: '854'
+  kerkliedwiki: In de stilte
   aliassen:
   - Hier in de stilte zoek ik U
 - id: opw-855
@@ -4757,6 +5614,7 @@
   referenties:
   - bundel: opw
     nummer: '855'
+  kerkliedwiki: U geeft rust
   aliassen:
   - De aarde kent uw grote kracht
 - id: opw-856
@@ -4764,11 +5622,13 @@
   referenties:
   - bundel: opw
     nummer: '856'
+  kerkliedwiki: Het bloed van Jezus spreekt voor mij
 - id: opw-857
   titel: Hoop in leven en in dood
   referenties:
   - bundel: opw
     nummer: '857'
+  kerkliedwiki: Hoop in leven en in dood
   aliassen:
   - Wie troost in leven en in dood
 - id: opw-858
@@ -4776,6 +5636,7 @@
   referenties:
   - bundel: opw
     nummer: '858'
+  kerkliedwiki: De strijd behoort U toe
   aliassen:
   - Als ik alleen maar strijd zie
 - id: opw-859
@@ -4783,6 +5644,7 @@
   referenties:
   - bundel: opw
     nummer: '859'
+  kerkliedwiki: Een nieuwe naam
   aliassen:
   - Verloren en beschaamd
 - id: opw-860
@@ -4790,6 +5652,7 @@
   referenties:
   - bundel: opw
     nummer: '860'
+  kerkliedwiki: Toon mij uw glorie
   aliassen:
   - Hier ben ik, hier bij U
 - id: opw-861
@@ -4797,6 +5660,7 @@
   referenties:
   - bundel: opw
     nummer: '861'
+  kerkliedwiki: Uw grote trouw
   aliassen:
   - U bent waar wij zijn
 - id: opw-862
@@ -4804,6 +5668,7 @@
   referenties:
   - bundel: opw
     nummer: '862'
+  kerkliedwiki: Stap uit de schaduw
   aliassen:
   - Stap uit de schaduw
 - id: opw-863
@@ -4811,6 +5676,7 @@
   referenties:
   - bundel: opw
     nummer: '863'
+  kerkliedwiki: Verhoog zijn naam
   aliassen:
   - Alles wat leeft, bestaat door Hem
 - id: opw-864
@@ -4818,6 +5684,7 @@
   referenties:
   - bundel: opw
     nummer: '864'
+  kerkliedwiki: Alle glorie
   aliassen:
   - Er is maar een god die zijn troon verliet
 - id: opw-865
@@ -4825,6 +5692,7 @@
   referenties:
   - bundel: opw
     nummer: '865'
+  kerkliedwiki: Hier zijn
   aliassen:
   - Alles kan wachten, Heer
 - id: opw-866
@@ -4832,6 +5700,7 @@
   referenties:
   - bundel: opw
     nummer: '866'
+  kerkliedwiki: Egypte
   aliassen:
   - Dit blijft ons bij
 - id: opw-867
@@ -4839,6 +5708,7 @@
   referenties:
   - bundel: opw
     nummer: '867'
+  kerkliedwiki: De naam van Jezus
   aliassen:
   - In geloof spreek ik de naam van Jezus
 - id: opw-868
@@ -4846,6 +5716,7 @@
   referenties:
   - bundel: opw
     nummer: '868'
+  kerkliedwiki: Hoop en redding
   aliassen:
   - Hoor ons bidden, hoogste Koning
 - id: opw-869
@@ -4853,6 +5724,7 @@
   referenties:
   - bundel: opw
     nummer: '869'
+  kerkliedwiki: Huis van gebed
   aliassen:
   - Maak dit huis tot een huis van gebed
 - id: opw-870
@@ -4860,6 +5732,7 @@
   referenties:
   - bundel: opw
     nummer: '870'
+  kerkliedwiki: Diep geraakt
   aliassen:
   - Wij zien grote daden van Jezus
 - id: opw-871
@@ -4867,6 +5740,7 @@
   referenties:
   - bundel: opw
     nummer: '871'
+  kerkliedwiki: Heer, U riep ons uit de duisternis
   aliassen:
   - Laat de volken zingen
 - id: opw-872
@@ -4874,6 +5748,7 @@
   referenties:
   - bundel: opw
     nummer: '872'
+  kerkliedwiki: Liefde daalde neer
   aliassen:
   - Wonderlijke kracht
 - id: opw-873
@@ -4881,6 +5756,7 @@
   referenties:
   - bundel: opw
     nummer: '873'
+  kerkliedwiki: Wie anders laat zelfs stenen zingen
   aliassen:
   - Duizend halleluja's
 - id: opw-874
@@ -4888,6 +5764,7 @@
   referenties:
   - bundel: opw
     nummer: '874'
+  kerkliedwiki: God van Abraham
   aliassen:
   - Uw trouw
 - id: opw-875
@@ -4895,6 +5772,7 @@
   referenties:
   - bundel: opw
     nummer: '875'
+  kerkliedwiki: Heer, ik liep vast
   aliassen:
   - Dank U Jezus voor uw kostbaar bloed
 - id: opw-876
@@ -4902,6 +5780,7 @@
   referenties:
   - bundel: opw
     nummer: '876'
+  kerkliedwiki: Duizend generaties knielen in aanbidding
   aliassen:
   - Voor altijd heilig
 - id: opw-877
@@ -4909,6 +5788,7 @@
   referenties:
   - bundel: opw
     nummer: '877'
+  kerkliedwiki: Ik roep tot U, de God van Jakob
   aliassen:
   - U bent dezelfde
 - id: opw-878
@@ -4916,6 +5796,7 @@
   referenties:
   - bundel: opw
     nummer: '878'
+  kerkliedwiki: Adonai, Elohim, de Ik Ben, U bent hier
   aliassen:
   - Voor eeuwig Jahweh
 - id: opw-879
@@ -4923,6 +5804,7 @@
   referenties:
   - bundel: opw
     nummer: '879'
+  kerkliedwiki: U verwelkomt ons
   aliassen:
   - Hart vol lof
 - id: opw-880
@@ -4930,11 +5812,13 @@
   referenties:
   - bundel: opw
     nummer: '880'
+  kerkliedwiki: Heer, ik roep vanuit het dal
 - id: opw-881
   titel: Kom en aanbid onze Heer
   referenties:
   - bundel: opw
     nummer: '881'
+  kerkliedwiki: Kom en aanbid onze Heer
   aliassen:
   - Machtige daden
 - id: opw-882
@@ -4942,6 +5826,7 @@
   referenties:
   - bundel: opw
     nummer: '882'
+  kerkliedwiki: Ik wil U kennen, persoonlijk kennen
   aliassen:
   - Kennen
 - id: opw-883
@@ -4949,6 +5834,7 @@
   referenties:
   - bundel: opw
     nummer: '883'
+  kerkliedwiki: Het leven kan soms kwetsbaar en onzeker zijn
   aliassen:
   - Wij zien Jezus
 - id: opw-884
@@ -4956,6 +5842,7 @@
   referenties:
   - bundel: opw
     nummer: '884'
+  kerkliedwiki: Oneindige goedheid, trouw zonder grenzen
   aliassen:
   - Allesomvattend
 - id: opw-885
@@ -4963,6 +5850,7 @@
   referenties:
   - bundel: opw
     nummer: '885'
+  kerkliedwiki: Let everything that has breath
   aliassen:
   - Praise
 - id: opw-886
@@ -4970,6 +5858,7 @@
   referenties:
   - bundel: opw
     nummer: '886'
+  kerkliedwiki: Muren van zonde en schuld hielden ons vast
   aliassen:
   - Dit is onze God
 - id: opw-887
@@ -4977,6 +5866,7 @@
   referenties:
   - bundel: opw
     nummer: '887'
+  kerkliedwiki: Eén naam verdient onze aanbidding
   aliassen:
   - Kijk naar het Lam
 - id: opw-888
@@ -4984,6 +5874,7 @@
   referenties:
   - bundel: opw
     nummer: '888'
+  kerkliedwiki: Zie het Lam, zie de wonden in zijn hand
   aliassen:
   - Hij leeft(, Hij leeft)
 - id: opw-889
@@ -4991,6 +5882,7 @@
   referenties:
   - bundel: opw
     nummer: '889'
+  kerkliedwiki: Het licht breekt door, de dag ontwaakt
   aliassen:
   - Dagelijks gebed
 - id: opw-890
@@ -4998,6 +5890,7 @@
   referenties:
   - bundel: opw
     nummer: '890'
+  kerkliedwiki: Hier zijn wij, hier bent U
   aliassen:
   - Wij aanbidden U, Jezus
 - id: opw-891
@@ -5005,6 +5898,7 @@
   referenties:
   - bundel: opw
     nummer: '891'
+  kerkliedwiki: Of ik wonden moet verzorgen
   aliassen:
   - Zend mij
 - id: opw-892
@@ -5012,6 +5906,7 @@
   referenties:
   - bundel: opw
     nummer: '892'
+  kerkliedwiki: Here is where I lay it down
   aliassen:
   - Make room
 - id: opw-893
@@ -5019,6 +5914,7 @@
   referenties:
   - bundel: opw
     nummer: '893'
+  kerkliedwiki: Wat ik zo nodig heb
   aliassen:
   - Huis van vrede
 - id: opw-894
@@ -5026,6 +5922,7 @@
   referenties:
   - bundel: opw
     nummer: '894'
+  kerkliedwiki: Gezegend is wie bij Hem schuilt
   aliassen:
   - Prijs God
 - id: opw-895
@@ -5033,6 +5930,7 @@
   referenties:
   - bundel: opw
     nummer: '895'
+  kerkliedwiki: Wij zullen niet bang zijn
   aliassen:
   - God is voor ons
 - id: opw-896
@@ -5040,6 +5938,7 @@
   referenties:
   - bundel: opw
     nummer: '896'
+  kerkliedwiki: Wij kijken reikhalzend uit naar de wolken
   aliassen:
   - Reikhalzend
 - id: opw-897
@@ -5047,6 +5946,7 @@
   referenties:
   - bundel: opw
     nummer: '897'
+  kerkliedwiki: Zie, op het kruis van Golgotha
   aliassen:
   - Wat Hij deed
 - id: opw-898
@@ -5054,11 +5954,13 @@
   referenties:
   - bundel: opw
     nummer: '898'
+  kerkliedwiki: Breek de hemelen open
 - id: opw-899
   titel: U gaf mij deel aan uw verbond
   referenties:
   - bundel: opw
     nummer: '899'
+  kerkliedwiki: U gaf mij deel aan uw verbond
   aliassen:
   - Alleen door Jezus
 - id: opw-900
@@ -5066,6 +5968,7 @@
   referenties:
   - bundel: opw
     nummer: '900'
+  kerkliedwiki: I've got joy in the morning
   aliassen:
   - Joy
 - id: opw-901
@@ -5073,6 +5976,7 @@
   referenties:
   - bundel: opw
     nummer: '901'
+  kerkliedwiki: Sinds het begin, Heer
   aliassen:
   - Ik geloof( Gayle)
 - id: opw-902
@@ -5080,6 +5984,7 @@
   referenties:
   - bundel: opw
     nummer: '902'
+  kerkliedwiki: Ik zie een troon staan in de hemel
   aliassen:
   - Leeuw van Juda
 - id: opw-903
@@ -5087,6 +5992,7 @@
   referenties:
   - bundel: opw
     nummer: '903'
+  kerkliedwiki: Ik ben een instrument voor uw aanbidding
   aliassen:
   - Wie is er waardig
 - id: opw-904
@@ -5098,13 +6004,18 @@
     nummer: '405'
   - bundel: nlb
     nummer: '985'
+  kerkliedwiki: De vreugde van mijn hart
+  rubriek: Maaltijd van de Heer
   aliassen:
   - Heilig heilig heilig
+  - Heilig, heilig, heilig! Heer, God almachtig
+  - Heilig, heilig, heilig, hemelhoog verheven
 - id: opw-905
   titel: Voor mijn adem, God
   referenties:
   - bundel: opw
     nummer: '905'
+  kerkliedwiki: Voor mijn adem, God
   aliassen:
   - Blijf
 - id: opw-906
@@ -5112,6 +6023,7 @@
   referenties:
   - bundel: opw
     nummer: '906'
+  kerkliedwiki: Niet langer ik, maar Christus leeft in mij
   aliassen:
   - Ja, opnieuw
 - id: opw-907
@@ -5119,6 +6031,7 @@
   referenties:
   - bundel: opw
     nummer: '907'
+  kerkliedwiki: Wij willen een kerk zijn die levend is
   aliassen:
   - Vurig verlangen
 - id: opw-908
@@ -5126,5 +6039,123 @@
   referenties:
   - bundel: opw
     nummer: '908'
+  kerkliedwiki: De Heere zegent jou
   aliassen:
   - Halleluja amen
+- id: opw-909
+  titel: Uw liefde is nieuw,elke morgen
+  referenties:
+  - bundel: opw
+    nummer: '909'
+  kerkliedwiki: Uw liefde is nieuw,elke morgen
+  herkomst: kerkliedwiki
+  aliassen:
+  - Hoe trouw U bent
+- id: opw-910
+  titel: Hoogste Koning, hoogste Heer
+  referenties:
+  - bundel: opw
+    nummer: '910'
+  kerkliedwiki: Hoogste Koning, hoogste Heer
+  herkomst: kerkliedwiki
+  aliassen:
+  - Prijs Jahweh
+- id: opw-911
+  titel: Koning, Knecht
+  referenties:
+  - bundel: opw
+    nummer: '911'
+  kerkliedwiki: Koning, Knecht
+  herkomst: kerkliedwiki
+  aliassen:
+  - Hosanna (Herbert)
+- id: opw-912
+  titel: Slechts één ding is waar ik naar verlang
+  referenties:
+  - bundel: opw
+    nummer: '912'
+  kerkliedwiki: Slechts één ding is waar ik naar verlang
+  herkomst: kerkliedwiki
+  aliassen:
+  - Slechts één ding
+- id: opw-913
+  titel: Kom zie de Koning hier
+  referenties:
+  - bundel: opw
+    nummer: '913'
+  kerkliedwiki: Kom zie de Koning hier
+  herkomst: kerkliedwiki
+  aliassen:
+  - Kom zie
+- id: opw-914
+  titel: Heer, uw Naam is een vaste grond
+  referenties:
+  - bundel: opw
+    nummer: '914'
+  kerkliedwiki: Heer, uw Naam is een vaste grond
+  herkomst: kerkliedwiki
+  aliassen:
+  - Jezus, uw Naam
+- id: opw-915
+  titel: Wij geloven in één God, de Vader
+  referenties:
+  - bundel: opw
+    nummer: '915'
+  kerkliedwiki: Wij geloven in één God, de Vader
+  herkomst: kerkliedwiki
+  aliassen:
+  - Wij houden van die God
+- id: opw-916
+  titel: Kom nu en dank de Heer
+  referenties:
+  - bundel: opw
+    nummer: '916'
+  kerkliedwiki: Kom nu en dank de Heer
+  herkomst: kerkliedwiki
+  aliassen:
+  - Het is zo goed
+- id: opw-917
+  titel: Heilig is de Heer (Smith)
+  referenties:
+  - bundel: opw
+    nummer: '917'
+  kerkliedwiki: Heilig is de Heer (Smith)
+  herkomst: kerkliedwiki
+  aliassen:
+  - God regeert(Smith)
+- id: opw-918
+  titel: U hield eerst van mij
+  referenties:
+  - bundel: opw
+    nummer: '918'
+  kerkliedwiki: U hield eerst van mij
+  herkomst: kerkliedwiki
+  aliassen:
+  - Abba Vader(Bekx)
+- id: opw-919
+  titel: Als ik val
+  referenties:
+  - bundel: opw
+    nummer: '919'
+  kerkliedwiki: Als ik val
+  herkomst: kerkliedwiki
+  aliassen:
+  - Hoe sterk ook de storm
+- id: opw-920
+  titel: Heel mijn hart zingt van uw liefde
+  referenties:
+  - bundel: opw
+    nummer: '920'
+  kerkliedwiki: Heel mijn hart zingt van uw liefde
+  herkomst: kerkliedwiki
+  aliassen:
+  - Heel mijn hart zingt
+- id: opw-921
+  titel: Heer, uw Naam wordt mooier elke dag
+  referenties:
+  - bundel: opw
+    nummer: '921'
+  kerkliedwiki: Heer, uw Naam wordt mooier elke dag
+  herkomst: kerkliedwiki
+  aliassen:
+  - Jezus wees de Naam

@@ -30,12 +30,15 @@ class Lied:
     taal: str | None = None
     status: str = "normaal"
     opmerking: str | None = None
+    kerkliedwiki: str | None = None
+    rubriek: str | None = None
+    herkomst: str | None = None
 
     def as_dict(self) -> dict:
         d: dict = {"id": self.id, "titel": self.titel}
         if self.referenties:
             d["referenties"] = [r.as_dict() for r in self.referenties]
-        for veld in ("artiest", "eerste_regel", "taal", "opmerking"):
+        for veld in ("artiest", "eerste_regel", "taal", "opmerking", "kerkliedwiki", "rubriek", "herkomst"):
             waarde = getattr(self, veld)
             if waarde:
                 d[veld] = waarde
@@ -60,6 +63,9 @@ class Lied:
             taal=d.get("taal"),
             status=d.get("status", "normaal"),
             opmerking=d.get("opmerking"),
+            kerkliedwiki=d.get("kerkliedwiki"),
+            rubriek=d.get("rubriek"),
+            herkomst=d.get("herkomst"),
         )
 
 

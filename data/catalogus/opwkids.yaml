@@ -3,79 +3,2352 @@
   referenties:
   - bundel: opwkids
     nummer: '1'
+  kerkliedwiki: Alle kinderen mogen komen
+  aliassen:
+  - Alle kinderen mogen komen
+- id: opwkids-2
+  titel: Het ballonnenlied
+  referenties:
+  - bundel: opwkids
+    nummer: '2'
+  kerkliedwiki: Het ballonnenlied
+  herkomst: kerkliedwiki
+- id: opwkids-3
+  titel: Koningskind
+  referenties:
+  - bundel: opwkids
+    nummer: '3'
+  kerkliedwiki: Koningskind
+  herkomst: kerkliedwiki
+- id: opwkids-4
+  titel: Is je deur nog op slot?
+  referenties:
+  - bundel: opwkids
+    nummer: '4'
+  kerkliedwiki: Is je deur nog op slot?
+  herkomst: kerkliedwiki
+- id: opwkids-5
+  titel: Kom in de kring
+  referenties:
+  - bundel: opwkids
+    nummer: '5'
+  kerkliedwiki: Kom in de kring
+  herkomst: kerkliedwiki
+- id: opwkids-6
+  titel: Kom heel dicht bij mij
+  referenties:
+  - bundel: opwkids
+    nummer: '6'
+  kerkliedwiki: Kom heel dicht bij mij
+  herkomst: kerkliedwiki
+- id: opwkids-7
+  titel: Zou voor de Heer iets te wonderlijk zijn?
+  referenties:
+  - bundel: opwkids
+    nummer: '7'
+  kerkliedwiki: Zou voor de Heer iets te wonderlijk zijn?
+  herkomst: kerkliedwiki
+- id: opwkids-8
+  titel: Alles wat adem heeft
+  referenties:
+  - bundel: opwkids
+    nummer: '8'
+  kerkliedwiki: Alles wat adem heeft
+  herkomst: kerkliedwiki
+- id: opwkids-9
+  titel: Who's the King of the jungle
+  referenties:
+  - bundel: opwkids
+    nummer: '9'
+  kerkliedwiki: Who's the King of the jungle
+  herkomst: kerkliedwiki
+- id: opwkids-10
+  titel: Zeg het voort
+  referenties:
+  - bundel: opwkids
+    nummer: '10'
+  kerkliedwiki: Zeg het voort
+  herkomst: kerkliedwiki
+- id: opwkids-11
+  titel: Gewoon maar een knecht
+  referenties:
+  - bundel: opwkids
+    nummer: '11'
+  kerkliedwiki: Gewoon maar een knecht
+  herkomst: kerkliedwiki
+- id: opwkids-12
+  titel: Wapenrusting van God
+  referenties:
+  - bundel: opwkids
+    nummer: '12'
+  kerkliedwiki: Wapenrusting van God
+  herkomst: kerkliedwiki
 - id: opwkids-13
-  titel: Heer, onze Heer, hoe machtig is uw naam op heel de aarde
+  titel: God is mijn toevlucht
   referenties:
   - bundel: opwkids
     nummer: '13'
-  artiest: Sela
+  kerkliedwiki: God is mijn toevlucht
+  herkomst: kerkliedwiki
+- id: opwkids-14
+  titel: Niet thuis voor de leeuw
+  referenties:
+  - bundel: opwkids
+    nummer: '14'
+  kerkliedwiki: Niet thuis voor de leeuw
+  herkomst: kerkliedwiki
+- id: opwkids-15
+  titel: Ik hou van U, Heer Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '15'
+  kerkliedwiki: Ik hou van U, Heer Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-16
+  titel: Zing een nieuw lied, want de Heer is goed
+  referenties:
+  - bundel: opwkids
+    nummer: '16'
+  kerkliedwiki: Zing een nieuw lied, want de Heer is goed
+  herkomst: kerkliedwiki
+- id: opwkids-17
+  titel: Kinderen van de Vader
+  referenties:
+  - bundel: opwkids
+    nummer: '17'
+  kerkliedwiki: Kinderen van de Vader
+  herkomst: kerkliedwiki
 - id: opwkids-18
   titel: Ben je groot of ben je klein
   referenties:
   - bundel: opwkids
     nummer: '18'
+  kerkliedwiki: Ben je groot of ben je klein
+- id: opwkids-19
+  titel: Lieve Here Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '19'
+  kerkliedwiki: Lieve Here Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-20
+  titel: Toch weet ik wat ik wil
+  referenties:
+  - bundel: opwkids
+    nummer: '20'
+  kerkliedwiki: Toch weet ik wat ik wil
+  herkomst: kerkliedwiki
+- id: opwkids-21
+  titel: Ho stop!
+  referenties:
+  - bundel: opwkids
+    nummer: '21'
+  kerkliedwiki: Ho stop!
+  herkomst: kerkliedwiki
+- id: opwkids-22
+  titel: Ik volg de Heer
+  referenties:
+  - bundel: opwkids
+    nummer: '22'
+  kerkliedwiki: Ik volg de Heer
+  herkomst: kerkliedwiki
+- id: opwkids-23
+  titel: Zie de zon, zie de maan
+  referenties:
+  - bundel: opwkids
+    nummer: '23'
+  kerkliedwiki: Zie de zon, zie de maan
+  herkomst: kerkliedwiki
+- id: opwkids-24
+  titel: David met zijn slinger
+  referenties:
+  - bundel: opwkids
+    nummer: '24'
+  kerkliedwiki: David met zijn slinger
+  herkomst: kerkliedwiki
+- id: opwkids-25
+  titel: Amen, Jezus is mijn vriend
+  referenties:
+  - bundel: opwkids
+    nummer: '25'
+  kerkliedwiki: Amen, Jezus is mijn vriend
+  herkomst: kerkliedwiki
+- id: opwkids-26
+  titel: Liedje in mijn hart
+  referenties:
+  - bundel: opwkids
+    nummer: '26'
+  kerkliedwiki: Liedje in mijn hart
+  herkomst: kerkliedwiki
+- id: opwkids-27a
+  titel: Jezus klopt
+  referenties:
+  - bundel: opwkids
+    nummer: 27a
+  kerkliedwiki: Jezus klopt
+  herkomst: kerkliedwiki
+- id: opwkids-27b
+  titel: Ik heb Jezus nodig
+  referenties:
+  - bundel: opwkids
+    nummer: 27b
+  kerkliedwiki: Ik heb Jezus nodig
+  herkomst: kerkliedwiki
+- id: opwkids-27c
+  titel: Jezus houdt van alle kind'ren
+  referenties:
+  - bundel: opwkids
+    nummer: 27c
+  kerkliedwiki: Jezus houdt van alle kind'ren
+  herkomst: kerkliedwiki
+- id: opwkids-28
+  titel: Leg je hand in de hand van Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '28'
+  kerkliedwiki: Leg je hand in de hand van Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-29
+  titel: Hou maar vol
+  referenties:
+  - bundel: opwkids
+    nummer: '29'
+  kerkliedwiki: Hou maar vol
+  herkomst: kerkliedwiki
+- id: opwkids-30
+  titel: Vader, o Vader
+  referenties:
+  - bundel: opwkids
+    nummer: '30'
+  kerkliedwiki: Vader, o Vader
+  herkomst: kerkliedwiki
+- id: opwkids-31
+  titel: Door de kracht
+  referenties:
+  - bundel: opwkids
+    nummer: '31'
+  kerkliedwiki: Door de kracht
+  herkomst: kerkliedwiki
+- id: opwkids-32
+  titel: Eén, twee, drie
+  referenties:
+  - bundel: opwkids
+    nummer: '32'
+  kerkliedwiki: Eén, twee, drie
+  herkomst: kerkliedwiki
+- id: opwkids-33
+  titel: Het wonder van de regenboog
+  referenties:
+  - bundel: opwkids
+    nummer: '33'
+  kerkliedwiki: Het wonder van de regenboog
+  herkomst: kerkliedwiki
+- id: opwkids-34
+  titel: Alles wordt nieuw, God heeft
+  referenties:
+  - bundel: opwkids
+    nummer: '34'
+  kerkliedwiki: Alles wordt nieuw, God heeft
+  herkomst: kerkliedwiki
+- id: opwkids-35
+  titel: Ik ben een geschenk van God
+  referenties:
+  - bundel: opwkids
+    nummer: '35'
+  kerkliedwiki: Ik ben een geschenk van God
+  herkomst: kerkliedwiki
+- id: opwkids-36
+  titel: Is er iets wat ik kan doen?
+  referenties:
+  - bundel: opwkids
+    nummer: '36'
+  kerkliedwiki: Is er iets wat ik kan doen?
+  herkomst: kerkliedwiki
+- id: opwkids-37
+  titel: U wil ik aanbidden
+  referenties:
+  - bundel: opwkids
+    nummer: '37'
+  kerkliedwiki: U wil ik aanbidden
+  herkomst: kerkliedwiki
+- id: opwkids-38
+  titel: De "alles wordt nieuw"-yell
+  referenties:
+  - bundel: opwkids
+    nummer: '38'
+  kerkliedwiki: De "alles wordt nieuw"-yell
+  herkomst: kerkliedwiki
+- id: opwkids-39
+  titel: Als je gelooft
+  referenties:
+  - bundel: opwkids
+    nummer: '39'
+  kerkliedwiki: Als je gelooft
+  herkomst: kerkliedwiki
+- id: opwkids-40
+  titel: Je hoeft niet bang te zijn
+  referenties:
+  - bundel: opwkids
+    nummer: '40'
+  kerkliedwiki: Je hoeft niet bang te zijn
+  herkomst: kerkliedwiki
+- id: opwkids-41
+  titel: Daarom zing ik dit lied
+  referenties:
+  - bundel: opwkids
+    nummer: '41'
+  kerkliedwiki: Daarom zing ik dit lied
+  herkomst: kerkliedwiki
+- id: opwkids-42
+  titel: Van Oost tot West
+  referenties:
+  - bundel: opwkids
+    nummer: '42'
+  kerkliedwiki: Van Oost tot West
+  herkomst: kerkliedwiki
+- id: opwkids-43
+  titel: Ik heb een Vader
+  referenties:
+  - bundel: opwkids
+    nummer: '43'
+  kerkliedwiki: Ik heb een Vader
+  herkomst: kerkliedwiki
+- id: opwkids-44
+  titel: Zing voor God
+  referenties:
+  - bundel: opwkids
+    nummer: '44'
+  kerkliedwiki: Zing voor God
+  herkomst: kerkliedwiki
+- id: opwkids-45
+  titel: Ik ben bij je
+  referenties:
+  - bundel: opwkids
+    nummer: '45'
+  kerkliedwiki: Ik ben bij je
+  herkomst: kerkliedwiki
+- id: opwkids-46
+  titel: Jezus is...
+  referenties:
+  - bundel: opwkids
+    nummer: '46'
+  kerkliedwiki: Jezus is...
+  herkomst: kerkliedwiki
+- id: opwkids-47
+  titel: Ik wil Hem prijzen
+  referenties:
+  - bundel: opwkids
+    nummer: '47'
+  kerkliedwiki: Ik wil Hem prijzen
+  herkomst: kerkliedwiki
+- id: opwkids-48
+  titel: Heel gewoon
+  referenties:
+  - bundel: opwkids
+    nummer: '48'
+  kerkliedwiki: Heel gewoon
+  herkomst: kerkliedwiki
+- id: opwkids-49
+  titel: Hij heeft je niet alleen gelaten
+  referenties:
+  - bundel: opwkids
+    nummer: '49'
+  kerkliedwiki: Hij heeft je niet alleen gelaten
+  herkomst: kerkliedwiki
+- id: opwkids-50
+  titel: Jezus mijn Heer
+  referenties:
+  - bundel: opwkids
+    nummer: '50'
+  kerkliedwiki: Jezus mijn Heer
+  herkomst: kerkliedwiki
+- id: opwkids-51
+  titel: Wij zullen opstaan
+  referenties:
+  - bundel: opwkids
+    nummer: '51'
+  kerkliedwiki: Wij zullen opstaan
+  herkomst: kerkliedwiki
+- id: opwkids-52
+  titel: Ik heb de vreugde
+  referenties:
+  - bundel: opwkids
+    nummer: '52'
+  kerkliedwiki: Ik heb de vreugde
+  herkomst: kerkliedwiki
+- id: opwkids-53
+  titel: Palmtakken, mantels
+  referenties:
+  - bundel: opwkids
+    nummer: '53'
+  kerkliedwiki: Palmtakken, mantels
+  herkomst: kerkliedwiki
+- id: opwkids-54
+  titel: Immanuël (Zimmer)
+  referenties:
+  - bundel: opwkids
+    nummer: '54'
+  kerkliedwiki: Immanuël (Zimmer)
+  herkomst: kerkliedwiki
+- id: opwkids-55
+  titel: Glorie, glorie, halleluja
+  referenties:
+  - bundel: opwkids
+    nummer: '55'
+  kerkliedwiki: Glorie, glorie, halleluja
+  herkomst: kerkliedwiki
+- id: opwkids-56
+  titel: Alles heeft een ritme
+  referenties:
+  - bundel: opwkids
+    nummer: '56'
+  kerkliedwiki: Alles heeft een ritme
+  herkomst: kerkliedwiki
+- id: opwkids-57
+  titel: Vlammetjes
+  referenties:
+  - bundel: opwkids
+    nummer: '57'
+  kerkliedwiki: Vlammetjes
+  herkomst: kerkliedwiki
+- id: opwkids-58
+  titel: Wat zal ik geven
+  referenties:
+  - bundel: opwkids
+    nummer: '58'
+  kerkliedwiki: Wat zal ik geven
+  herkomst: kerkliedwiki
+- id: opwkids-59
+  titel: Uw naam zij geprezen
+  referenties:
+  - bundel: opwkids
+    nummer: '59'
+  kerkliedwiki: Uw naam zij geprezen
+  herkomst: kerkliedwiki
+- id: opwkids-60
+  titel: Overwinningslied
+  referenties:
+  - bundel: opwkids
+    nummer: '60'
+  kerkliedwiki: Overwinningslied
+  herkomst: kerkliedwiki
+- id: opwkids-61
+  titel: This little light
+  referenties:
+  - bundel: opwkids
+    nummer: '61'
+  kerkliedwiki: This little light
+  herkomst: kerkliedwiki
+- id: opwkids-62
+  titel: Wij danken U
+  referenties:
+  - bundel: opwkids
+    nummer: '62'
+  kerkliedwiki: Wij danken U
+  herkomst: kerkliedwiki
+- id: opwkids-63
+  titel: Hou je aan de regels
+  referenties:
+  - bundel: opwkids
+    nummer: '63'
+  kerkliedwiki: Hou je aan de regels
+  herkomst: kerkliedwiki
+- id: opwkids-64
+  titel: Hij heeft mij gemaakt
+  referenties:
+  - bundel: opwkids
+    nummer: '64'
+  kerkliedwiki: Hij heeft mij gemaakt
+  herkomst: kerkliedwiki
+- id: opwkids-65
+  titel: In een scheepje
+  referenties:
+  - bundel: opwkids
+    nummer: '65'
+  kerkliedwiki: In een scheepje
+  herkomst: kerkliedwiki
+- id: opwkids-66
+  titel: U bent alles voor mij
+  referenties:
+  - bundel: opwkids
+    nummer: '66'
+  kerkliedwiki: U bent alles voor mij
+  herkomst: kerkliedwiki
+- id: opwkids-67
+  titel: Maar één verlangen
+  referenties:
+  - bundel: opwkids
+    nummer: '67'
+  kerkliedwiki: Maar één verlangen
+  herkomst: kerkliedwiki
 - id: opwkids-68
   titel: Diep diep diep als de zee
   referenties:
   - bundel: opwkids
     nummer: '68'
+  kerkliedwiki: Diep, diep, diep als de zee
+- id: opwkids-69
+  titel: Uw woord
+  referenties:
+  - bundel: opwkids
+    nummer: '69'
+  kerkliedwiki: Uw woord
+  herkomst: kerkliedwiki
 - id: opwkids-70
   titel: Liefde, blijdschap, vrede
   referenties:
   - bundel: opwkids
     nummer: '70'
+  kerkliedwiki: Liefde, blijdschap, vrede
+- id: opwkids-71
+  titel: God maakte jou
+  referenties:
+  - bundel: opwkids
+    nummer: '71'
+  kerkliedwiki: God maakte jou
+  herkomst: kerkliedwiki
+- id: opwkids-72
+  titel: In het begin schiep God de hemel
+  referenties:
+  - bundel: opwkids
+    nummer: '72'
+  kerkliedwiki: In het begin schiep God de hemel
+  herkomst: kerkliedwiki
+- id: opwkids-73
+  titel: Ik heb een plekje voor Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '73'
+  kerkliedwiki: Ik heb een plekje voor Jezus
+  herkomst: kerkliedwiki
 - id: opwkids-74
   titel: Een wijs man bouwde zijn huis
   referenties:
   - bundel: opwkids
     nummer: '74'
+  kerkliedwiki: Een wijs man
+  aliassen:
+  - Een wijs man
+- id: opwkids-75
+  titel: Ik geloof in God, ik geloof in Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '75'
+  kerkliedwiki: Ik geloof in God, ik geloof in Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-76
+  titel: Vrede van God
+  referenties:
+  - bundel: opwkids
+    nummer: '76'
+  kerkliedwiki: Vrede van God
+  herkomst: kerkliedwiki
+- id: opwkids-77
+  titel: God kent jou
+  referenties:
+  - bundel: opwkids
+    nummer: '77'
+  kerkliedwiki: God kent jou
+  herkomst: kerkliedwiki
+- id: opwkids-78
+  titel: Jaszak
+  referenties:
+  - bundel: opwkids
+    nummer: '78'
+  kerkliedwiki: Jaszak
+  herkomst: kerkliedwiki
+- id: opwkids-79
+  titel: Ik hoor bij Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '79'
+  kerkliedwiki: Ik hoor bij Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-80
+  titel: Ik ben nooit alleen
+  referenties:
+  - bundel: opwkids
+    nummer: '80'
+  kerkliedwiki: Ik ben nooit alleen
+  herkomst: kerkliedwiki
+- id: opwkids-81
+  titel: Als wij zingen tot de eer
+  referenties:
+  - bundel: opwkids
+    nummer: '81'
+  kerkliedwiki: Als wij zingen tot de eer
+  herkomst: kerkliedwiki
+- id: opwkids-82
+  titel: Dank U dat U van mij houdt
+  referenties:
+  - bundel: opwkids
+    nummer: '82'
+  kerkliedwiki: Dank U dat U van mij houdt
+  herkomst: kerkliedwiki
+- id: opwkids-83
+  titel: Ik wil zingen
+  referenties:
+  - bundel: opwkids
+    nummer: '83'
+  kerkliedwiki: Ik wil zingen
+  herkomst: kerkliedwiki
+- id: opwkids-84
+  titel: Klap in je handen
+  referenties:
+  - bundel: opwkids
+    nummer: '84'
+  kerkliedwiki: Klap in je handen
+  herkomst: kerkliedwiki
+- id: opwkids-85
+  titel: Als ik mijn ogen sluit
+  referenties:
+  - bundel: opwkids
+    nummer: '85'
+  kerkliedwiki: Als ik mijn ogen sluit
+  herkomst: kerkliedwiki
+- id: opwkids-86
+  titel: Ik ben veilig in Jezus' armen
+  referenties:
+  - bundel: opwkids
+    nummer: '86'
+  kerkliedwiki: Ik ben veilig in Jezus' armen
+  herkomst: kerkliedwiki
+- id: opwkids-87
+  titel: Vertel ons toch geen fabeltjes
+  referenties:
+  - bundel: opwkids
+    nummer: '87'
+  kerkliedwiki: Vertel ons toch geen fabeltjes
+  herkomst: kerkliedwiki
+- id: opwkids-88
+  titel: Goliath
+  referenties:
+  - bundel: opwkids
+    nummer: '88'
+  kerkliedwiki: Goliath
+  herkomst: kerkliedwiki
+- id: opwkids-89
+  titel: Lieve trouwe Heer
+  referenties:
+  - bundel: opwkids
+    nummer: '89'
+  kerkliedwiki: Lieve trouwe Heer
+  herkomst: kerkliedwiki
+- id: opwkids-90
+  titel: King Jesus is all
+  referenties:
+  - bundel: opwkids
+    nummer: '90'
+  kerkliedwiki: King Jesus is all
+  herkomst: kerkliedwiki
+- id: opwkids-91
+  titel: Prijs de Heer
+  referenties:
+  - bundel: opwkids
+    nummer: '91'
+  kerkliedwiki: Prijs de Heer
+  herkomst: kerkliedwiki
+- id: opwkids-92
+  titel: Liedje voor de hele dag
+  referenties:
+  - bundel: opwkids
+    nummer: '92'
+  kerkliedwiki: Liedje voor de hele dag
+  herkomst: kerkliedwiki
+- id: opwkids-93
+  titel: Gehoorzaam zijn
+  referenties:
+  - bundel: opwkids
+    nummer: '93'
+  kerkliedwiki: Gehoorzaam zijn
+  herkomst: kerkliedwiki
+- id: opwkids-94
+  titel: Verjaardagsliedje
+  referenties:
+  - bundel: opwkids
+    nummer: '94'
+  kerkliedwiki: Verjaardagsliedje
+  herkomst: kerkliedwiki
+- id: opwkids-95
+  titel: Maleachi (lied)
+  referenties:
+  - bundel: opwkids
+    nummer: '95'
+  kerkliedwiki: Maleachi (lied)
+  herkomst: kerkliedwiki
+- id: opwkids-96
+  titel: Het is fijn om je vriend te zijn
+  referenties:
+  - bundel: opwkids
+    nummer: '96'
+  kerkliedwiki: Het is fijn om je vriend te zijn
+  herkomst: kerkliedwiki
+- id: opwkids-97
+  titel: Daarom bidden wij
+  referenties:
+  - bundel: opwkids
+    nummer: '97'
+  kerkliedwiki: Daarom bidden wij
+  herkomst: kerkliedwiki
+- id: opwkids-98
+  titel: Vul mij met uw Geest
+  referenties:
+  - bundel: opwkids
+    nummer: '98'
+  kerkliedwiki: Vul mij met uw Geest
+  herkomst: kerkliedwiki
+- id: opwkids-99
+  titel: Make a beautiful noise
+  referenties:
+  - bundel: opwkids
+    nummer: '99'
+  kerkliedwiki: Make a beautiful noise
+  herkomst: kerkliedwiki
 - id: opwkids-100
   titel: Sta 's even op
   referenties:
   - bundel: opwkids
     nummer: '100'
+  kerkliedwiki: Sta 's even op
+- id: opwkids-101
+  titel: Elke dag
+  referenties:
+  - bundel: opwkids
+    nummer: '101'
+  kerkliedwiki: Elke dag
+  herkomst: kerkliedwiki
+- id: opwkids-102
+  titel: Nobody is like Jesus
+  referenties:
+  - bundel: opwkids
+    nummer: '102'
+  kerkliedwiki: Nobody is like Jesus
+  herkomst: kerkliedwiki
+- id: opwkids-103
+  titel: Optochtlied
+  referenties:
+  - bundel: opwkids
+    nummer: '103'
+  kerkliedwiki: Optochtlied
+  herkomst: kerkliedwiki
+- id: opwkids-104
+  titel: Buig voor de Heer
+  referenties:
+  - bundel: opwkids
+    nummer: '104'
+  kerkliedwiki: Buig voor de Heer
+  herkomst: kerkliedwiki
+- id: opwkids-105
+  titel: Ik kan U alleen maar danken
+  referenties:
+  - bundel: opwkids
+    nummer: '105'
+  kerkliedwiki: Ik kan U alleen maar danken
+  herkomst: kerkliedwiki
+- id: opwkids-106
+  titel: Wij zullen gaan
+  referenties:
+  - bundel: opwkids
+    nummer: '106'
+  kerkliedwiki: Wij zullen gaan
+  herkomst: kerkliedwiki
+- id: opwkids-107
+  titel: Zing hoeveel je van God houdt
+  referenties:
+  - bundel: opwkids
+    nummer: '107'
+  kerkliedwiki: Zing hoeveel je van God houdt
+  herkomst: kerkliedwiki
+- id: opwkids-108
+  titel: Kom op het feest
+  referenties:
+  - bundel: opwkids
+    nummer: '108'
+  kerkliedwiki: Kom op het feest
+  herkomst: kerkliedwiki
+- id: opwkids-109
+  titel: Dank U, Here Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '109'
+  kerkliedwiki: Dank U, Here Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-110
+  titel: Er gingen twee mensen
+  referenties:
+  - bundel: opwkids
+    nummer: '110'
+  kerkliedwiki: Er gingen twee mensen
+  herkomst: kerkliedwiki
+- id: opwkids-111
+  titel: Wees blij en zing
+  referenties:
+  - bundel: opwkids
+    nummer: '111'
+  kerkliedwiki: Wees blij en zing
+  herkomst: kerkliedwiki
+- id: opwkids-112
+  titel: Hé, luister mee!
+  referenties:
+  - bundel: opwkids
+    nummer: '112'
+  kerkliedwiki: Hé, luister mee!
+  herkomst: kerkliedwiki
+- id: opwkids-113
+  titel: Geef nooit op
+  referenties:
+  - bundel: opwkids
+    nummer: '113'
+  kerkliedwiki: Geef nooit op
+  herkomst: kerkliedwiki
+- id: opwkids-114
+  titel: In uw nabijheid
+  referenties:
+  - bundel: opwkids
+    nummer: '114'
+  kerkliedwiki: In uw nabijheid
+  herkomst: kerkliedwiki
+- id: opwkids-115
+  titel: Lieve Heer Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '115'
+  kerkliedwiki: Lieve Heer Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-116
+  titel: Paaslied
+  referenties:
+  - bundel: opwkids
+    nummer: '116'
+  kerkliedwiki: Paaslied
+  herkomst: kerkliedwiki
+- id: opwkids-117
+  titel: J.E.Z.U.S.
+  referenties:
+  - bundel: opwkids
+    nummer: '117'
+  kerkliedwiki: J.E.Z.U.S.
+  herkomst: kerkliedwiki
 - id: opwkids-118
   titel: Meer en meer
   referenties:
   - bundel: opwkids
     nummer: '118'
+  kerkliedwiki: Meer en meer
+  aliassen:
+  - Ik wil meer en meer gaan lijken op Jezus
+- id: opwkids-119
+  titel: Jij hoort bij Mij
+  referenties:
+  - bundel: opwkids
+    nummer: '119'
+  kerkliedwiki: Jij hoort bij Mij
+  herkomst: kerkliedwiki
+- id: opwkids-120
+  titel: Jezus, U bent mijn vriend
+  referenties:
+  - bundel: opwkids
+    nummer: '120'
+  kerkliedwiki: Jezus, U bent mijn vriend
+  herkomst: kerkliedwiki
+- id: opwkids-121
+  titel: God houdt van de hele wereld
+  referenties:
+  - bundel: opwkids
+    nummer: '121'
+  kerkliedwiki: God houdt van de hele wereld
+  herkomst: kerkliedwiki
+- id: opwkids-122
+  titel: Hij is de schepper van de aarde
+  referenties:
+  - bundel: opwkids
+    nummer: '122'
+  kerkliedwiki: Hij is de schepper van de aarde
+  herkomst: kerkliedwiki
+- id: opwkids-123
+  titel: Goed nieuws
+  referenties:
+  - bundel: opwkids
+    nummer: '123'
+  kerkliedwiki: Goed nieuws
+  herkomst: kerkliedwiki
+- id: opwkids-124
+  titel: Gods liefde is altijd om mij heen
+  referenties:
+  - bundel: opwkids
+    nummer: '124'
+  kerkliedwiki: Gods liefde is altijd om mij heen
+  herkomst: kerkliedwiki
+- id: opwkids-125
+  titel: Ik ben ik, ik ben goud waard
+  referenties:
+  - bundel: opwkids
+    nummer: '125'
+  kerkliedwiki: Ik ben ik, ik ben goud waard
+  herkomst: kerkliedwiki
+- id: opwkids-126
+  titel: Zacheüs is een tollenaar
+  referenties:
+  - bundel: opwkids
+    nummer: '126'
+  kerkliedwiki: Zacheüs is een tollenaar
+  herkomst: kerkliedwiki
+- id: opwkids-127
+  titel: Is er troost?
+  referenties:
+  - bundel: opwkids
+    nummer: '127'
+  kerkliedwiki: Is er troost?
+  herkomst: kerkliedwiki
+- id: opwkids-128
+  titel: Zoek eerst het koninkrijk van God (Kraayenoord)
+  referenties:
+  - bundel: opwkids
+    nummer: '128'
+  kerkliedwiki: Zoek eerst het koninkrijk van God (Kraayenoord)
+  herkomst: kerkliedwiki
+- id: opwkids-129
+  titel: Wat wil je later zijn?
+  referenties:
+  - bundel: opwkids
+    nummer: '129'
+  kerkliedwiki: Wat wil je later zijn?
+  herkomst: kerkliedwiki
+- id: opwkids-130
+  titel: God kent jou veel beter
+  referenties:
+  - bundel: opwkids
+    nummer: '130'
+  kerkliedwiki: God kent jou veel beter
+  herkomst: kerkliedwiki
+- id: opwkids-131
+  titel: Uw naam, zo groot
+  referenties:
+  - bundel: opwkids
+    nummer: '131'
+  kerkliedwiki: Uw naam, zo groot
+  herkomst: kerkliedwiki
+- id: opwkids-132
+  titel: Lucas 10 rap
+  referenties:
+  - bundel: opwkids
+    nummer: '132'
+  kerkliedwiki: Lucas 10 rap
+  herkomst: kerkliedwiki
+- id: opwkids-133
+  titel: Kun je zeggen wat ik ben?
+  referenties:
+  - bundel: opwkids
+    nummer: '133'
+  kerkliedwiki: Kun je zeggen wat ik ben?
+  herkomst: kerkliedwiki
+- id: opwkids-134
+  titel: Alle mensen, alle kind'ren
+  referenties:
+  - bundel: opwkids
+    nummer: '134'
+  kerkliedwiki: Alle mensen, alle kind'ren
+  herkomst: kerkliedwiki
+- id: opwkids-135
+  titel: Je bent bijzonder
+  referenties:
+  - bundel: opwkids
+    nummer: '135'
+  kerkliedwiki: Je bent bijzonder
+  herkomst: kerkliedwiki
+- id: opwkids-136
+  titel: Van top tot teen
+  referenties:
+  - bundel: opwkids
+    nummer: '136'
+  kerkliedwiki: Van top tot teen
+  herkomst: kerkliedwiki
+- id: opwkids-137
+  titel: Lied van de vis
+  referenties:
+  - bundel: opwkids
+    nummer: '137'
+  kerkliedwiki: Lied van de vis
+  herkomst: kerkliedwiki
+- id: opwkids-138
+  titel: Lieve God, neem mijn hand
+  referenties:
+  - bundel: opwkids
+    nummer: '138'
+  kerkliedwiki: Lieve God, neem mijn hand
+  herkomst: kerkliedwiki
+- id: opwkids-139
+  titel: Hij alleen
+  referenties:
+  - bundel: opwkids
+    nummer: '139'
+  kerkliedwiki: Hij alleen
+  herkomst: kerkliedwiki
+- id: opwkids-140
+  titel: God is de beste
+  referenties:
+  - bundel: opwkids
+    nummer: '140'
+  kerkliedwiki: God is de beste
+  herkomst: kerkliedwiki
+- id: opwkids-141
+  titel: Hij is mijn Maker
+  referenties:
+  - bundel: opwkids
+    nummer: '141'
+  kerkliedwiki: Hij is mijn Maker
+  herkomst: kerkliedwiki
+- id: opwkids-142
+  titel: Komt, laat ons zingen vandaag
+  referenties:
+  - bundel: opwkids
+    nummer: '142'
+  kerkliedwiki: Komt, laat ons zingen vandaag
+  herkomst: kerkliedwiki
+- id: opwkids-143
+  titel: Voeten heb je van de Heer gekregen
+  referenties:
+  - bundel: opwkids
+    nummer: '143'
+  kerkliedwiki: Voeten heb je van de Heer gekregen
+  herkomst: kerkliedwiki
+- id: opwkids-144
+  titel: Een rivier vol van vrede
+  referenties:
+  - bundel: opwkids
+    nummer: '144'
+  kerkliedwiki: Een rivier vol van vrede
+  herkomst: kerkliedwiki
+- id: opwkids-145
+  titel: Jezus, ik wil U bedanken
+  referenties:
+  - bundel: opwkids
+    nummer: '145'
+  kerkliedwiki: Jezus, ik wil U bedanken
+  herkomst: kerkliedwiki
+- id: opwkids-146
+  titel: '''k Ben zo gelukkig'
+  referenties:
+  - bundel: opwkids
+    nummer: '146'
+  kerkliedwiki: '''k Ben zo gelukkig'
+  herkomst: kerkliedwiki
+- id: opwkids-147
+  titel: Daar komt nooit een einde aan
+  referenties:
+  - bundel: opwkids
+    nummer: '147'
+  kerkliedwiki: Daar komt nooit een einde aan
+  herkomst: kerkliedwiki
+- id: opwkids-148
+  titel: Hoe komt het toch
+  referenties:
+  - bundel: opwkids
+    nummer: '148'
+  kerkliedwiki: Hoe komt het toch
+  herkomst: kerkliedwiki
+- id: opwkids-149
+  titel: Ja is ja
+  referenties:
+  - bundel: opwkids
+    nummer: '149'
+  kerkliedwiki: Ja is ja
+  herkomst: kerkliedwiki
 - id: opwkids-150
   titel: Vertrouw maar op God
   referenties:
   - bundel: opwkids
     nummer: '150'
+  kerkliedwiki: Vertrouw maar op God
+- id: opwkids-151
+  titel: Hohohohosanna
+  referenties:
+  - bundel: opwkids
+    nummer: '151'
+  kerkliedwiki: Hohohohosanna
+  herkomst: kerkliedwiki
+- id: opwkids-152
+  titel: Jezus leeft
+  referenties:
+  - bundel: opwkids
+    nummer: '152'
+  kerkliedwiki: Jezus leeft
+  herkomst: kerkliedwiki
+- id: opwkids-153
+  titel: Psalm 25 (OpwK)
+  referenties:
+  - bundel: opwkids
+    nummer: '153'
+  kerkliedwiki: Psalm 25 (OpwK)
+  herkomst: kerkliedwiki
+- id: opwkids-154
+  titel: Prijs Hem
+  referenties:
+  - bundel: opwkids
+    nummer: '154'
+  kerkliedwiki: Prijs Hem
+  herkomst: kerkliedwiki
+- id: opwkids-155
+  titel: Daar waar de zon opkomt
+  referenties:
+  - bundel: opwkids
+    nummer: '155'
+  kerkliedwiki: Daar waar de zon opkomt
+  herkomst: kerkliedwiki
+- id: opwkids-156
+  titel: Jezus is de rots
+  referenties:
+  - bundel: opwkids
+    nummer: '156'
+  kerkliedwiki: Jezus is de rots
+  herkomst: kerkliedwiki
+- id: opwkids-157
+  titel: You are the rock
+  referenties:
+  - bundel: opwkids
+    nummer: '157'
+  kerkliedwiki: You are the rock
+  herkomst: kerkliedwiki
+- id: opwkids-158
+  titel: Sta eens op
+  referenties:
+  - bundel: opwkids
+    nummer: '158'
+  kerkliedwiki: Sta eens op
+  herkomst: kerkliedwiki
+- id: opwkids-159
+  titel: Vergeven
+  referenties:
+  - bundel: opwkids
+    nummer: '159'
+  kerkliedwiki: Vergeven
+  herkomst: kerkliedwiki
+- id: opwkids-160
+  titel: Geven om een ander
+  referenties:
+  - bundel: opwkids
+    nummer: '160'
+  kerkliedwiki: Geven om een ander
+  herkomst: kerkliedwiki
+- id: opwkids-161
+  titel: Hier in dit leven
+  referenties:
+  - bundel: opwkids
+    nummer: '161'
+  kerkliedwiki: Hier in dit leven
+  herkomst: kerkliedwiki
+- id: opwkids-162
+  titel: Wat mooi
+  referenties:
+  - bundel: opwkids
+    nummer: '162'
+  kerkliedwiki: Wat mooi
+  herkomst: kerkliedwiki
+- id: opwkids-163
+  titel: Looft de Here want Hij is goed
+  referenties:
+  - bundel: opwkids
+    nummer: '163'
+  kerkliedwiki: Looft de Here want Hij is goed
+  herkomst: kerkliedwiki
+- id: opwkids-164
+  titel: Brief van God, mijn Vader
+  referenties:
+  - bundel: opwkids
+    nummer: '164'
+  kerkliedwiki: Brief van God, mijn Vader
+  herkomst: kerkliedwiki
+- id: opwkids-165
+  titel: Doe wat Jezus zegt
+  referenties:
+  - bundel: opwkids
+    nummer: '165'
+  kerkliedwiki: Doe wat Jezus zegt
+  herkomst: kerkliedwiki
+- id: opwkids-166
+  titel: Natuurlijk
+  referenties:
+  - bundel: opwkids
+    nummer: '166'
+  kerkliedwiki: Natuurlijk
+  herkomst: kerkliedwiki
+- id: opwkids-167
+  titel: Het mosterdzaad
+  referenties:
+  - bundel: opwkids
+    nummer: '167'
+  kerkliedwiki: Het mosterdzaad
+  herkomst: kerkliedwiki
+- id: opwkids-168
+  titel: Zwaai es met je handen
+  referenties:
+  - bundel: opwkids
+    nummer: '168'
+  kerkliedwiki: Zwaai es met je handen
+  herkomst: kerkliedwiki
+- id: opwkids-169
+  titel: Vader in de hemel (van Maastricht)
+  referenties:
+  - bundel: opwkids
+    nummer: '169'
+  kerkliedwiki: Vader in de hemel (van Maastricht)
+  herkomst: kerkliedwiki
+- id: opwkids-170
+  titel: U bent die U bent
+  referenties:
+  - bundel: opwkids
+    nummer: '170'
+  kerkliedwiki: U bent die U bent
+  herkomst: kerkliedwiki
+- id: opwkids-171
+  titel: Jezus is de Hoeksteen
+  referenties:
+  - bundel: opwkids
+    nummer: '171'
+  kerkliedwiki: Jezus is de Hoeksteen
+  herkomst: kerkliedwiki
+- id: opwkids-172
+  titel: Heer, U kent mij als geen ander
+  referenties:
+  - bundel: opwkids
+    nummer: '172'
+  kerkliedwiki: Heer, U kent mij als geen ander
+  herkomst: kerkliedwiki
+- id: opwkids-173
+  titel: Vraag het maar
+  referenties:
+  - bundel: opwkids
+    nummer: '173'
+  kerkliedwiki: Vraag het maar
+  herkomst: kerkliedwiki
+- id: opwkids-174
+  titel: Want ik weet
+  referenties:
+  - bundel: opwkids
+    nummer: '174'
+  kerkliedwiki: Want ik weet
+  herkomst: kerkliedwiki
+- id: opwkids-175
+  titel: Prijs de Heer (Laninga)
+  referenties:
+  - bundel: opwkids
+    nummer: '175'
+  kerkliedwiki: Prijs de Heer (Laninga)
+  herkomst: kerkliedwiki
+- id: opwkids-176
+  titel: Namen van God
+  referenties:
+  - bundel: opwkids
+    nummer: '176'
+  kerkliedwiki: Namen van God
+  herkomst: kerkliedwiki
+- id: opwkids-177
+  titel: U bent mijn Vader
+  referenties:
+  - bundel: opwkids
+    nummer: '177'
+  kerkliedwiki: U bent mijn Vader
+  herkomst: kerkliedwiki
+- id: opwkids-178
+  titel: U alleen
+  referenties:
+  - bundel: opwkids
+    nummer: '178'
+  kerkliedwiki: U alleen
+  herkomst: kerkliedwiki
+- id: opwkids-179
+  titel: Lord, Your word is my delight
+  referenties:
+  - bundel: opwkids
+    nummer: '179'
+  kerkliedwiki: Lord, Your word is my delight
+  herkomst: kerkliedwiki
+- id: opwkids-180
+  titel: Je mag er zijn
+  referenties:
+  - bundel: opwkids
+    nummer: '180'
+  kerkliedwiki: Je mag er zijn
+  herkomst: kerkliedwiki
+- id: opwkids-181
+  titel: Collecteliedje
+  referenties:
+  - bundel: opwkids
+    nummer: '181'
+  kerkliedwiki: Collecteliedje
+  herkomst: kerkliedwiki
+- id: opwkids-182
+  titel: U bent de Heer die ik dien (van Maastricht)
+  referenties:
+  - bundel: opwkids
+    nummer: '182'
+  kerkliedwiki: U bent de Heer die ik dien (van Maastricht)
+  herkomst: kerkliedwiki
+- id: opwkids-183
+  titel: Wanneer mag ik U zien?
+  referenties:
+  - bundel: opwkids
+    nummer: '183'
+  kerkliedwiki: Wanneer mag ik U zien?
+  herkomst: kerkliedwiki
+- id: opwkids-184
+  titel: Kom in mijn hart (Visser)
+  referenties:
+  - bundel: opwkids
+    nummer: '184'
+  kerkliedwiki: Kom in mijn hart (Visser)
+  herkomst: kerkliedwiki
+- id: opwkids-185
+  titel: De Here zegent jou
+  referenties:
+  - bundel: opwkids
+    nummer: '185'
+  kerkliedwiki: De Here zegent jou
+  herkomst: kerkliedwiki
+- id: opwkids-186
+  titel: Prijs de Heer met mij
+  referenties:
+  - bundel: opwkids
+    nummer: '186'
+  kerkliedwiki: Prijs de Heer met mij
+  herkomst: kerkliedwiki
+- id: opwkids-187
+  titel: Uw woord is een woord van kracht
+  referenties:
+  - bundel: opwkids
+    nummer: '187'
+  kerkliedwiki: Uw woord is een woord van kracht
+  herkomst: kerkliedwiki
+- id: opwkids-188
+  titel: U bent erbij
+  referenties:
+  - bundel: opwkids
+    nummer: '188'
+  kerkliedwiki: U bent erbij
+  herkomst: kerkliedwiki
+- id: opwkids-189
+  titel: Whoever you are
+  referenties:
+  - bundel: opwkids
+    nummer: '189'
+  kerkliedwiki: Whoever you are
+  herkomst: kerkliedwiki
+- id: opwkids-190
+  titel: Samen met Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '190'
+  kerkliedwiki: Samen met Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-191
+  titel: Samen is veel leuker
+  referenties:
+  - bundel: opwkids
+    nummer: '191'
+  kerkliedwiki: Samen is veel leuker
+  herkomst: kerkliedwiki
+- id: opwkids-192
+  titel: Mijn grootste wens
+  referenties:
+  - bundel: opwkids
+    nummer: '192'
+  kerkliedwiki: Mijn grootste wens
+  herkomst: kerkliedwiki
+- id: opwkids-193
+  titel: Prijs Hem (Zuiderveld)
+  referenties:
+  - bundel: opwkids
+    nummer: '193'
+  kerkliedwiki: Prijs Hem (Zuiderveld)
+  herkomst: kerkliedwiki
+- id: opwkids-194
+  titel: Wiebel, wankel, waggel
+  referenties:
+  - bundel: opwkids
+    nummer: '194'
+  kerkliedwiki: Wiebel, wankel, waggel
+  herkomst: kerkliedwiki
+- id: opwkids-195
+  titel: God is altijd heel dichtbij
+  referenties:
+  - bundel: opwkids
+    nummer: '195'
+  kerkliedwiki: God is altijd heel dichtbij
+  herkomst: kerkliedwiki
+- id: opwkids-196
+  titel: Wij leren van de Here Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '196'
+  kerkliedwiki: Wij leren van de Here Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-197
+  titel: Zijn naam is Jezus (Laninga)
+  referenties:
+  - bundel: opwkids
+    nummer: '197'
+  kerkliedwiki: Zijn naam is Jezus (Laninga)
+  herkomst: kerkliedwiki
+- id: opwkids-198
+  titel: U alleen wil ik aanbidden
+  referenties:
+  - bundel: opwkids
+    nummer: '198'
+  kerkliedwiki: U alleen wil ik aanbidden
+  herkomst: kerkliedwiki
+- id: opwkids-199
+  titel: Zolang ik adem heb
+  referenties:
+  - bundel: opwkids
+    nummer: '199'
+  kerkliedwiki: Zolang ik adem heb
+  herkomst: kerkliedwiki
+- id: opwkids-200
+  titel: Niets kan mij scheiden
+  referenties:
+  - bundel: opwkids
+    nummer: '200'
+  kerkliedwiki: Niets kan mij scheiden
+  herkomst: kerkliedwiki
+- id: opwkids-201
+  titel: Lees maar in de Bijbel
+  referenties:
+  - bundel: opwkids
+    nummer: '201'
+  kerkliedwiki: Lees maar in de Bijbel
+  herkomst: kerkliedwiki
+- id: opwkids-202
+  titel: Hij is de Heer God almachtig
+  referenties:
+  - bundel: opwkids
+    nummer: '202'
+  kerkliedwiki: Hij is de Heer God almachtig
+  herkomst: kerkliedwiki
+- id: opwkids-203
+  titel: Gebed
+  referenties:
+  - bundel: opwkids
+    nummer: '203'
+  kerkliedwiki: Gebed
+  herkomst: kerkliedwiki
+- id: opwkids-204
+  titel: Jesus is my rock
+  referenties:
+  - bundel: opwkids
+    nummer: '204'
+  kerkliedwiki: Jesus is my rock
+  herkomst: kerkliedwiki
+- id: opwkids-205
+  titel: Ik moet weggaan
+  referenties:
+  - bundel: opwkids
+    nummer: '205'
+  kerkliedwiki: Ik moet weggaan
+  herkomst: kerkliedwiki
+- id: opwkids-206
+  titel: Geest van God
+  referenties:
+  - bundel: opwkids
+    nummer: '206'
+  kerkliedwiki: Geest van God
+  herkomst: kerkliedwiki
+- id: opwkids-207
+  titel: O, ik voel me niet zo happy
+  referenties:
+  - bundel: opwkids
+    nummer: '207'
+  kerkliedwiki: O, ik voel me niet zo happy
+  herkomst: kerkliedwiki
+- id: opwkids-208
+  titel: Kom en zing! (Laninga)
+  referenties:
+  - bundel: opwkids
+    nummer: '208'
+  kerkliedwiki: Kom en zing! (Laninga)
+  herkomst: kerkliedwiki
+- id: opwkids-209
+  titel: Ik hou van U (Laninga)
+  referenties:
+  - bundel: opwkids
+    nummer: '209'
+  kerkliedwiki: Ik hou van U (Laninga)
+  herkomst: kerkliedwiki
+- id: opwkids-210
+  titel: Laat heel de wereld
+  referenties:
+  - bundel: opwkids
+    nummer: '210'
+  kerkliedwiki: Laat heel de wereld
+  herkomst: kerkliedwiki
 - id: opwkids-211
   titel: Onder, boven, voor en achter
   referenties:
   - bundel: opwkids
     nummer: '211'
+  kerkliedwiki: Onder, boven, voor en achter
+- id: opwkids-212
+  titel: Stinkend jaloers
+  referenties:
+  - bundel: opwkids
+    nummer: '212'
+  kerkliedwiki: Stinkend jaloers
+  herkomst: kerkliedwiki
+- id: opwkids-213
+  titel: Ik neem even de tijd
+  referenties:
+  - bundel: opwkids
+    nummer: '213'
+  kerkliedwiki: Ik neem even de tijd
+  herkomst: kerkliedwiki
+- id: opwkids-214
+  titel: In uw huis
+  referenties:
+  - bundel: opwkids
+    nummer: '214'
+  kerkliedwiki: In uw huis
+  herkomst: kerkliedwiki
+- id: opwkids-215
+  titel: De balk en de splinter
+  referenties:
+  - bundel: opwkids
+    nummer: '215'
+  kerkliedwiki: De balk en de splinter
+  herkomst: kerkliedwiki
+- id: opwkids-216
+  titel: Een koning geeft een feest
+  referenties:
+  - bundel: opwkids
+    nummer: '216'
+  kerkliedwiki: Een koning geeft een feest
+  herkomst: kerkliedwiki
+- id: opwkids-217
+  titel: Kind van God
+  referenties:
+  - bundel: opwkids
+    nummer: '217'
+  kerkliedwiki: Kind van God
+  herkomst: kerkliedwiki
+- id: opwkids-218
+  titel: I will praise You Lord
+  referenties:
+  - bundel: opwkids
+    nummer: '218'
+  kerkliedwiki: I will praise You Lord
+  herkomst: kerkliedwiki
+- id: opwkids-219
+  titel: Kom op, ga je mee
+  referenties:
+  - bundel: opwkids
+    nummer: '219'
+  kerkliedwiki: Kom op, ga je mee
+  herkomst: kerkliedwiki
+- id: opwkids-220
+  titel: God is zo groot (Vermeulen)
+  referenties:
+  - bundel: opwkids
+    nummer: '220'
+  kerkliedwiki: God is zo groot (Vermeulen)
+  herkomst: kerkliedwiki
+- id: opwkids-221
+  titel: Gods Heilige Geest
+  referenties:
+  - bundel: opwkids
+    nummer: '221'
+  kerkliedwiki: Gods Heilige Geest
+  herkomst: kerkliedwiki
+- id: opwkids-222
+  titel: Alles is anders
+  referenties:
+  - bundel: opwkids
+    nummer: '222'
+  kerkliedwiki: Alles is anders
+  herkomst: kerkliedwiki
+- id: opwkids-223
+  titel: Wat zou ik aan U kunnen geven
+  referenties:
+  - bundel: opwkids
+    nummer: '223'
+  kerkliedwiki: Wat zou ik aan U kunnen geven
+  herkomst: kerkliedwiki
+- id: opwkids-224
+  titel: Nooit alleen
+  referenties:
+  - bundel: opwkids
+    nummer: '224'
+  kerkliedwiki: Nooit alleen
+  herkomst: kerkliedwiki
+- id: opwkids-225
+  titel: Heer, ik wil U aanbidden
+  referenties:
+  - bundel: opwkids
+    nummer: '225'
+  kerkliedwiki: Heer, ik wil U aanbidden
+  herkomst: kerkliedwiki
+- id: opwkids-226
+  titel: Wereldnieuws
+  referenties:
+  - bundel: opwkids
+    nummer: '226'
+  kerkliedwiki: Wereldnieuws
+  herkomst: kerkliedwiki
+- id: opwkids-227
+  titel: O Heilige Geest
+  referenties:
+  - bundel: opwkids
+    nummer: '227'
+  kerkliedwiki: O Heilige Geest
+  herkomst: kerkliedwiki
+- id: opwkids-228
+  titel: God is zo groot (Koornstra)
+  referenties:
+  - bundel: opwkids
+    nummer: '228'
+  kerkliedwiki: God is zo groot (Koornstra)
+  herkomst: kerkliedwiki
+- id: opwkids-229
+  titel: Prijst God (Laninga)
+  referenties:
+  - bundel: opwkids
+    nummer: '229'
+  kerkliedwiki: Prijst God (Laninga)
+  herkomst: kerkliedwiki
+- id: opwkids-230
+  titel: Heb de Here lief
+  referenties:
+  - bundel: opwkids
+    nummer: '230'
+  kerkliedwiki: Heb de Here lief
+  herkomst: kerkliedwiki
+- id: opwkids-231
+  titel: De liefde gaat nooit voorbij
+  referenties:
+  - bundel: opwkids
+    nummer: '231'
+  kerkliedwiki: De liefde gaat nooit voorbij
+  herkomst: kerkliedwiki
 - id: opwkids-232
   titel: Wij vieren feest
   referenties:
   - bundel: opwkids
     nummer: '232'
+  kerkliedwiki: Wij vieren feest
 - id: opwkids-233
   titel: God heeft een plan met je leven
   referenties:
   - bundel: opwkids
     nummer: '233'
+  kerkliedwiki: God heeft een plan
+  aliassen:
+  - God heeft een plan
+- id: opwkids-234
+  titel: U bent bij mij
+  referenties:
+  - bundel: opwkids
+    nummer: '234'
+  kerkliedwiki: U bent bij mij
+  herkomst: kerkliedwiki
+- id: opwkids-235
+  titel: Prijs de Heer, halleluja
+  referenties:
+  - bundel: opwkids
+    nummer: '235'
+  kerkliedwiki: Prijs de Heer, halleluja
+  herkomst: kerkliedwiki
+- id: opwkids-236
+  titel: Alles komt van God
+  referenties:
+  - bundel: opwkids
+    nummer: '236'
+  kerkliedwiki: Alles komt van God
+  herkomst: kerkliedwiki
+- id: opwkids-237
+  titel: Weet je 't al?
+  referenties:
+  - bundel: opwkids
+    nummer: '237'
+  kerkliedwiki: Weet je 't al?
+  herkomst: kerkliedwiki
+- id: opwkids-238
+  titel: Trek de wereld in
+  referenties:
+  - bundel: opwkids
+    nummer: '238'
+  kerkliedwiki: Trek de wereld in
+  herkomst: kerkliedwiki
+- id: opwkids-239
+  titel: Houd de wacht
+  referenties:
+  - bundel: opwkids
+    nummer: '239'
+  kerkliedwiki: Houd de wacht
+  herkomst: kerkliedwiki
+- id: opwkids-240
+  titel: Alles begint bij God
+  referenties:
+  - bundel: opwkids
+    nummer: '240'
+  kerkliedwiki: Alles begint bij God
+  herkomst: kerkliedwiki
 - id: opwkids-241
   titel: A tot Z
   referenties:
   - bundel: opwkids
     nummer: '241'
+  kerkliedwiki: A tot Z
+- id: opwkids-242
+  titel: U alleen (van Bakel
+  referenties:
+  - bundel: opwkids
+    nummer: '242'
+  kerkliedwiki: U alleen (van Bakel/van Mull)
+  herkomst: kerkliedwiki
+  aliassen:
+  - van Mull)
+- id: opwkids-243
+  titel: Eet van het brood
+  referenties:
+  - bundel: opwkids
+    nummer: '243'
+  kerkliedwiki: Eet van het brood
+  herkomst: kerkliedwiki
+- id: opwkids-244
+  titel: Dank U wel (Zimmer)
+  referenties:
+  - bundel: opwkids
+    nummer: '244'
+  kerkliedwiki: Dank U wel (Zimmer)
+  herkomst: kerkliedwiki
+- id: opwkids-245
+  titel: Altijd weer
+  referenties:
+  - bundel: opwkids
+    nummer: '245'
+  kerkliedwiki: Altijd weer
+  herkomst: kerkliedwiki
+- id: opwkids-246
+  titel: Eeuwige armen
+  referenties:
+  - bundel: opwkids
+    nummer: '246'
+  kerkliedwiki: Eeuwige armen
+  herkomst: kerkliedwiki
+- id: opwkids-247
+  titel: Ik wil doen wat U zegt
+  referenties:
+  - bundel: opwkids
+    nummer: '247'
+  kerkliedwiki: Ik wil doen wat U zegt
+  herkomst: kerkliedwiki
+- id: opwkids-248
+  titel: Jesus is the joy of my life
+  referenties:
+  - bundel: opwkids
+    nummer: '248'
+  kerkliedwiki: Jesus is the joy of my life
+  herkomst: kerkliedwiki
+- id: opwkids-249
+  titel: De Here Jezus kent mij
+  referenties:
+  - bundel: opwkids
+    nummer: '249'
+  kerkliedwiki: De Here Jezus kent mij
+  herkomst: kerkliedwiki
+- id: opwkids-250
+  titel: Op dit moment
+  referenties:
+  - bundel: opwkids
+    nummer: '250'
+  kerkliedwiki: Op dit moment
+  herkomst: kerkliedwiki
+- id: opwkids-251
+  titel: Ga in vrede
+  referenties:
+  - bundel: opwkids
+    nummer: '251'
+  kerkliedwiki: Ga in vrede
+  herkomst: kerkliedwiki
+- id: opwkids-252
+  titel: Ik wil klappen voor God
+  referenties:
+  - bundel: opwkids
+    nummer: '252'
+  kerkliedwiki: Ik wil klappen voor God
+  herkomst: kerkliedwiki
+- id: opwkids-253
+  titel: Groot en machtig
+  referenties:
+  - bundel: opwkids
+    nummer: '253'
+  kerkliedwiki: Groot en machtig
+  herkomst: kerkliedwiki
+- id: opwkids-254
+  titel: Zing want God is goed
+  referenties:
+  - bundel: opwkids
+    nummer: '254'
+  kerkliedwiki: Zing want God is goed
+  herkomst: kerkliedwiki
+- id: opwkids-255
+  titel: Ik hou van U (Zimmer)
+  referenties:
+  - bundel: opwkids
+    nummer: '255'
+  kerkliedwiki: Ik hou van U (Zimmer)
+  herkomst: kerkliedwiki
+- id: opwkids-256
+  titel: Er is niemand zoals U
+  referenties:
+  - bundel: opwkids
+    nummer: '256'
+  kerkliedwiki: Er is niemand zoals U
+  herkomst: kerkliedwiki
+- id: opwkids-257
+  titel: Je bent 't helemaal voor mij
+  referenties:
+  - bundel: opwkids
+    nummer: '257'
+  kerkliedwiki: Je bent 't helemaal voor mij
+  herkomst: kerkliedwiki
+- id: opwkids-258
+  titel: Hij was een generaal
+  referenties:
+  - bundel: opwkids
+    nummer: '258'
+  kerkliedwiki: Hij was een generaal
+  herkomst: kerkliedwiki
+- id: opwkids-259
+  titel: Verstopte wonderen
+  referenties:
+  - bundel: opwkids
+    nummer: '259'
+  kerkliedwiki: Verstopte wonderen
+  herkomst: kerkliedwiki
+- id: opwkids-260
+  titel: Een duif
+  referenties:
+  - bundel: opwkids
+    nummer: '260'
+  kerkliedwiki: Een duif
+  herkomst: kerkliedwiki
+- id: opwkids-261
+  titel: Elke stap
+  referenties:
+  - bundel: opwkids
+    nummer: '261'
+  kerkliedwiki: Elke stap
+  herkomst: kerkliedwiki
+- id: opwkids-262
+  titel: Heb jij je besluit al genomen
+  referenties:
+  - bundel: opwkids
+    nummer: '262'
+  kerkliedwiki: Heb jij je besluit al genomen
+  herkomst: kerkliedwiki
+- id: opwkids-263
+  titel: Zegenliedje
+  referenties:
+  - bundel: opwkids
+    nummer: '263'
+  kerkliedwiki: Zegenliedje
+  herkomst: kerkliedwiki
+- id: opwkids-264
+  titel: Wij zijn hier bij elkaar
+  referenties:
+  - bundel: opwkids
+    nummer: '264'
+  kerkliedwiki: Wij zijn hier bij elkaar
+  herkomst: kerkliedwiki
+- id: opwkids-265
+  titel: Zeker weten!
+  referenties:
+  - bundel: opwkids
+    nummer: '265'
+  kerkliedwiki: Zeker weten!
+  herkomst: kerkliedwiki
+- id: opwkids-266
+  titel: Diep van binnen blij
+  referenties:
+  - bundel: opwkids
+    nummer: '266'
+  kerkliedwiki: Diep van binnen blij
+  herkomst: kerkliedwiki
+- id: opwkids-267
+  titel: God roept mijn naam
+  referenties:
+  - bundel: opwkids
+    nummer: '267'
+  kerkliedwiki: God roept mijn naam
+  herkomst: kerkliedwiki
+- id: opwkids-268
+  titel: Ik wil vandaag alleen maar zingen
+  referenties:
+  - bundel: opwkids
+    nummer: '268'
+  kerkliedwiki: Ik wil vandaag alleen maar zingen
+  herkomst: kerkliedwiki
+- id: opwkids-269
+  titel: Ik ben dankbaar
+  referenties:
+  - bundel: opwkids
+    nummer: '269'
+  kerkliedwiki: Ik ben dankbaar
+  herkomst: kerkliedwiki
+- id: opwkids-270
+  titel: U bent God (Hartman)
+  referenties:
+  - bundel: opwkids
+    nummer: '270'
+  kerkliedwiki: U bent God (Hartman)
+  herkomst: kerkliedwiki
+- id: opwkids-271
+  titel: De natuur zingt
+  referenties:
+  - bundel: opwkids
+    nummer: '271'
+  kerkliedwiki: De natuur zingt
+  herkomst: kerkliedwiki
+- id: opwkids-272
+  titel: No-no-Noach
+  referenties:
+  - bundel: opwkids
+    nummer: '272'
+  kerkliedwiki: No-no-Noach
+  herkomst: kerkliedwiki
+- id: opwkids-273
+  titel: Nooit alleen...
+  referenties:
+  - bundel: opwkids
+    nummer: '273'
+  kerkliedwiki: Nooit alleen...
+  herkomst: kerkliedwiki
+- id: opwkids-274
+  titel: Here Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '274'
+  kerkliedwiki: Here Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-275
+  titel: Handen uit de mouwen
+  referenties:
+  - bundel: opwkids
+    nummer: '275'
+  kerkliedwiki: Handen uit de mouwen
+  herkomst: kerkliedwiki
+- id: opwkids-276
+  titel: Juich, doe mee allemaal
+  referenties:
+  - bundel: opwkids
+    nummer: '276'
+  kerkliedwiki: Juich, doe mee allemaal
+  herkomst: kerkliedwiki
+- id: opwkids-277
+  titel: Een plek op deze aarde
+  referenties:
+  - bundel: opwkids
+    nummer: '277'
+  kerkliedwiki: Een plek op deze aarde
+  herkomst: kerkliedwiki
+- id: opwkids-278
+  titel: Wie, wat, waar
+  referenties:
+  - bundel: opwkids
+    nummer: '278'
+  kerkliedwiki: Wie, wat, waar
+  herkomst: kerkliedwiki
+- id: opwkids-279
+  titel: Bouw je huis
+  referenties:
+  - bundel: opwkids
+    nummer: '279'
+  kerkliedwiki: Bouw je huis
+  herkomst: kerkliedwiki
+- id: opwkids-280
+  titel: Ietsie pietsie
+  referenties:
+  - bundel: opwkids
+    nummer: '280'
+  kerkliedwiki: Ietsie pietsie
+  herkomst: kerkliedwiki
+- id: opwkids-281
+  titel: Ja, ja, ja
+  referenties:
+  - bundel: opwkids
+    nummer: '281'
+  kerkliedwiki: Ja, ja, ja
+  herkomst: kerkliedwiki
+- id: opwkids-282
+  titel: Blijf bij mij (Laninga)
+  referenties:
+  - bundel: opwkids
+    nummer: '282'
+  kerkliedwiki: Blijf bij mij (Laninga)
+  herkomst: kerkliedwiki
+- id: opwkids-283
+  titel: Niet zo belangrijk
+  referenties:
+  - bundel: opwkids
+    nummer: '283'
+  kerkliedwiki: Niet zo belangrijk
+  herkomst: kerkliedwiki
+- id: opwkids-284
+  titel: Jesus, I love You
+  referenties:
+  - bundel: opwkids
+    nummer: '284'
+  kerkliedwiki: Jesus, I love You
+  herkomst: kerkliedwiki
+- id: opwkids-285
+  titel: Ken je het verhaal
+  referenties:
+  - bundel: opwkids
+    nummer: '285'
+  kerkliedwiki: Ken je het verhaal
+  herkomst: kerkliedwiki
+- id: opwkids-286
+  titel: U bent er bij
+  referenties:
+  - bundel: opwkids
+    nummer: '286'
+  kerkliedwiki: U bent er bij
+  herkomst: kerkliedwiki
+- id: opwkids-287
+  titel: Hij zegent jou
+  referenties:
+  - bundel: opwkids
+    nummer: '287'
+  kerkliedwiki: Hij zegent jou
+  herkomst: kerkliedwiki
+- id: opwkids-288
+  titel: Alles wat leeft
+  referenties:
+  - bundel: opwkids
+    nummer: '288'
+  kerkliedwiki: Alles wat leeft
+  herkomst: kerkliedwiki
+- id: opwkids-289
+  titel: Kom en drink
+  referenties:
+  - bundel: opwkids
+    nummer: '289'
+  kerkliedwiki: Kom en drink
+  herkomst: kerkliedwiki
+- id: opwkids-290
+  titel: Schatkist vol gebeden
+  referenties:
+  - bundel: opwkids
+    nummer: '290'
+  kerkliedwiki: Schatkist vol gebeden
+  herkomst: kerkliedwiki
+- id: opwkids-291
+  titel: Weer of geen weer
+  referenties:
+  - bundel: opwkids
+    nummer: '291'
+  kerkliedwiki: Weer of geen weer
+  herkomst: kerkliedwiki
+- id: opwkids-292
+  titel: Alles wat ik doe
+  referenties:
+  - bundel: opwkids
+    nummer: '292'
+  kerkliedwiki: Alles wat ik doe
+  herkomst: kerkliedwiki
+- id: opwkids-293
+  titel: Ik zorg voor jou
+  referenties:
+  - bundel: opwkids
+    nummer: '293'
+  kerkliedwiki: Ik zorg voor jou
+  herkomst: kerkliedwiki
+- id: opwkids-294
+  titel: Als ik denk aan Jezus
+  referenties:
+  - bundel: opwkids
+    nummer: '294'
+  kerkliedwiki: Als ik denk aan Jezus
+  herkomst: kerkliedwiki
+- id: opwkids-295
+  titel: Wij danken de Heer
+  referenties:
+  - bundel: opwkids
+    nummer: '295'
+  kerkliedwiki: Wij danken de Heer
+  herkomst: kerkliedwiki
+- id: opwkids-296
+  titel: Opnieuw alweer
+  referenties:
+  - bundel: opwkids
+    nummer: '296'
+  kerkliedwiki: Opnieuw alweer
+  herkomst: kerkliedwiki
+- id: opwkids-297
+  titel: Samen met Jezus (Mannah)
+  referenties:
+  - bundel: opwkids
+    nummer: '297'
+  kerkliedwiki: Samen met Jezus (Mannah)
+  herkomst: kerkliedwiki
+- id: opwkids-298
+  titel: U bent de aller-aller
+  referenties:
+  - bundel: opwkids
+    nummer: '298'
+  kerkliedwiki: U bent de aller-aller
+  herkomst: kerkliedwiki
+- id: opwkids-299
+  titel: Avondliedje
+  referenties:
+  - bundel: opwkids
+    nummer: '299'
+  kerkliedwiki: Avondliedje
+  herkomst: kerkliedwiki
+- id: opwkids-300
+  titel: Geniaal
+  referenties:
+  - bundel: opwkids
+    nummer: '300'
+  kerkliedwiki: Geniaal
+  herkomst: kerkliedwiki
+- id: opwkids-301
+  titel: God is een kunstenaar
+  referenties:
+  - bundel: opwkids
+    nummer: '301'
+  kerkliedwiki: God is een kunstenaar
+  herkomst: kerkliedwiki
+- id: opwkids-302
+  titel: Dank U Heer (Hartman)
+  referenties:
+  - bundel: opwkids
+    nummer: '302'
+  kerkliedwiki: Dank U Heer (Hartman)
+  herkomst: kerkliedwiki
+- id: opwkids-303
+  titel: De allerbeste Vader
+  referenties:
+  - bundel: opwkids
+    nummer: '303'
+  kerkliedwiki: De allerbeste Vader
+  herkomst: kerkliedwiki
+- id: opwkids-304
+  titel: Van Australië tot Sicilië
+  referenties:
+  - bundel: opwkids
+    nummer: '304'
+  kerkliedwiki: Van Australië tot Sicilië
+  herkomst: kerkliedwiki
+- id: opwkids-305
+  titel: De hand van God
+  referenties:
+  - bundel: opwkids
+    nummer: '305'
+  kerkliedwiki: De hand van God
+  herkomst: kerkliedwiki
+- id: opwkids-306
+  titel: Daar bent U
+  referenties:
+  - bundel: opwkids
+    nummer: '306'
+  kerkliedwiki: Daar bent U
+  herkomst: kerkliedwiki
+- id: opwkids-307
+  titel: Onmeetbaar
+  referenties:
+  - bundel: opwkids
+    nummer: '307'
+  kerkliedwiki: Onmeetbaar
+  herkomst: kerkliedwiki
+- id: opwkids-308
+  titel: Wat is het geweldig
+  referenties:
+  - bundel: opwkids
+    nummer: '308'
+  kerkliedwiki: Wat is het geweldig
+  herkomst: kerkliedwiki
+- id: opwkids-309
+  titel: Vrede, vrede
+  referenties:
+  - bundel: opwkids
+    nummer: '309'
+  kerkliedwiki: Vrede, vrede
+  herkomst: kerkliedwiki
+- id: opwkids-310
+  titel: Tot ziens
+  referenties:
+  - bundel: opwkids
+    nummer: '310'
+  kerkliedwiki: Tot ziens
+  herkomst: kerkliedwiki
+- id: opwkids-311
+  titel: De zegen van God
+  referenties:
+  - bundel: opwkids
+    nummer: '311'
+  kerkliedwiki: De zegen van God
+  herkomst: kerkliedwiki
 - id: opwkids-312
   titel: Niet zonder Hem
   referenties:
   - bundel: opwkids
     nummer: '312'
+  kerkliedwiki: Niet zonder Hem
+- id: opwkids-313
+  titel: Hou vol
+  referenties:
+  - bundel: opwkids
+    nummer: '313'
+  kerkliedwiki: Hou vol
+  herkomst: kerkliedwiki
 - id: opwkids-314
   titel: Vlinder
   referenties:
   - bundel: opwkids
     nummer: '314'
+  kerkliedwiki: Vlinder
+- id: opwkids-315
+  titel: Irritant
+  referenties:
+  - bundel: opwkids
+    nummer: '315'
+  kerkliedwiki: Irritant
+  herkomst: kerkliedwiki
+- id: opwkids-316
+  titel: TomTom
+  referenties:
+  - bundel: opwkids
+    nummer: '316'
+  kerkliedwiki: TomTom
+  herkomst: kerkliedwiki
+- id: opwkids-317
+  titel: Ik zing een lied, een vrolijke noot
+  referenties:
+  - bundel: opwkids
+    nummer: '317'
+  kerkliedwiki: Ik zing een lied, een vrolijke noot
+  herkomst: kerkliedwiki
+- id: opwkids-318
+  titel: Als ik jou zie
+  referenties:
+  - bundel: opwkids
+    nummer: '318'
+  kerkliedwiki: Als ik jou zie
+  herkomst: kerkliedwiki
+- id: opwkids-319
+  titel: Hé, weet jij
+  referenties:
+  - bundel: opwkids
+    nummer: '319'
+  kerkliedwiki: Hé, weet jij
+  herkomst: kerkliedwiki
+- id: opwkids-320
+  titel: Wij vieren feest
+  referenties:
+  - bundel: opwkids
+    nummer: '320'
+  kerkliedwiki: Wij vieren feest
+  herkomst: kerkliedwiki
 - id: opwkids-321
   titel: Soms heb je verdriet
   referenties:
   - bundel: opwkids
     nummer: '321'
+  kerkliedwiki: Soms heb je verdriet
+- id: opwkids-322
+  titel: Vader in de hemel (den Bakker)
+  referenties:
+  - bundel: opwkids
+    nummer: '322'
+  kerkliedwiki: Vader in de hemel (den Bakker)
+  herkomst: kerkliedwiki
+- id: opwkids-323
+  titel: Dank U (Laninga)
+  referenties:
+  - bundel: opwkids
+    nummer: '323'
+  kerkliedwiki: Dank U (Laninga)
+  herkomst: kerkliedwiki
+- id: opwkids-324
+  titel: Ik ben gewoon zo vrolijk
+  referenties:
+  - bundel: opwkids
+    nummer: '324'
+  kerkliedwiki: Ik ben gewoon zo vrolijk
+  herkomst: kerkliedwiki
+- id: opwkids-325
+  titel: Hé, hallo
+  referenties:
+  - bundel: opwkids
+    nummer: '325'
+  kerkliedwiki: Hé, hallo
+  herkomst: kerkliedwiki
+- id: opwkids-326
+  titel: Votum en groet (Laninga)
+  referenties:
+  - bundel: opwkids
+    nummer: '326'
+  kerkliedwiki: Votum en groet (Laninga)
+  herkomst: kerkliedwiki
+- id: opwkids-327
+  titel: Er was eens
+  referenties:
+  - bundel: opwkids
+    nummer: '327'
+  kerkliedwiki: Er was eens
+  herkomst: kerkliedwiki
+- id: opwkids-328
+  titel: Koning over alles
+  referenties:
+  - bundel: opwkids
+    nummer: '328'
+  kerkliedwiki: Koning over alles
+  herkomst: kerkliedwiki
+- id: opwkids-329
+  titel: Zo is dat!
+  referenties:
+  - bundel: opwkids
+    nummer: '329'
+  kerkliedwiki: Zo is dat!
+  herkomst: kerkliedwiki
+- id: opwkids-330
+  titel: Internet
+  referenties:
+  - bundel: opwkids
+    nummer: '330'
+  kerkliedwiki: Internet
+  herkomst: kerkliedwiki
+- id: opwkids-331
+  titel: Een tikkeltje jaloers
+  referenties:
+  - bundel: opwkids
+    nummer: '331'
+  kerkliedwiki: Een tikkeltje jaloers
+  herkomst: kerkliedwiki
+- id: opwkids-332
+  titel: Waarom (Scherff)
+  referenties:
+  - bundel: opwkids
+    nummer: '332'
+  kerkliedwiki: Waarom (Scherff)
+  herkomst: kerkliedwiki
+- id: opwkids-333
+  titel: Hoe zal het in de hemel zijn
+  referenties:
+  - bundel: opwkids
+    nummer: '333'
+  kerkliedwiki: Hoe zal het in de hemel zijn
+  herkomst: kerkliedwiki
+- id: opwkids-334
+  titel: Ik wil even bij U komen
+  referenties:
+  - bundel: opwkids
+    nummer: '334'
+  kerkliedwiki: Ik wil even bij U komen
+  herkomst: kerkliedwiki
+- id: opwkids-335
+  titel: God zegent jou
+  referenties:
+  - bundel: opwkids
+    nummer: '335'
+  kerkliedwiki: God zegent jou
+  herkomst: kerkliedwiki

@@ -2,6 +2,8 @@
 # voorkomen. Aliassen worden hoofdletterongevoelig vergeleken. Bij bundels met
 # psalmen: true mag het nummer ook als "Psalm 24" elders in de regel staan.
 # De afkorting is voor weergave op de website.
+# De volgorde is de voorkeursvolgorde: staat een lied in meerdere bundels, dan
+# noemt de website de bovenste, en bij samenvoegen blijft het id van de bovenste.
 - code: opw
   naam: Opwekking
   afkorting: Opw
@@ -10,10 +12,39 @@
   naam: Opwekking Kids
   afkorting: Opw kids
   aliassen: [opwekking kids, opw kids, opw. kids, ok4kids, opwekking voor kids]
+- code: sela
+  naam: Sela
+  aliassen: [sela]
+- code: hh
+  naam: Hemelhoog
+  afkorting: HH
+  aliassen: [hemelhoog, hh]
 - code: nlb
   naam: Liedboek 2013
   afkorting: NLB
   aliassen: [nlb, lb, liedboek 2013, liedboek_2013, liedboek, nieuwe liedboek]
+- code: gkb
+  naam: Gereformeerd Kerkboek 2017
+  afkorting: GKB
+  aliassen: [gereformeerd kerkboek 2017, gereformeerd kerkboek, gkv kerkboek 2017, gkv kerkboek, gkb, gk]
+  psalmen: true
+- code: elb
+  naam: Evangelische Liedbundel
+  afkorting: ELB
+  aliassen: [elb, evangelische liedbundel]
+- code: er
+  naam: E&R liedbundel
+  afkorting: E&R
+  aliassen: [e&r liedbundel 1, e&r liedbundel 2, e&r liedbundel, e&r bundel 1, e&r bundel 2, e&r 1, e&r 2, e&r1, e&r2, e&r]
+- code: svg
+  naam: Schrijvers voor Gerechtigheid
+  afkorting: SvG
+  aliassen: [svg, schrijvers voor gerechtigheid]
+- code: tpp
+  naam: The Psalm Project
+  afkorting: TPP
+  aliassen: [tpp, the psalm project, psalm project]
+  psalmen: true
 - code: dnp
   naam: De Nieuwe Psalmberijming
   afkorting: DNP
@@ -24,39 +55,10 @@
   afkorting: PvN
   aliassen: [pvn, psalmen voor nu]
   psalmen: true
-- code: tpp
-  naam: The Psalm Project
-  afkorting: TPP
-  aliassen: [tpp, the psalm project, psalm project]
-  psalmen: true
-- code: gkb
-  naam: Gereformeerd Kerkboek
-  afkorting: GKB
-  aliassen: [gereformeerd kerkboek 2017, gereformeerd kerkboek 2006, gereformeerd kerkboek, gkv kerkboek 2017, gkv kerkboek, gkb]
-  psalmen: true
-- code: elb
-  naam: Evangelische Liedbundel
-  afkorting: ELB
-  aliassen: [elb, evangelische liedbundel]
 - code: jdh
   naam: Johannes de Heer
   afkorting: JdH
   aliassen: [jdh, johannes de heer, joh. de heer]
-- code: er
-  naam: E&R liedbundel
-  afkorting: E&R
-  aliassen: [e&r2, e&r 2, e&r liedbundel 2, e&r bundel 2]
-- code: hh
-  naam: Hemelhoog
-  afkorting: HH
-  aliassen: [hemelhoog, hh]
-- code: sela
-  naam: Sela
-  aliassen: [sela]
-- code: svg
-  naam: Schrijvers voor Gerechtigheid
-  afkorting: SvG
-  aliassen: [svg, schrijvers voor gerechtigheid]
 - code: zg
   naam: Zingende Gezegend
   afkorting: ZG

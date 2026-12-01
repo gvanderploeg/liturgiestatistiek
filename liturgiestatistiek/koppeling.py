@@ -54,12 +54,21 @@ VOORSELECTIE = 25
 
 
 class Zoekindex:
-    def __init__(self, catalogus: Catalogus):
+    def __init__(self, catalogus: Catalogus, gezongen: set[str] | None = None):
+        """'gezongen' zijn de id's die in minstens een dienst voorkomen. Een lied dat alleen
+        uit een import komt (herkomst) en nooit gezongen is, staat in 'alleen_kandidaat':
+        het verschijnt wel als kandidaat, maar wordt niet automatisch op titel gekoppeld.
+        Zo levert een catalogus met duizenden ongezongen liederen geen verkeerde
+        automatische koppelingen op; op bundelnummer worden ze wel gewoon herkend."""
         self.catalogus = catalogus
         termen = catalogus.zoektermen()
         self.teksten = [t for t, _ in termen]
         self.lied_ids = [i for _, i in termen]
         self._geheugen: dict[tuple, list[Kandidaat]] = {}
+        self.alleen_kandidaat = {l.id for l in catalogus.liederen.values() if l.herkomst and l.id not in (gezongen or set())}
+
+    def mag_automatisch(self, lied_id: str) -> bool:
+        return lied_id not in self.alleen_kandidaat
 
     def zoek(self, titel: str, voorkeur: list[str] = (), limiet: int = 5) -> list[Kandidaat]:
         """Kandidaten voor een titelfragment. Noemt de regel een bundel zonder
@@ -142,10 +151,32 @@ def _via_referenties(ontl: Ontleding, catalogus: Catalogus, index: Zoekindex) ->
 
 
 def _via_titel(ontl: Ontleding, catalogus: Catalogus, index: Zoekindex) -> Koppeling:
+    """Een duidelijke winnaar die al eens gezongen is, wordt automatisch gekoppeld. Is de
+    beste titel sterk genoeg maar niet automatisch te kiezen (nooit gezongen, of gelijk
+    met een ander lied), dan is het voorstel dat bestaande lied: 'accepteer' koppelt eraan.
+    Bij gelijke score geldt dat alleen voor een exact gelijke titel (meestal hetzelfde lied
+    in meerdere bundels); dan wint het lied uit de bovenste bundel van bundels.yaml."""
     kandidaten = _zoek_titels(ontl, index)
     if _duidelijke_winnaar(kandidaten, DREMPEL_AUTOMATISCH):
-        return Koppeling(kandidaten[0].lied, "automatisch", f"titel lijkt op {kandidaten[0].titel} ({kandidaten[0].score})", kandidaten=kandidaten[:3])
+        if index.mag_automatisch(kandidaten[0].lied):
+            return Koppeling(kandidaten[0].lied, "automatisch", f"titel lijkt op {kandidaten[0].titel} ({kandidaten[0].score})", kandidaten=kandidaten[:3])
+        reden = f"titel lijkt op {kandidaten[0].lied} ({kandidaten[0].titel}), dat nog nooit gezongen is; 'accepteer' koppelt eraan"
+        return Koppeling(None, "onbekend", reden, kandidaten=kandidaten[:3], voorstel={"bron": "titel", "lied": kandidaten[0].lied})
+    if kandidaten and kandidaten[0].score == 100:
+        gelijk = [k for k in kandidaten if k.score == kandidaten[0].score]
+        beste = min(gelijk, key=lambda k: _voorkeursrang(catalogus.liederen[k.lied], catalogus)).lied
+        reden = f"titel past even goed op {', '.join(k.lied for k in gelijk)}; 'accepteer' kiest {beste}, of kies zelf met 'lied:'"
+        return Koppeling(None, "onbekend", reden, kandidaten=kandidaten[:3], voorstel={"bron": "titel", "lied": beste})
     return Koppeling(None, "onbekend", "geen lied met deze titel in de catalogus", kandidaten=kandidaten[:3], voorstel=_voorstel_nieuw(ontl, catalogus))
+
+
+def _voorkeursrang(lied: Lied, catalogus: Catalogus) -> int:
+    """Plaats in bundels.yaml van de bovenste bundel waarin het lied staat (via een
+    verwijzing of, zoals bij Sela, als artiest); liederen zonder bundel komen achteraan."""
+    codes = list(catalogus.bundels)
+    rangen = [codes.index(r.bundel) for r in lied.referenties if r.bundel in catalogus.bundels]
+    rangen += [i for i, b in enumerate(catalogus.bundels.values()) if lied.artiest and normaliseer(lied.artiest) == normaliseer(b.naam)]
+    return min(rangen, default=len(codes))
 
 
 def _duidelijke_winnaar(kandidaten: list[Kandidaat], drempel: int) -> bool:

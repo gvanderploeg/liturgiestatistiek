@@ -78,11 +78,11 @@ Zet de nieuwe liturgie-PDF in `archief/`, of haal die op met `haal-op`, en draai
 De uitvoer meldt hoeveel liederen herkend zijn en hoeveel twijfelgevallen in `werk/wachtrij.yaml` staan. Open dat bestand en vul per item een besluit in:
 
 - `lied: <id>` koppelt de regel aan een bestaand lied uit `data/catalogus/`.
-- `accepteer: true` neemt het voorstel over: een nieuw lied (pas eventueel eerst `id` en `titel` aan) of de voorgestelde kenmerken. Bij een lied zonder bundelnummer is de voorgestelde titel de hele regel inclusief artiest, in de volgorde van de liturgie ("Geen afstand - Eline Bakker"); de kale titel gaat mee als alias zodat een volgende vermelding zonder artiest ook herkend wordt.
+- `accepteer: true` neemt het voorstel over: een bestaand lied (`voorstel: lied: <id>`, als de titel sterk lijkt op een nog nooit gezongen lied of exact gelijk is aan liederen in meerdere bundels; dan wint de bovenste bundel uit `bundels.yaml`), een nieuw lied (pas eventueel eerst `id` en `titel` aan) of de voorgestelde kenmerken. Bij een lied zonder bundelnummer is de voorgestelde titel de hele regel inclusief artiest, in de volgorde van de liturgie ("Geen afstand - Eline Bakker"); de kale titel gaat mee als alias zodat een volgende vermelding zonder artiest ook herkend wordt.
 - `negeer: true` markeert de regel als geen lied, of het Bijzonderheden-veld als zonder kenmerk.
 - `kenmerken: [doop, avondmaal]` kiest bij soort `bijzonderheden` zelf de kenmerken.
 
-Bij items van soort `kandidaat` (een rij zonder liedlabel die toch naar een lied verwijst) mag je `ruw` inkorten tot alleen de liedtekst; die tekst komt in de dienst. Items van soort `controle` melden dat een lied via zijn bundelnummer gekoppeld is terwijl de titel beter bij een ander lied past, meestal een typefout in het nummer: `negeer: true` bevestigt de huidige koppeling, `accepteer: true` kiest het andere lied. Draai daarna opnieuw `verwerk`: een besluit landt rechtstreeks in de betreffende dienst, en daarnaast in `aliassen.yaml`, `aanvullingen.yaml` of de catalogus zodat het ook voor toekomstige liturgieen geldt. Items zonder besluit blijven staan; de wachtrij is blijvend en wordt niet elke run opnieuw opgebouwd. Commit vervolgens `data/`.
+Bij items van soort `kandidaat` (een rij zonder liedlabel die toch naar een lied verwijst) mag je `ruw` inkorten tot alleen de liedtekst; die tekst komt in de dienst. Items van soort `controle` melden dat een lied via zijn bundelnummer gekoppeld is terwijl de titel beter bij een ander lied past, meestal een typefout in het nummer: `negeer: true` bevestigt de huidige koppeling, `accepteer: true` kiest het andere lied. Draai daarna opnieuw `verwerk`: een besluit landt rechtstreeks in de betreffende dienst, en daarnaast in `aliassen.yaml`, `aanvullingen.yaml` of de catalogus zodat het ook voor toekomstige liturgieen geldt. Items zonder besluit blijven staan; de wachtrij is blijvend en wordt niet elke run opnieuw opgebouwd. Wel krijgt een open liedregel elke run de reden, kandidaten en het voorstel van dat moment; een voorstel voor een nieuw lied dat je hebt aangepast blijft staan, tenzij er inmiddels een bestaand lied voorgesteld wordt. Commit vervolgens `data/`.
 
 Elke `verwerk` bekijkt de open wachtrij-items opnieuw tegen de aliassen en de catalogus. Wat nu wel herkend wordt, komt in de dienst te staan, ook als het een oude dienst is; zo werkt een besluit door naar andere diensten met dezelfde regel. Werk een grote wachtrij in porties af: een reeks besluiten invullen, `verwerk`, en verder met wat overblijft.
 
@@ -123,6 +123,18 @@ Elk lied in `data/catalogus/*.yaml` heeft een `id`, `titel`, en optioneel `refer
 De ontleding van liedregels is bewust ruim gehouden: bundel plus nummer wordt precies herkend, de rest van de regel wordt grof in fragmenten geknipt en tolerant met de catalogus vergeleken. Een enkele misser is acceptabel, want elk besluit in de wachtrij wordt een alias die het de volgende keer in een keer goed doet. Staat hetzelfde lied twee keer in de catalogus (bijvoorbeeld als Sela-lied en als Opwekkingsnummer), voeg dan de referenties en aliassen samen onder een id en verwijder de ander; de verwerking meldt aliassen die naar een verdwenen id wijzen.
 
 Noemt de liturgie een bundelnummer dat nog niet in de catalogus staat terwijl de titel sterk lijkt op een bestaand lied, dan wordt dat niet stilzwijgend samengevoegd: het wachtrij-item krijgt een `twijfel`-regel en `--accepteer-referenties` slaat het over. Jij kiest dan `lied: <bestaand id>` (zelfde lied in een andere bundel; het nummer wordt dan als verwijzing aan dat lied toegevoegd) of `accepteer: true` (een ander lied met dezelfde titel).
+
+### Aanvullen uit kerkliedwiki en sela.nl
+
+De inhoudsopgaven van de grote bundels staan in `import/kerkliedwiki/`. Ophalen gaat met `importeer-kerkliedwiki` (tien seconden tussen verzoeken; de ruwe pagina's worden bewaard in `.tmp/kerkliedwiki-ruw/`, `--vers` haalt ze opnieuw op). Daarna vult `vul-catalogus` de catalogus aan:
+
+```bash
+.venv/bin/liturgiestatistiek vul-catalogus
+```
+
+Ontbrekende nummers worden nieuwe liederen met `herkomst` (`kerkliedwiki`, `sela.nl` of `psalm` voor DNP en PvN 1 t/m 150). Bestaande liederen houden hun titel en krijgen de bronnaam als alias, de kerkliedwiki-pagina en de rubriek; alleen een plaatshouder-titel als "Liedboek 2013 152" wordt vervangen. Het commando is herhaalbaar en meldt nummers waarvan onze titel sterk afwijkt van de bron (daar verandert het niets) en nummers die bij meer dan een lied staan.
+
+Een lied met `herkomst` dat nog nooit gezongen is, wordt op bundelnummer gewoon herkend, maar op titel alleen als kandidaat in de wachtrij; bevestig met `lied: <id>`. Zo leveren duizenden ongezongen liederen geen verkeerde automatische koppelingen op.
 
 ## Tests
 

@@ -11,10 +11,10 @@ liederen:
 - ruw: '‘Vader vol van vrees en schaamte’ Gereformeerd Kerkboek 2017, gezang 168 : 1 2 3 4)'
   lied: opw-350
   herkenning: automatisch
-- ruw: 'voorganger – daarna “Een koning is geboren” (Elly en Rikkert), begeleid op de piano en anders via deze link: https://youtu.be/tefD8SgZ46Q'
-  moment: kindmoment
-  lied: elb-466
-  herkenning: automatisch
+- moment: kindmoment
+  lied: null
+  herkenning: onbekend
+  wachtrij: fd0a2e15d38a
 - ruw: 'NLB 482 : 1 2 3'
   lied: nlb-482
   herkenning: automatisch

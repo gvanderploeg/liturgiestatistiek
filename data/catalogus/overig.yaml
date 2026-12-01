@@ -3,11 +3,10 @@
   referenties:
   - bundel: elb
     nummer: '452'
-- id: ik-wil-meer-en-meer-gaan-lijken-op-jezus
-  titel: Ik wil meer en meer gaan lijken op Jezus
-  referenties:
-  - bundel: opwkids
-    nummer: '18'
+  kerkliedwiki: Jezus is de goede Herder
+  rubriek: Kinderliederen
+  aliassen:
+  - Jezus is de goede Herder
 - id: a-tot-z-marcel-en-lydia-zimmer
   titel: A tot Z - Marcel en Lydia Zimmer
   aliassen:
@@ -98,6 +97,10 @@
   - Keith & Kristyn Getty en Selah
 - id: heel-dichtbij-elly-en-rikkert
   titel: Heel dichtbij, Elly en Rikkert
+- id: heerlijk-spelen-eerlijk-delen-elly-en-rikkert
+  titel: Heerlijk spelen, eerlijk delen - Elly en Rikkert
+  aliassen:
+  - Heerlijk spelen, eerlijk delen
 - id: hillsong-in-u-weet-ik-wie-ik-ben
   titel: Hillsong - In u weet ik wie ik ben
   aliassen:
@@ -152,6 +155,10 @@
   titel: Laat je licht maar schijnen
 - id: lev-de-kerk-van-alle-tijden
   titel: LEV - De kerk van alle tijden
+- id: ll-psalm-geluk-is-dat-je-fouten-zijn-vergeven
+  titel: Levensliederen Psalm 32 - Geluk is dat je fouten zijn vergeven
+  aliassen:
+  - Geluk is dat je fouten zijn vergeven
 - id: nlb-657
   titel: Lied - Ons lied wordt steeds gedragen
 - id: geest-van-hierboven
@@ -268,6 +275,9 @@
   titel: Weet je waar het hemels koninkrijk op lijkt - Elly & Rikkert
   aliassen:
   - Weet je waar het hemels koninkrijk op lijkt
+- id: wij-komen-biddend-voor-u-staan
+  titel: Wij komen biddend voor U staan
+  opmerking: tekst Jaap Zijlstra, op de wijs van Liedboek 488 (In den beginne was het woord)
 - id: gkb-178-wij-willen-god-de-ere-geven
   titel: Wij willen God de ere geven
 - id: wilhelmus
@@ -276,6 +286,10 @@
   titel: William Matthews - We'll all be free
 - id: zegen-de-kind-ren
   titel: Zegen de kind'ren
+- id: zegenwens-elly-en-rikkert
+  titel: Zegenwens - Elly en Rikkert
+  aliassen:
+  - Zegenwens
 - id: gk-149-zie-ik-sterren-aan-de-hemel-staan
   titel: Zie ik sterren aan de hemel staan - GK 149
   aliassen:
