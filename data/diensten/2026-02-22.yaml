@@ -11,10 +11,10 @@ liederen:
 - ruw: Psalmen voor Nu - Psalm 145
   lied: pvn-145
   herkenning: automatisch
-- moment: kindmoment
-  lied: null
-  herkenning: onbekend
-  wachtrij: 09aa6ff3753d
+- ruw: Elly en Rikkert - Kinderen Van De Vader
+  moment: kindmoment
+  lied: hh-705
+  herkenning: handmatig
 - ruw: Opwekking 599 – Kom tot de vader
   lied: opw-599
   herkenning: automatisch

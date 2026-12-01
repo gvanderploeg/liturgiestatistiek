@@ -43,6 +43,10 @@
   - New Name Written Down in Glory
 - id: crowder-come-as-you-are
   titel: Come as you are
+- id: de-leeuw-van-juda-elly-en-rikkert
+  titel: De leeuw van Juda - Elly en Rikkert
+  aliassen:
+  - De leeuw van Juda
 - id: dnp-25-2
   titel: DNP 25
   aliassen:
@@ -51,6 +55,10 @@
   titel: Door de kracht van de Heilige Geest - Elly & Rikkert
   aliassen:
   - de kracht van de Heilige Geest
+- id: een-berg-rede-matthijn-buwalda
+  titel: Een berg rede - Matthijn Buwalda
+  aliassen:
+  - Matthijn Buwalda
 - id: een-lichtje-aan-de-horizon
   titel: Een lichtje aan de horizon
   aliassen:
@@ -151,6 +159,10 @@
   - God of Possible
 - id: je-hoeft-niet-bang-te-zijn
   titel: Je hoeft niet bang te zijn
+- id: john-l-bell-will-you-come-and-follow-me
+  titel: John L. Bell - Will you come and follow me
+  aliassen:
+  - Will you come and follow me
 - id: the-road-the-rocks-and-the-weeds
   titel: John Mark McMillan - The Road, The Rocks and the Weeds
   aliassen:
@@ -183,6 +195,10 @@
   titel: Lof aan Gods Zoon, die als het Lam al onze zonden op zich nam
 - id: lof-aan-het-lam-gods-metgezel
   titel: Lof aan het Lam, Gods metgezel uit Davids huis
+- id: lof-zij-christus-die-zijn-werk
+  titel: Lof zij Christus, die zijn werk
+  aliassen:
+  - Weerklank 384
 - id: msnk-uw-liefde-raakt-nooit-op
   titel: Make Some Noise Kids - Uw liefde raakt nooit op
   aliassen:
@@ -285,6 +301,10 @@
   titel: Weet je waar het hemels koninkrijk op lijkt - Elly & Rikkert
   aliassen:
   - Weet je waar het hemels koninkrijk op lijkt
+- id: who-you-say-i-am-hillsong
+  titel: Who You say I am - Hillsong
+  aliassen:
+  - Who You say I am
 - id: wij-komen-biddend-voor-u-staan
   titel: Wij komen biddend voor U staan
   opmerking: tekst Jaap Zijlstra, op de wijs van Liedboek 488 (In den beginne was het woord)

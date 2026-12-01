@@ -8,9 +8,9 @@ liederen:
   moment: aanvang
   lied: nlb-705
   herkenning: handmatig
-- lied: null
-  herkenning: onbekend
-  wachtrij: be73e1dbf4ad
+- ruw: Psalm 2:1, 2, 4 (Wat drijft de volken, wat bezielt ze toch?)
+  lied: gkb-2
+  herkenning: handmatig
 - ruw: 'Liedboek 1010: 1,2,3,4 (Geef vrede, Heer, geef vrede)'
   lied: nlb-1010
   herkenning: automatisch
@@ -20,6 +20,6 @@ liederen:
 - ruw: 'GK (2006) 119: 1,2 (De kerk van alle tijden)'
   lied: lev-de-kerk-van-alle-tijden
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: 1bf9f5103d5d
+- ruw: Psalm 146:3 (Zalig hij die in dit leven)
+  lied: gkb-146
+  herkenning: handmatig

@@ -15,10 +15,10 @@ liederen:
   moment: kindmoment
   lied: a-tot-z-marcel-en-lydia-zimmer
   herkenning: automatisch
-- moment: luisterlied
-  lied: null
-  herkenning: onbekend
-  wachtrij: d7867ef70b65
+- ruw: ‘Een berg rede’ (Matthijn Buwalda) als luisterlied
+  moment: luisterlied
+  lied: een-berg-rede-matthijn-buwalda
+  herkenning: handmatig
 - ruw: ‘Mag ik jou tot zegen zijn?’ (Sela)
   lied: sela-mag-ik-jou-tot-zegen-zijn
   herkenning: automatisch

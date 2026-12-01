@@ -8,9 +8,9 @@ liederen:
   moment: aanvang
   lied: a-tot-z-marcel-en-lydia-zimmer
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: 040506a67aa0
+- ruw: 3 “Who You say I am” van Hillsong
+  lied: who-you-say-i-am-hillsong
+  herkenning: handmatig
 - ruw: Psalm 51 (“Witter dan sneeuw”) van The Psalm Project (=Opw.811)
   lied: tpp-51-witter-dan-sneeuw
   herkenning: automatisch

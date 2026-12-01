@@ -8,9 +8,9 @@ liederen:
   moment: aanvang
   lied: opw-4
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: 8b1cd84ef23f
+- ruw: 'Weerklank 384: 1, 2, 3 (Melodie: psalm 150)'
+  lied: lof-zij-christus-die-zijn-werk
+  herkenning: handmatig
 - ruw: 'De Nieuwe Psalmberijming, Psalm 89: 2, 4, 5'
   lied: dnp-89
   herkenning: automatisch

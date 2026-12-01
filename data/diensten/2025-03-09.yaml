@@ -14,10 +14,10 @@ liederen:
 - ruw: Opwekking 510 (Dit is mijn verlangen)
   lied: opw-510
   herkenning: automatisch
-- moment: kindmoment
-  lied: null
-  herkenning: onbekend
-  wachtrij: 8276a8f44832
+- ruw: Familie – Marcel en Lydia Zimmer
+  moment: kindmoment
+  lied: opw-767
+  herkenning: handmatig
 - ruw: Opwekking 753 (Symfonie)
   lied: opw-753
   herkenning: automatisch

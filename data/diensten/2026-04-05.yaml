@@ -19,10 +19,10 @@ liederen:
   moment: kindmoment
   lied: opwkids-232
   herkenning: handmatig
-- moment: kindmoment
-  lied: null
-  herkenning: onbekend
-  wachtrij: edd235c294d2
+- ruw: De leeuw van Juda (Elly en Rikkert)
+  moment: kindmoment
+  lied: de-leeuw-van-juda-elly-en-rikkert
+  herkenning: handmatig
 - ruw: Opwekking 828 (Waardig is uw naam)
   lied: opw-828
   herkenning: automatisch

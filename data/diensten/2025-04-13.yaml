@@ -15,9 +15,9 @@ liederen:
   moment: kindmoment
   lied: opw-298
   herkenning: handmatig
-- lied: null
-  herkenning: onbekend
-  wachtrij: 9d6c913b9a71
+- ruw: 'Joh. de Heer Gezang 847 : 1, 2 en 3 (“Rust, mijn ziel, uw 2, 3 God is Koning”)'
+  lied: jdh-847
+  herkenning: handmatig
 - ruw: 'LB Lied 868 : 1, 2 en 5 (“Lof zij de Heer, de almachtige 4 Koning der ere”)'
   lied: opw-386
   herkenning: automatisch

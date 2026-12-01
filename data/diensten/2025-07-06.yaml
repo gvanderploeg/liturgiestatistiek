@@ -1,7 +1,6 @@
 datum: '2025-07-06'
 begeleiding: band
-kenmerken:
-- doop
+kenmerken: []
 bron: 20250706 Eredienst Westerkerk.pdf
 vingerafdruk: 4cd504f34e84a6e8
 liederen:
@@ -12,15 +11,15 @@ liederen:
 - ruw: Psalm Project, Psalm 103 (Loof de Heer, mijn ziel)
   lied: tpp-103-loof-de-heer-mijn-ziel
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: bc371ac477ef
+- ruw: Zie de zon, zie de maan (Elly en Rikkert)
+  lied: opwkids-23
+  herkenning: handmatig
 - ruw: The goodness of God (Engelse versie)
   lied: bethel-music-the-goodness-of-god
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: 43919c373323
+- ruw: Sela – Wonderlijk zoals U mij kent
+  lied: sela-wonderlijk
+  herkenning: handmatig
 - ruw: Zegenlied – Sela (Gods zegen voor jou)
   lied: sela-gods-zegen-voor-jou
   herkenning: automatisch
