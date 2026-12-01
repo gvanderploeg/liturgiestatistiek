@@ -1,7 +1,6 @@
 datum: '2025-06-22'
 begeleiding: orgel piano
-kenmerken:
-- avondmaal
+kenmerken: []
 bron: 20250622 Eredienst Westerkerk.pdf
 vingerafdruk: d867cff3007f9462
 liederen:
@@ -12,10 +11,10 @@ liederen:
 - ruw: 'De Nieuwe Psalmberijming, psalm 19: 1 en 3 (De hemel prijst de Heer)'
   lied: dnp-19
   herkenning: automatisch
-- moment: kindmoment
-  lied: null
-  herkenning: onbekend
-  wachtrij: 034492c9f34d
+- ruw: Als je veel van iemand houdt, Elly & Rikkert. https://www.youtube.com/watch?v=UBwWB4IqRWo
+  moment: kindmoment
+  lied: als-je-veel-van-iemand-houdt-elly-en-rikkert
+  herkenning: handmatig
 - ruw: Opwekking 126 (Jezus vol liefde) 2x
   lied: opw-126
   herkenning: automatisch

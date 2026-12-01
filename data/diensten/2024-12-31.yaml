@@ -11,12 +11,9 @@ liederen:
 - ruw: 'LB Lied 793 : 1, 2 en 3 (“Bron van liefde, licht en leven”)'
   lied: nlb-793
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: 77a00b67fe8a
-- lied: null
-  herkenning: onbekend
-  wachtrij: 10021eee277f
+- ruw: 'GK Psalm 90 : 1 en 2 (“Gij zij geweest, o Heer, en Gij zult wezen”)'
+  lied: gkb-90
+  herkenning: automatisch
 - ruw: 'NPB Psalm 139 : 1 en 8 (“HEER, U doorgrondt mij, U ontwart al de geheimen van mijn hart.”)'
   lied: dnp-139
   herkenning: handmatig

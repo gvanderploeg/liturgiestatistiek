@@ -15,10 +15,10 @@ liederen:
 - ruw: Opwekking 389 (Create in me a clean heart)
   lied: opw-389
   herkenning: automatisch
-- moment: kindmoment
-  lied: null
-  herkenning: onbekend
-  wachtrij: a68064032592
+- ruw: Door de kracht van de Heilige Geest (Elly & Rikkert) - via YouTube. (https://www.youtube.com/watch?v=yeVb_KMQ_ic)
+  moment: kindmoment
+  lied: door-de-kracht-van-de-heilige-geest-elly-en-rikkert
+  herkenning: handmatig
 - ruw: 'Liedboek 670: 1, 3, 6, 7 (Kom Schepper God, o heilige Geest)'
   lied: nlb-670
   herkenning: automatisch
@@ -28,3 +28,6 @@ liederen:
 - ruw: 'GK17 177: 1 – 4 (Heer, U bent mijn leven)'
   lied: gkb-177-heer-u-bent-mijn-leven
   herkenning: automatisch
+- ruw: 'De Nieuwe Psalmberijming, psalm 119: 5, 42'
+  lied: dnp-119
+  herkenning: handmatig

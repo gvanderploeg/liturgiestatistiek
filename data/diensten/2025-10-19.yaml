@@ -5,10 +5,10 @@ kenmerken:
 bron: 20251019 Eredienst Westerkerk.pdf
 vingerafdruk: 44053c48b930e99a
 liederen:
-- moment: aanvang
-  lied: null
-  herkenning: onbekend
-  wachtrij: 554e90b846e6
+- ruw: 'GK2017 – Ps. 92 : 1 2'
+  moment: aanvang
+  lied: gkb-2017
+  herkenning: automatisch
 - ruw: 'NPB – Psalm 25 : 2 4 6'
   lied: dnp-25-2
   herkenning: handmatig
@@ -22,6 +22,3 @@ liederen:
 - ruw: Sela – Aan uw tafel
   lied: sela-aan-uw-tafel
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: a3e4b3d14e44

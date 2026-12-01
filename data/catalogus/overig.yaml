@@ -17,6 +17,8 @@
   titel: Al je haren zijn geteld
 - id: gkb-234
   titel: Als je bidt zal Hij je geven
+- id: als-je-veel-van-iemand-houdt-elly-en-rikkert
+  titel: Als je veel van iemand houdt, Elly & Rikkert
 - id: amazing-grace
   titel: Amazing Grace
 - id: bethel-music-the-goodness-of-god
@@ -45,6 +47,10 @@
   titel: DNP 25
   aliassen:
   - Psalm 25
+- id: door-de-kracht-van-de-heilige-geest-elly-en-rikkert
+  titel: Door de kracht van de Heilige Geest - Elly & Rikkert
+  aliassen:
+  - de kracht van de Heilige Geest
 - id: een-lichtje-aan-de-horizon
   titel: Een lichtje aan de horizon
   aliassen:
@@ -101,6 +107,10 @@
   titel: Heerlijk spelen, eerlijk delen - Elly en Rikkert
   aliassen:
   - Heerlijk spelen, eerlijk delen
+- id: marcel-en-lydia-zimmer-hier-ben-ik-heer
+  titel: Hier ben ik Heer - Marcel en Lydia Zimmer
+  aliassen:
+  - Hier ben ik Heer
 - id: hillsong-in-u-weet-ik-wie-ik-ben
   titel: Hillsong - In u weet ik wie ik ben
   aliassen:

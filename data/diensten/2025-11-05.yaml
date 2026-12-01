@@ -8,9 +8,9 @@ liederen:
   moment: aanvang
   lied: opw-331
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: 888799f46073
+- ruw: 'GK Psalm 67: 1 en 3 (De Here God zij ons genadig)'
+  lied: gkb-67
+  herkenning: automatisch
 - ruw: 'GK Psalm 24: 1, 2, 3 (De aarde is met al wat leeft)'
   lied: dnp-24-de-aarde-is-met-al
   herkenning: automatisch

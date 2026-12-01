@@ -20,9 +20,12 @@ liederen:
   herkenning: automatisch
 - ruw: Opwekking 185 - De Here zegent jou
   moment: zegenlied
-  lied: opw-185
-  herkenning: automatisch
+  lied: opw-908
+  herkenning: handmatig
 - ruw: Opwekking 136 - Abba vader U alleen
   moment: zegenlied
   lied: opw-136
   herkenning: automatisch
+- ruw: Lied 1 Matt Redman - Ten thousands reasons (Lied gekozen door Ruben)
+  lied: opw-733
+  herkenning: handmatig
