@@ -1,0 +1,30 @@
+datum: '2026-12-06'
+begeleiding: band
+kenmerken:
+- advent
+bron: 20261206 Eredienst Westerkerk.pdf
+vingerafdruk: 2323100964e03597
+liederen:
+- ruw: Opwekking 780 (Ik zie uit naar de Heer)
+  moment: aanvang
+  lied: opw-780
+  herkenning: automatisch
+- ruw: Doop (Sela) (In het water van de doop, zien wij hoe God zelf belooft)
+  lied: sela-doop
+  herkenning: automatisch
+- ruw: Gods zegen voor jou (Sela)
+  lied: sela-gods-zegen-voor-jou
+  herkenning: automatisch
+- moment: kindmoment
+  lied: null
+  herkenning: onbekend
+  wachtrij: 2c2a671573f8
+- ruw: 'De Nieuwe Psalmberijming 146: 1, 4, 5 (Halleluja, heel mijn leven'
+  lied: dnp-146
+  herkenning: automatisch
+- ruw: Sela (Gezegend bent U, Heer)
+  lied: sela-gezegend-bent-u-heer
+  herkenning: automatisch
+- ruw: Opwekking 585 (Er is een dag)
+  lied: opw-585
+  herkenning: automatisch
