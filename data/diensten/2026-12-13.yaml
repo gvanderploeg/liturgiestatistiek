@@ -1,0 +1,24 @@
+datum: '2026-12-13'
+begeleiding: orgel
+kenmerken:
+- advent
+bron: 20261213 Eredienst Westerkerk.pdf
+vingerafdruk: d824a6d688301e71
+liederen:
+- ruw: Gezang 125 - O kom, O kom Immanuel (vers 1 en 5)
+  moment: aanvang
+  lied: sela-o-kom-o-kom-immanuel
+  herkenning: automatisch
+- moment: kindmoment
+  lied: null
+  herkenning: onbekend
+  wachtrij: bfa63c2d5601
+- ruw: Opwekking 575 – Jezus alleen, ik bouw op Hem
+  lied: opw-575
+  herkenning: automatisch
+- lied: null
+  herkenning: onbekend
+  wachtrij: 6dde4f4ab66f
+- ruw: LB413 - Grote God wij loven U
+  lied: nlb-413
+  herkenning: automatisch
