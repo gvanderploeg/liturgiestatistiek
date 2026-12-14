@@ -297,6 +297,10 @@
   - Way maker
 - id: we-are-one
   titel: We are one
+- id: we-wachten-want-we-weten-adventslied
+  titel: We wachten, want we weten - Adventslied
+  aliassen:
+  - We wachten, want we weten
 - id: weet-je-waar-het-hemels-koninkrijk-op-lijkt-elly-en-rikkert
   titel: Weet je waar het hemels koninkrijk op lijkt - Elly & Rikkert
   aliassen:

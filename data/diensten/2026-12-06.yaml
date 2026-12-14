@@ -15,10 +15,10 @@ liederen:
 - ruw: Gods zegen voor jou (Sela)
   lied: sela-gods-zegen-voor-jou
   herkenning: automatisch
-- moment: kindmoment
-  lied: null
-  herkenning: onbekend
-  wachtrij: 2c2a671573f8
+- ruw: We wachten, want we weten (Adventslied)
+  moment: kindmoment
+  lied: we-wachten-want-we-weten-adventslied
+  herkenning: handmatig
 - ruw: 'De Nieuwe Psalmberijming 146: 1, 4, 5 (Halleluja, heel mijn leven'
   lied: dnp-146
   herkenning: automatisch
