@@ -164,19 +164,10 @@ def _via_titel(ontl: Ontleding, catalogus: Catalogus, index: Zoekindex) -> Koppe
         return Koppeling(None, "onbekend", reden, kandidaten=kandidaten[:3], voorstel={"bron": "titel", "lied": kandidaten[0].lied})
     if kandidaten and kandidaten[0].score == 100:
         gelijk = [k for k in kandidaten if k.score == kandidaten[0].score]
-        beste = min(gelijk, key=lambda k: _voorkeursrang(catalogus.liederen[k.lied], catalogus)).lied
+        beste = min(gelijk, key=lambda k: catalogus.voorkeursrang(catalogus.liederen[k.lied])).lied
         reden = f"titel past even goed op {', '.join(k.lied for k in gelijk)}; 'accepteer' kiest {beste}, of kies zelf met 'lied:'"
         return Koppeling(None, "onbekend", reden, kandidaten=kandidaten[:3], voorstel={"bron": "titel", "lied": beste})
     return Koppeling(None, "onbekend", "geen lied met deze titel in de catalogus", kandidaten=kandidaten[:3], voorstel=_voorstel_nieuw(ontl, catalogus))
-
-
-def _voorkeursrang(lied: Lied, catalogus: Catalogus) -> int:
-    """Plaats in bundels.yaml van de bovenste bundel waarin het lied staat (via een
-    verwijzing of, zoals bij Sela, als artiest); liederen zonder bundel komen achteraan."""
-    codes = list(catalogus.bundels)
-    rangen = [codes.index(r.bundel) for r in lied.referenties if r.bundel in catalogus.bundels]
-    rangen += [i for i, b in enumerate(catalogus.bundels.values()) if lied.artiest and normaliseer(lied.artiest) == normaliseer(b.naam)]
-    return min(rangen, default=len(codes))
 
 
 def _duidelijke_winnaar(kandidaten: list[Kandidaat], drempel: int) -> bool:

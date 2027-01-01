@@ -81,6 +81,14 @@ class Catalogus:
             n += 1
         return kandidaat
 
+    def voorkeursrang(self, lied: Lied) -> int:
+        """Plaats in bundels.yaml van de bovenste bundel waarin het lied staat (via een
+        verwijzing of, zoals bij Sela, als artiest); liederen zonder bundel komen achteraan."""
+        codes = list(self.bundels)
+        rangen = [codes.index(r.bundel) for r in lied.referenties if r.bundel in self.bundels]
+        rangen += [i for i, b in enumerate(self.bundels.values()) if lied.artiest and normaliseer(lied.artiest) == normaliseer(b.naam)]
+        return min(rangen, default=len(codes))
+
     def bundel_van_alias(self, alias: str) -> Bundel | None:
         alias = alias.lower()
         for b in self.bundels.values():

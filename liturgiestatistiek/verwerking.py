@@ -14,6 +14,7 @@ catalogus, zodat een nieuw besluit ook oudere diensten met dezelfde regel aanvul
 from __future__ import annotations
 
 import hashlib
+from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -170,12 +171,17 @@ def verwerk(omgeving: Omgeving, accepteer_referenties: bool = False, opnieuw: se
 
 def gezongen_liederen(diensten_map: Path) -> set[str]:
     """Alle lied-id's die in minstens een dienst-bestand voorkomen."""
-    ids: set[str] = set()
+    return set(tel_vermeldingen(diensten_map))
+
+
+def tel_vermeldingen(diensten_map: Path) -> Counter[str]:
+    """Aantal vermeldingen per lied-id over alle dienst-bestanden."""
+    tellingen: Counter[str] = Counter()
     for pad in diensten_map.glob("*.yaml"):
         for v in (lees_yaml(pad) or {}).get("liederen") or []:
             if v.get("lied"):
-                ids.add(v["lied"])
-    return ids
+                tellingen[v["lied"]] += 1
+    return tellingen
 
 
 def vingerafdruk_van(paden: list[Path]) -> str:

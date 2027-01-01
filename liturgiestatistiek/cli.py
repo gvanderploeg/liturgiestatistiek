@@ -19,7 +19,8 @@ from .opslag import ALIASSEN_BESTAND, Aliassen, OngeldigeYaml
 from .publicatie import publiceer
 from .scipio import CONFIG_BESTAND, VOORBEELD_CONFIG, ScipioConfig, ScipioFout, haal_op
 from .aanvullen import vul_aan
-from .verwerking import Omgeving, gezongen_liederen, verwerk
+from .samenvoegen import SAMENVOEGEN_BESTAND, SOORT_KERKLIEDWIKI, SOORT_TITEL, laad_voorstellen, schrijf_voorstellen, stel_voor, ververs
+from .verwerking import Omgeving, gezongen_liederen, tel_vermeldingen, verwerk
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -42,6 +43,8 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("publiceer", help="bouw site/data/dataset.json en de CSV uit data/")
 
     sub.add_parser("vul-catalogus", help="vul de catalogus aan uit import/kerkliedwiki (herhaalbaar; bestaande liederen blijven staan)")
+
+    sub.add_parser("samenvoegen", help="stel in werk/samenvoegen.yaml voor welke liederen hetzelfde lied zijn in verschillende bundels (besluiten blijven bewaard)")
 
     p_kw = sub.add_parser("importeer-kerkliedwiki", help="haal de inhoudsopgaven van de bundels op van kerkliedwiki.nl (en sela.nl) naar import/kerkliedwiki/")
     p_kw.add_argument("bundels", nargs="*", help="alleen deze bundelcodes (standaard: alle)")
@@ -67,6 +70,18 @@ def _voer_uit(args, omgeving: Omgeving) -> int:
         verslag = vul_aan(catalogus, omgeving.project / "import" / "kerkliedwiki")
         catalogus.schrijf()
         print(verslag.tekst())
+        return 0
+
+    if args.commando == "samenvoegen":
+        catalogus = Catalogus.laad(omgeving.data)
+        pad = omgeving.project / "werk" / SAMENVOEGEN_BESTAND
+        nieuw = stel_voor(catalogus, tel_vermeldingen(omgeving.data / "diensten"))
+        voorstellen = ververs(laad_voorstellen(pad), nieuw, catalogus)
+        schrijf_voorstellen(pad, voorstellen)
+        for soort in (SOORT_KERKLIEDWIKI, SOORT_TITEL):
+            van_soort = [v for v in voorstellen if v.soort == soort]
+            print(f"{soort:12} {len(van_soort):4} voorstellen, {sum(v.accepteer for v in van_soort)} op accepteer, {sum(v.negeer for v in van_soort)} genegeerd")
+        print(f"-> {pad}")
         return 0
 
     if args.commando == "importeer-kerkliedwiki":

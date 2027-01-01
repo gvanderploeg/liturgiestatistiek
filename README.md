@@ -136,6 +136,14 @@ Ontbrekende nummers worden nieuwe liederen met `herkomst` (`kerkliedwiki`, `sela
 
 Een lied met `herkomst` dat nog nooit gezongen is, wordt op bundelnummer gewoon herkend, maar op titel alleen als kandidaat in de wachtrij; bevestig met `lied: <id>`. Zo leveren duizenden ongezongen liederen geen verkeerde automatische koppelingen op.
 
+### Samenvoegen van hetzelfde lied in verschillende bundels
+
+```bash
+.venv/bin/liturgiestatistiek samenvoegen
+```
+
+schrijft voorstellen naar `werk/samenvoegen.yaml`, in twee delen. `kerkliedwiki`: liederen met dezelfde kerkliedwiki-pagina (ook psalmen: een Liedboek- en een Kerkboekpsalm zijn alleen samen als kerkliedwiki ze aan dezelfde tekst koppelt); die staan standaard op `accepteer: true`. `titel`: een lied zonder bundelnummer (Sela, SvG, een losse artiest) met precies dezelfde titel als een bundellied; daar beslis je zelf. Per voorstel staat het `doel` (het id dat blijft, standaard uit de bovenste bundel van `bundels.yaml`) en de liederen met bundel en aantal keer gezongen. Je mag het doel veranderen en liederen uit de lijst halen. `negeer: true` onthoudt dat de groep niet samen moet; zo'n voorstel komt pas terug als er een lied bij de groep komt. Het commando is herhaalbaar en laat besluiten staan.
+
 ## Tests
 
 ```bash
