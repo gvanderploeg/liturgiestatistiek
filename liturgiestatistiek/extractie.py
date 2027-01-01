@@ -27,6 +27,13 @@ ALGEMEEN_VELDEN = {
 
 KOP_ORDE = "ORDE VAN DIENST"
 LIJN_MARGE = 3.0
+# Witruimte tussen tekens, als fractie van de lettergrootte, vanaf waar een nieuw woord
+# begint. Niet elke PDF bevat spatietekens; dan bepaalt alleen deze afstand de woorden.
+# Een vaste afstand in punten (de standaard van pdfplumber is 3) is bij kleine letters
+# groter dan een spatie, zodat woorden aan elkaar plakken.
+WOORDGRENS = 0.15
+# Verandert bij elke aanpassing van wat de extractie oplevert, zodat de cache vervalt.
+EXTRACTIE_VERSIE = "2"
 
 
 @dataclass
@@ -52,9 +59,10 @@ class Liturgie:
 def lees_liturgie_gecached(pad: Path, cachemap: Path) -> Liturgie:
     """Als lees_liturgie, maar bewaart het resultaat per PDF in cachemap zodat
     een volgende verwerking de PDF niet opnieuw hoeft te lezen. De cache is
-    gekoppeld aan naam, grootte en wijzigingstijd van het bestand."""
+    gekoppeld aan naam, grootte en wijzigingstijd van het bestand en aan de
+    versie van de extractie."""
     stat = pad.stat()
-    sleutel = f"{pad.name}|{stat.st_size}|{int(stat.st_mtime)}"
+    sleutel = f"{pad.name}|{stat.st_size}|{int(stat.st_mtime)}|{EXTRACTIE_VERSIE}"
     cachebestand = cachemap / (re.sub(r"[^\w.-]+", "_", pad.stem) + ".json")
     if cachebestand.exists():
         try:
@@ -81,7 +89,7 @@ def lees_liturgie(pad: Path) -> Liturgie:
 
     with pdfplumber.open(pad) as pdf:
         for nummer, page in enumerate(pdf.pages, start=1):
-            woorden = page.extract_words(keep_blank_chars=False, use_text_flow=False)
+            woorden = woorden_van(page)
             kop_top = _kop_positie(woorden, KOP_ORDE)
 
             for tabel in sorted(page.find_tables(), key=lambda t: t.bbox[1]):
@@ -96,6 +104,10 @@ def lees_liturgie(pad: Path) -> Liturgie:
                 orde_gestart = True
 
     return liturgie
+
+
+def woorden_van(page) -> list[dict]:
+    return page.extract_words(keep_blank_chars=False, use_text_flow=False, x_tolerance_ratio=WOORDGRENS)
 
 
 def _rijen_van_tabel(page, tabel, woorden) -> list[tuple[str, str]]:
