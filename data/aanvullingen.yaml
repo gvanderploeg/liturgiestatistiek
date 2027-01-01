@@ -180,3 +180,12 @@
   ruw: DNP 100:1, 2 en 3
   lied: dnp-100
   moment: aanvang
+- dienst: '2026-12-20'
+  sleutel: b8d33d41b827
+  ruw: Gebedomvergeving(Sela)
+  lied: sela-gebed-om-vergeving
+- dienst: '2026-12-31'
+  sleutel: c715a7f647e1
+  ruw: 'Lied Adem: https://open.spotify.com/track/5CxGSfAf8uIFjs6qIyQKR1?s i=nI1UgpDpQX28OkX-_irODA&utm_source=copy-link'
+  lied: adem-adem-project
+  moment: zegenlied

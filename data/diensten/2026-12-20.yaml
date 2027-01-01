@@ -1,10 +1,32 @@
 datum: '2026-12-20'
-begeleiding: onbekend
+begeleiding: band
 kenmerken: []
 bron: 20261220 Eredienst Westerkerk.pdf
 vingerafdruk: c51e8db12660b384
 liederen:
-- moment: kindmoment
-  lied: null
-  herkenning: onbekend
-  wachtrij: f8b456b1b459
+- ruw: Opwekking 595 (Licht van de wereld)
+  moment: aanvang
+  lied: opw-595
+  herkenning: automatisch
+- ruw: 'Psalm Project: God van liefde, God van trouw'
+  lied: tpp-god-van-liefde-god-van-trouw
+  herkenning: automatisch
+- ruw: (We wachten want we weten)
+  moment: kindmoment
+  lied: we-wachten-want-we-weten-adventslied
+  herkenning: handmatig
+- ruw: Licht aan (Schrijvers voor Gerechtigheid)
+  lied: svg-licht-aan
+  herkenning: automatisch
+- ruw: Gebed om vergeving (Sela)
+  lied: sela-gebed-om-vergeving
+  herkenning: automatisch
+- ruw: Witter dan sneeuw (Psalm Project)
+  lied: tpp-51-witter-dan-sneeuw
+  herkenning: automatisch
+- ruw: Opwekking 428 (Genade zo oneindig groot)
+  lied: opw-428
+  herkenning: automatisch
+- ruw: Vertel het aan de mensen (Elly en Rikkert)
+  lied: hh-691
+  herkenning: handmatig

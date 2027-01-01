@@ -1,0 +1,29 @@
+datum: '2026-12-31'
+begeleiding: onbekend
+kenmerken: []
+bron: 20261231 Eredienst Westerkerk.pdf
+vingerafdruk: 2e8398f6bbf91822
+liederen:
+- ruw: PvN 84
+  moment: aanvang
+  lied: pvn-84-wat-hou-ik-van-uw
+  herkenning: automatisch
+- ruw: PvN 16
+  lied: pvn-16-ik-val-niet-uit-zijn
+  herkenning: automatisch
+- ruw: 'Opw 727: ik val niet uit zijn hand'
+  lied: opw-727
+  herkenning: automatisch
+- ruw: 'Sela: Ik zal er zijn'
+  lied: sela-ik-zal-er-zijn
+  herkenning: automatisch
+- ruw: Psalternatief psalm 90 https://psalternatief.nl/psalm-90/
+  lied: dnp-90-heer-u-bent-onze-schuilplaats
+  herkenning: handmatig
+- ruw: 'Sela: Een toekomst vol van Hoop'
+  lied: sela-een-toekomst-vol-van-hoop
+  herkenning: automatisch
+- ruw: 'Lied Adem: https://open.spotify.com/track/5CxGSfAf8uIFjs6qIyQKR1?s i=nI1UgpDpQX28OkX-_irODA&utm_source=copy-link'
+  moment: zegenlied
+  lied: adem-adem-project
+  herkenning: handmatig

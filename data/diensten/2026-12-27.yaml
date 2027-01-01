@@ -1,17 +1,29 @@
 datum: '2026-12-27'
-begeleiding: onbekend
+begeleiding: orgel
 kenmerken: []
 bron: 20261227 Eredienst Westerkerk.pdf
 vingerafdruk: 7fb4b93a8ad35eae
 liederen:
-- moment: kindmoment
-  lied: null
-  herkenning: onbekend
-  wachtrij: 08beed255de1
-- ruw: 'DNP63:1 1.IkzoekU,God,indewoestijn. Hierineenlandwaarnietswilgroeien blijfthetverlangeninmijgloeien: watzouikgraagdichtbijUzijn.
-    Heer,inuwtempel,hoogverheven, zagikuwmajesteitenmacht. IkzingvoorU,opwieikwacht: uwliefdeismeerdanhetleven.'
+- ruw: 'Opw 123: “Groot is uw trouw o Heer”'
+  moment: aanvang
+  lied: opw-123
+  herkenning: automatisch
+- ruw: 'Psalm 43: 3,4 (GKv 1986/2006) 3. O Here God, kom mij bevrijden, zend mij uw waarheid en uw licht die naar uw heilge
+    berg mij leiden, waar Gij mij woning wilt bereiden.'
+  lied: dnp-43
+  herkenning: handmatig
+- ruw: 'Elly & Rikkert: "Jezus is de goede Herder"'
+  moment: kindmoment
+  lied: er-230
+  herkenning: handmatig
+- ruw: 'GK 161: “Heer u bent mijn leven”'
+  lied: gkb-177-heer-u-bent-mijn-leven
+  herkenning: handmatig
+- ruw: 'DNP 63: 1 1. Ik zoek U, God, in de woestijn. Hier in een land waar niets wil groeien blijft het verlangen in mij gloeien:
+    wat zou ik graag dicht bij U zijn. Heer, in uw tempel, hoogverheven, zag ik uw majesteit en macht. Ik zing voor U, op
+    wie ik wacht: uw liefde is meer dan het leven.'
   lied: dnp-63
   herkenning: automatisch
-- lied: null
-  herkenning: onbekend
-  wachtrij: f37cd39e2832
+- ruw: 'LvdK1973: Gezang 304: “God is getrouw zijn plannen falen niet” vs 1 - 3'
+  lied: opw-248
+  herkenning: handmatig

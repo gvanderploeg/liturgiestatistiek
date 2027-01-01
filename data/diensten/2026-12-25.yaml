@@ -1,11 +1,38 @@
 datum: '2026-12-25'
-begeleiding: onbekend
+begeleiding: band
 kenmerken:
 - kerst
 bron: 20261225 Eredienst Westerkerk.pdf
 vingerafdruk: 1f2e7c6a1ba1edd0
 liederen:
-- moment: kindmoment
-  lied: null
-  herkenning: onbekend
-  wachtrij: 2932afe7cf74
+- ruw: Gaudete (Sela)
+  moment: kindmoment
+  lied: sela-gaudete-wij-verheugen-ons
+  herkenning: handmatig
+- ruw: Liedboek 487 (Eer zij God in onze dagen)
+  lied: nlb-487
+  herkenning: automatisch
+- ruw: Opwekking 529 (Komt laten wij aanbidden)
+  lied: opw-529
+  herkenning: automatisch
+- ruw: Opwekking 913 (Kom, zie de koning is hier)
+  lied: opw-913
+  herkenning: automatisch
+- ruw: Knoop het even in je oren (Ok4Kids)
+  moment: kindmoment
+  lied: knoop-het-even-in-je-oren
+  herkenning: automatisch
+- ruw: Zo is het ons beloofd (Sela)
+  lied: sela-zo-is-het-beloofd
+  herkenning: automatisch
+- ruw: Kom vier het feest met mij (Sela)
+  moment: kindmoment
+  lied: sela-kom-vier-het-feest-met-mij
+  herkenning: automatisch
+- ruw: Ere zij God (o.a. Sela)
+  lied: sela-ere-zij-god
+  herkenning: automatisch
+- ruw: Liedboek 484 (Go, tell it on the mountain)
+  moment: zegenlied
+  lied: nlb-484
+  herkenning: automatisch
