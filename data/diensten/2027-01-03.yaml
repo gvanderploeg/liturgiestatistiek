@@ -1,0 +1,32 @@
+datum: '2027-01-03'
+begeleiding: band
+kenmerken: []
+bron: 20270103 Eredienst Westerkerk.pdf
+vingerafdruk: 180b1dcfb0e044fc
+liederen:
+- ruw: Onze hulp en onze verwachting (Sela)
+  moment: aanvang
+  lied: hh-495
+  herkenning: automatisch
+- ruw: Liedboek 216 (Dit is een morgen als ooit de eerste)
+  lied: nlb-216
+  herkenning: automatisch
+- ruw: Opwekking 734 (God, ik adem om van u te zingen)
+  lied: opw-734
+  herkenning: automatisch
+- ruw: Opwekking 510 (Dit is mijn verlangen)
+  lied: opw-510
+  herkenning: automatisch
+- moment: kindmoment
+  lied: null
+  herkenning: onbekend
+  wachtrij: b88671f51b22
+- ruw: 'De Nieuwe Psalmberijming, psalm 90: 1, 5, 6'
+  lied: dnp-90-heer-u-bent-onze-schuilplaats
+  herkenning: automatisch
+- ruw: Opwekking 687 (Heer, wijs mij uw weg)
+  lied: opw-687
+  herkenning: automatisch
+- ruw: Opwekking 832 (Jezus overwinnaar)
+  lied: opw-832
+  herkenning: automatisch
